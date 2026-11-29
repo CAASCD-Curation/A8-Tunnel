@@ -1,0 +1,20 @@
+.clue-scale-controller{--scale-ink:#777;--scale-line:#aaa;position:relative;width:228px;height:36px;display:flex;align-items:center;gap:4px;color:var(--scale-ink);touch-action:none;flex:none}
+.is-clue-night .clue-scale-controller{--scale-ink:#aaa;--scale-line:#777}
+.clue-scale-controller button{display:flex;align-items:center;justify-content:center;border:0;border-radius:0;padding:0;background:transparent;color:inherit;font-family:inherit;cursor:pointer;touch-action:none}
+.clue-scale-controller .clue-scale-step{width:32px;height:36px;flex:none}
+.clue-scale-step svg{width:17px;height:17px;stroke-width:1.5}
+.clue-scale-controller button:hover{color:var(--accent-orange,#fff200)}
+.clue-scale-controller button:disabled{opacity:.25;cursor:default}
+.clue-scale-controller button:focus-visible,.clue-scale-thumb:focus-visible{outline:1px solid var(--accent-orange,#fff200);outline-offset:-2px}
+.clue-scale-track{position:relative;width:156px;height:36px;display:flex;flex:none}
+.clue-scale-rail{position:absolute;top:11.5px;left:12.5%;right:12.5%;height:1px;background:var(--scale-line);pointer-events:none}
+.clue-scale-controller .clue-scale-tick{position:relative;width:25%;height:36px;font-size:11px;font-weight:400}
+.clue-scale-tick>span{position:absolute;bottom:1px;line-height:12px}
+.clue-scale-tick i{position:absolute;left:calc(50% - .5px);top:8px;width:1px;height:8px;background:var(--scale-line)}
+.clue-scale-tick[data-indicated=true]{color:var(--accent-orange,#fff200)}
+.clue-scale-thumb{position:absolute;top:0;width:24px;height:24px;transform:translateX(-50%);display:grid;place-items:center;cursor:ew-resize;touch-action:none;transition:left .2s ease}
+.clue-scale-thumb span{width:6px;height:12px;background:var(--accent-orange,#fff200);pointer-events:none}
+.clue-scale-thumb[aria-disabled=true]{cursor:wait}
+.is-dragging .clue-scale-thumb{transition:none;cursor:grabbing}
+@media(max-width:600px){.clue-scale-controller{width:152px}.clue-scale-controller .clue-scale-step{width:24px}.clue-scale-track{width:96px}}
+@media(prefers-reduced-motion:reduce){.clue-scale-thumb{transition:none}}

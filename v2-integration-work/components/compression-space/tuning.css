@@ -1,0 +1,26 @@
+/* Scoped to the opt-in V2. No visible UI until the user presses F2. */
+.compression-tuning-panel {
+  position: absolute; z-index: 60; top: 16px; right: 16px;
+  width: 292px; max-width: calc(100% - 32px); box-sizing: border-box;
+  padding: 16px; color: #222; background: #fafafa;
+  border: 1px solid #b6b6b6; font-size: 12px; line-height: 1.5;
+  pointer-events: auto; touch-action: auto;
+  max-height: calc(100% - 32px); overflow-y: auto;
+}
+.compression-tuning-panel header {
+  display: flex; justify-content: space-between; align-items: center;
+  margin-bottom: 18px;
+}
+.compression-tuning-panel kbd { color: #777; font-size: 10px; }
+.compression-tuning-panel label {
+  display: flex; justify-content: space-between; gap: 12px;
+}
+.compression-tuning-panel output { color: #fff200; font-variant-numeric: tabular-nums; }
+.compression-tuning-panel input[type="range"] {
+  display: block; width: 100%; margin: 9px 0 18px;
+  padding: 0; accent-color: #fff200; cursor: ew-resize;
+}
+.compression-tuning-panel input:focus-visible { outline: 1px solid #fff200; outline-offset: 3px; }
+.compression-tuning-panel p { margin: 0; color: #777; font-size: 11px; }
+.lights-off .compression-tuning-panel { background: #181818; color: #eaeaea; border-color: #484848; }
+.lights-off .compression-tuning-panel p, .lights-off .compression-tuning-panel kbd { color: #aaa; }

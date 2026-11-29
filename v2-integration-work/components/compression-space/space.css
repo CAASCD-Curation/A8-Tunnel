@@ -1,0 +1,9 @@
+/* Only the new compression-space route uses these rules. */
+.compression-space-app .tunnel-layout { inset: 0; }
+.compression-space-pane { touch-action: none; }
+.compression-space-pane[data-look-dragging="true"],
+.compression-space-pane[data-look-dragging="true"] canvas { cursor:grabbing!important; }
+.tunnel-mode-switch{font:12px/1 Arial,sans-serif;letter-spacing:.03em}.tunnel-mode-switch:disabled{cursor:wait}.tunnel-mode-switch span{display:block;white-space:nowrap}
+.compression-space-world { position: absolute !important; inset: 0; width: 100% !important; height: 100% !important; }
+.compression-space-accessibility { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.compression-space-accessibility:focus-within { clip-path: none; width: auto; height: auto; bottom: 55px; left: 20px; max-height: 160px; overflow: auto; background: var(--panel-bg); z-index: 45; }

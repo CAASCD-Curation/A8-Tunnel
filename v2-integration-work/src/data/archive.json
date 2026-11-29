@@ -1,0 +1,7167 @@
+{
+  "meta": {
+    "title": "Tunnel Archive",
+    "concept": "隧道档案",
+    "totalEntries": 226,
+    "categories": [
+      {
+        "id": "E1",
+        "label": "入口"
+      },
+      {
+        "id": "MM",
+        "label": "隧道-毫米"
+      },
+      {
+        "id": "M",
+        "label": "隧道-米"
+      },
+      {
+        "id": "KM",
+        "label": "隧道-千米"
+      },
+      {
+        "id": "LY",
+        "label": "隧道-光年"
+      },
+      {
+        "id": "E2",
+        "label": "出口"
+      }
+    ],
+    "dataSource": "更新后-隧道.zip.xlsx",
+    "imageSource": "public/images/catalogue/"
+  },
+  "entries": [
+    {
+      "id": "E1-01",
+      "catalogueNumber": "E1-01",
+      "mappingKey": "E1-01",
+      "index": 1,
+      "category": "E1",
+      "categoryLabel": "入口",
+      "subcategory": "入口案例",
+      "scale": "E1",
+      "title": "《夜林》（Night Grove）",
+      "author": "阿伦·维森菲尔德（Aron Wiesenfeld）",
+      "source": "阿伦·维森菲尔德（Aron Wiesenfeld）",
+      "year": "2016",
+      "medium": "板上油画",
+      "domain": "板上油画",
+      "description": "画面中一个少女站在巨大的砖石拱洞/地下通道入口处，身体一半靠近建筑空间，一半面向完全漆黑的自然空间。她伸出手，面前漂浮着几个微弱的发光点。整个洞口几乎被处理成一块巨大的黑色区域，因此它已经不只是建筑结构，更像一个从现实通向未知世界的入口。",
+      "tunnelType": "虚构隧道",
+      "tunnelTypes": [
+        "虚构隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "阈限",
+        "想象",
+        "遮蔽"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/E1-01.jpg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/E1-01.jpg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "E1-02",
+      "catalogueNumber": "E1-02",
+      "mappingKey": "E1-02",
+      "index": 2,
+      "category": "E1",
+      "categoryLabel": "入口",
+      "subcategory": "入口案例",
+      "scale": "E1",
+      "title": "兔子洞壁画（Rabbit Hole）",
+      "author": "塞思（Seth，Julien Malland）",
+      "source": "塞思（Seth，Julien Malland）",
+      "year": "2022",
+      "medium": "错视画",
+      "domain": "错视画",
+      "description": "法国街头艺术家Seth在法国勒芒城市艺术节创作的错视壁画，横跨三栋建筑六层楼，以变形透视将死胡同墙面变成看似真实的隧道通道，内部绘有儿童探索形象。",
+      "tunnelType": "装置隧道",
+      "tunnelTypes": [
+        "装置隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "感知",
+        "想象",
+        "阈限"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/E1-02.jpg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/E1-02.jpg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "E1-03",
+      "catalogueNumber": "E1-03",
+      "mappingKey": "E1-03",
+      "index": 3,
+      "category": "E1",
+      "categoryLabel": "入口",
+      "subcategory": "入口案例",
+      "scale": "E1",
+      "title": "9¾站台",
+      "author": "j. K. Rowling",
+      "source": "j. K. Rowling",
+      "year": "1997",
+      "medium": "影视画面",
+      "domain": "影视画面",
+      "description": "在普通伦敦车站中，巫师直接穿过9与10站台之间的实体屏障，抵达隐藏站台。官方资料明确称它为麻瓜世界与魔法世界之间的“gateway”。",
+      "tunnelType": "虚构隧道",
+      "tunnelTypes": [
+        "虚构隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "阈限",
+        "跳转",
+        "遮蔽"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/E1-03.jpg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/E1-03.jpg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "E1-04",
+      "catalogueNumber": "E1-04",
+      "mappingKey": "E1-04",
+      "index": 4,
+      "category": "E1",
+      "categoryLabel": "入口",
+      "subcategory": "入口案例",
+      "scale": "E1",
+      "title": "兔子洞",
+      "author": "刘易斯·卡罗尔",
+      "source": "刘易斯·卡罗尔",
+      "year": "1865",
+      "medium": "电影画面",
+      "domain": "电影画面",
+      "description": "爱丽丝追随白兔坠入兔子洞，从现实世界进入规则、尺度和语言全部发生变化的仙境。大英图书馆也将“通过兔子洞进入魔法世界”作为故事核心入口。",
+      "tunnelType": "虚构隧道",
+      "tunnelTypes": [
+        "虚构隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "想象",
+        "感知"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/E1-04.jpg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/E1-04.jpg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "E1-05",
+      "catalogueNumber": "E1-05",
+      "mappingKey": "E1-05",
+      "index": 5,
+      "category": "E1",
+      "categoryLabel": "入口",
+      "subcategory": "入口案例",
+      "scale": "E1",
+      "title": "神隐隧道",
+      "author": "宫崎骏",
+      "source": "宫崎骏",
+      "year": "2001",
+      "medium": "电影画面",
+      "domain": "电影画面",
+      "description": "千寻一家穿过一处废弃建筑中的黑暗隧道，进入神灵世界。回程再次经过同一通道，使隧道成为现实与异界之间明确的边界。吉卜力官方确认影片于2001年上映。",
+      "tunnelType": "虚构隧道",
+      "tunnelTypes": [
+        "虚构隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "阈限",
+        "想象"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/E1-05.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/E1-05.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "E1-06",
+      "catalogueNumber": "E1-06",
+      "mappingKey": "E1-06",
+      "index": 6,
+      "category": "E1",
+      "categoryLabel": "入口",
+      "subcategory": "入口案例",
+      "scale": "E1",
+      "title": "传送管道",
+      "author": "任天堂",
+      "source": "任天堂",
+      "year": "1985",
+      "medium": "游戏机制、入口/出口",
+      "domain": "游戏机制、入口/出口",
+      "description": "初代《Super Mario Bros.》于1985年发行。马里奥可进入部分绿色管道，到达地下区域、隐藏空间或其他地点。任天堂开发者也将“进入管道并移动到别处”明确描述为系列早期重要的 warp 机制。",
+      "tunnelType": "虚构隧道",
+      "tunnelTypes": [
+        "虚构隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "跳转",
+        "联通"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/E1-06.jpg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/E1-06.jpg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "E1-07",
+      "catalogueNumber": "E1-07",
+      "mappingKey": "E1-07",
+      "index": 7,
+      "category": "E1",
+      "categoryLabel": "入口",
+      "subcategory": "入口案例",
+      "scale": "E1",
+      "title": "The Wedding Party",
+      "author": "阿伦·维森菲尔德（Aron Wiesenfeld）",
+      "source": "阿伦·维森菲尔德（Aron Wiesenfeld）",
+      "year": "2011",
+      "medium": "板上油画",
+      "domain": "板上油画",
+      "description": "作品将巨大的黑暗隧道与明亮雪地形成强烈对比。隧道不再只是交通设施，而更像一道通往未知的边界。微小、分散的人物停留在入口附近，却没有真正进入，使“进入”这一动作本身成为悬而未决的状态。隧道由此被转化为关于未知、等待、孤独与过渡的心理空间。",
+      "tunnelType": "虚构隧道",
+      "tunnelTypes": [
+        "虚构隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "阈限",
+        "异化"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/E1-07.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/E1-07.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "E1-08",
+      "catalogueNumber": "E1-08",
+      "mappingKey": "E1-08",
+      "index": 8,
+      "category": "E1",
+      "categoryLabel": "入口",
+      "subcategory": "入口案例",
+      "scale": "E1",
+      "title": "县界长长的隧道",
+      "author": "《雪国》，川端康成",
+      "source": "《雪国》，川端康成",
+      "year": "1935–1947",
+      "medium": "文学/叙事",
+      "domain": "文学/叙事",
+      "description": "穿过隧道进入“雪国”，象征现实世界与纯美/虚幻世界的界限",
+      "tunnelType": "虚构隧道",
+      "tunnelTypes": [
+        "虚构隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "阈限",
+        "想象"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/E1-08.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/E1-08.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "E1-09",
+      "catalogueNumber": "E1-09",
+      "mappingKey": "E1-09",
+      "index": 9,
+      "category": "E1",
+      "categoryLabel": "入口",
+      "subcategory": "入口案例",
+      "scale": "E1",
+      "title": "纳尼亚衣橱后通道",
+      "author": "《狮子、女巫和魔衣柜》，C.S. 刘易斯",
+      "source": "《狮子、女巫和魔衣柜》，C.S. 刘易斯",
+      "year": "1950",
+      "medium": "文学/叙事",
+      "domain": "文学/叙事",
+      "description": "虽是衣橱，但是“阈限通道”，象征童年、信仰与另一世界。",
+      "tunnelType": "虚构隧道",
+      "tunnelTypes": [
+        "虚构隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "阈限",
+        "想象"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/E1-09.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/E1-09.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "E1-10",
+      "catalogueNumber": "E1-10",
+      "mappingKey": "E1-10",
+      "index": 10,
+      "category": "E1",
+      "categoryLabel": "入口",
+      "subcategory": "入口案例",
+      "scale": "E1",
+      "title": "桃花源“山有小口”",
+      "author": "《桃花源记》，陶渊明",
+      "source": "《桃花源记》，陶渊明",
+      "year": "东晋（421年前后）",
+      "medium": "文学/叙事",
+      "domain": "文学/叙事",
+      "description": "山洞如隧道入口，象征乱世中的乌托邦、不可复得的理想社会。",
+      "tunnelType": "虚构隧道",
+      "tunnelTypes": [
+        "虚构隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "想象",
+        "阈限",
+        "生存"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/E1-10.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/E1-10.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "E1-11",
+      "catalogueNumber": "E1-11",
+      "mappingKey": "E1-11",
+      "index": 11,
+      "category": "E1",
+      "categoryLabel": "入口",
+      "subcategory": "入口案例",
+      "scale": "E1",
+      "title": "洛下洞穴 / 痴龙珠",
+      "author": "《幽明录》，刘义庆",
+      "source": "《幽明录》，刘义庆",
+      "year": "南朝宋（5世纪）",
+      "medium": "文学/叙事",
+      "domain": "文学/叙事",
+      "description": "人被推入洞穴，穿行九馆，出穴已至交州；洞穴是时空错位、仙凡交界的通道。",
+      "tunnelType": "虚构隧道",
+      "tunnelTypes": [
+        "虚构隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "折叠",
+        "跳转",
+        "阈限"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/E1-11.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/E1-11.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "E1-12",
+      "catalogueNumber": "E1-12",
+      "mappingKey": "E1-12",
+      "index": 12,
+      "category": "E1",
+      "categoryLabel": "入口",
+      "subcategory": "入口案例",
+      "scale": "E1",
+      "title": "游仙窟",
+      "author": "《游仙窟》，张鷟",
+      "source": "《游仙窟》，张鷟",
+      "year": "唐高宗时期（681–684）",
+      "medium": "文学/叙事",
+      "domain": "文学/叙事",
+      "description": "行旅入山窟遇仙姬，洞窟象征文人欲望、艳遇与仙凡边际。",
+      "tunnelType": "虚构隧道",
+      "tunnelTypes": [
+        "虚构隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "想象",
+        "阈限",
+        "交往"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/E1-12.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/E1-12.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "E1-13",
+      "catalogueNumber": "E1-13",
+      "mappingKey": "E1-13",
+      "index": 13,
+      "category": "E1",
+      "categoryLabel": "入口",
+      "subcategory": "入口案例",
+      "scale": "E1",
+      "title": "《一千零一夜》山中铁门洞窟",
+      "author": "一千零一夜》，阿拉伯-印度-波斯汇编",
+      "source": "一千零一夜》，阿拉伯-印度-波斯汇编",
+      "year": "8–14世纪定型",
+      "medium": "文学/叙事",
+      "domain": "文学/叙事",
+      "description": "蓝山铁门后拱形通道连向沙漠与精灵世界，洞道象征财富、禁忌、魔法地理。",
+      "tunnelType": "虚构隧道",
+      "tunnelTypes": [
+        "虚构隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "想象",
+        "阈限",
+        "遮蔽"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/E1-13.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/E1-13.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "E1-14",
+      "catalogueNumber": "E1-14",
+      "mappingKey": "E1-14",
+      "index": 14,
+      "category": "E1",
+      "categoryLabel": "入口",
+      "subcategory": "入口案例",
+      "scale": "E1",
+      "title": "波斯英雄地下铜城",
+      "author": "《伊斯坎达尔王书》/ 尼扎米《五卷诗》",
+      "source": "《伊斯坎达尔王书》/ 尼扎米《五卷诗》",
+      "year": "12世纪",
+      "medium": "文学/叙事",
+      "domain": "文学/叙事",
+      "description": "地下城与铜门通道象征哲人王对死亡、黑暗大陆的探测。",
+      "tunnelType": "虚构隧道",
+      "tunnelTypes": [
+        "虚构隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "想象",
+        "阈限"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/E1-14.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/E1-14.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "E1-15",
+      "catalogueNumber": "E1-15",
+      "mappingKey": "E1-15",
+      "index": 15,
+      "category": "E1",
+      "categoryLabel": "入口",
+      "subcategory": "入口案例",
+      "scale": "E1",
+      "title": "《聊斋志异》狐穴 / 鬼窟",
+      "author": "蒲松龄",
+      "source": "蒲松龄",
+      "year": "清康熙（1766刊）",
+      "medium": "文学/叙事",
+      "domain": "文学/叙事",
+      "description": "墙隙、墓道、狐洞是人鬼妖交界，象征欲望、报恩、阴间诉讼。",
+      "tunnelType": "虚构隧道",
+      "tunnelTypes": [
+        "虚构隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "阈限",
+        "想象",
+        "交往"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/E1-15.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/E1-15.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "E1-16",
+      "catalogueNumber": "E1-16",
+      "mappingKey": "E1-16",
+      "index": 16,
+      "category": "E1",
+      "categoryLabel": "入口",
+      "subcategory": "入口案例",
+      "scale": "E1",
+      "title": "任意门",
+      "author": "新位置—任意地点",
+      "source": "新位置—任意地点",
+      "year": "\t1973年",
+      "medium": "文学/叙事",
+      "domain": "文学/叙事",
+      "description": "\t任意门是《哆啦A梦》中最具代表性的秘密道具之一。使用者只需想象或说出目的地，打开门即可直接抵达另一空间，将原本需要经过的路程压缩为一次“开门—跨越”的动作。它取消了两地之间的连续路径，使空间从“需要穿行的距离”变成“可以瞬间跳转的界面”。",
+      "tunnelType": "虚构隧道",
+      "tunnelTypes": [
+        "虚构隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "跳转",
+        "折叠",
+        "联通"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/E1-16.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/E1-16.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "MM1-01",
+      "catalogueNumber": "MM1-01",
+      "mappingKey": "MM1-01",
+      "index": 17,
+      "category": "MM",
+      "categoryLabel": "隧道-毫米",
+      "subcategory": "材料与构造",
+      "scale": "MM",
+      "title": "《泰晤士河隧道内部纵切面图》",
+      "author": "马克·伊萨姆巴德·布鲁内尔 / 威廉·韦斯托尔",
+      "source": "马克·伊萨姆巴德·布鲁内尔 / 威廉·韦斯托尔",
+      "year": "1835年",
+      "medium": "历史彩色彩绘/手稿",
+      "domain": "历史彩色彩绘/手稿",
+      "description": "展现世界首条水下人行隧道结构与纵深剖面，盾构机掘进与双拱通道相映，是工业时代人类征服自然的工程史象征。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "构造",
+        "掘进"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/MM1-01.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/MM1-01.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "MM1-02",
+      "catalogueNumber": "MM1-02",
+      "mappingKey": "MM1-02",
+      "index": 18,
+      "category": "MM",
+      "categoryLabel": "隧道-毫米",
+      "subcategory": "材料与构造",
+      "scale": "MM",
+      "title": "泰晤士隧道水彩",
+      "author": "马克·布鲁内尔（Marc Brunel）",
+      "source": "马克·布鲁内尔（Marc Brunel）",
+      "year": "1835",
+      "medium": "水彩",
+      "domain": "水彩",
+      "description": "泰晤士隧道工程师布鲁内尔亲自绘制的水彩，展示隧道双拱结构、上方地质层与泰晤士河，人物穿行其中，是工程美学与艺术记录的结合。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "构造",
+        "感知"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/MM1-02.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/MM1-02.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "MM1-03",
+      "catalogueNumber": "MM1-03",
+      "mappingKey": "MM1-03",
+      "index": 19,
+      "category": "MM",
+      "categoryLabel": "隧道-毫米",
+      "subcategory": "材料与构造",
+      "scale": "MM",
+      "title": "费马恩海峡沉管隧道",
+      "author": "Femern A/S",
+      "source": "Femern A/S",
+      "year": "2020年代建设中",
+      "medium": "工程/基础设施",
+      "domain": "工程/基础设施",
+      "description": "工程将大型预制混凝土沉管单元在工厂制造，再沉放到海床沟槽中连接，体现工业化、模块化的海底隧道建造。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "构造",
+        "联通"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/MM1-03.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/MM1-03.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "MM1-04",
+      "catalogueNumber": "MM1-04",
+      "mappingKey": "MM1-04",
+      "index": 20,
+      "category": "MM",
+      "categoryLabel": "隧道-毫米",
+      "subcategory": "材料与构造",
+      "scale": "MM",
+      "title": "港珠澳大桥沉管隧道",
+      "author": "港珠澳大桥管理局",
+      "source": "港珠澳大桥管理局",
+      "year": "2009–2018",
+      "medium": "工程/基础设施",
+      "domain": "工程/基础设施",
+      "description": "海底隧道由33节大型沉管组成，施工整合深槽开挖、浮运沉放和毫米级对接控制。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "构造",
+        "输运"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/MM1-04.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/MM1-04.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "MM1-05",
+      "catalogueNumber": "MM1-05",
+      "mappingKey": "MM1-05",
+      "index": 21,
+      "category": "MM",
+      "categoryLabel": "隧道-毫米",
+      "subcategory": "材料与构造",
+      "scale": "MM",
+      "title": "伦敦横贯铁路预制混凝土管片",
+      "author": "Crossrail / BAM Ferrovial Kier",
+      "source": "Crossrail / BAM Ferrovial Kier",
+      "year": "2012年",
+      "medium": "工程材料与衬砌",
+      "domain": "工程材料与衬砌",
+      "description": "伦敦横贯铁路为约42千米的钻挖隧道生产约25万块预制混凝土管片；管片在盾构机后方拼成环，成为隧道承重衬砌。案例直观呈现毫米尺度的预制构件、接缝和精度如何决定城市级隧道的结构。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "构造",
+        "掘进"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/MM1-05.jpg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/MM1-05.jpg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "MM1-06",
+      "catalogueNumber": "MM1-06",
+      "mappingKey": "MM1-06",
+      "index": 22,
+      "category": "MM",
+      "categoryLabel": "隧道-毫米",
+      "subcategory": "材料与构造",
+      "scale": "MM",
+      "title": "英国高铁HS2北奥尔特隧道管片制造",
+      "author": "HS2 / PACADAR UK",
+      "source": "HS2 / PACADAR UK",
+      "year": "2022—2024年",
+      "medium": "预制构件与隧道结构",
+      "domain": "预制构件与隧道结构",
+      "description": "英国高铁HS2北奥尔特隧道所需的59,129块预制混凝土管片由肯特郡工厂浇筑，七块组成一环，共形成8,447环。工厂化制造、构件尺寸和接缝拼装共同决定长距离铁路隧道的稳定结构。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "构造",
+        "劳动"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/MM1-06.jpg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/MM1-06.jpg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "MM2-01",
+      "catalogueNumber": "MM2-01",
+      "mappingKey": "MM2-01",
+      "index": 23,
+      "category": "MM",
+      "categoryLabel": "隧道-毫米",
+      "subcategory": "工程与技术",
+      "scale": "MM",
+      "title": "《圣费尔南多铁路隧道开凿史》",
+      "author": "卡尔顿·沃特金斯 (Carleton Watkins)",
+      "source": "卡尔顿·沃特金斯 (Carleton Watkins)",
+      "year": "1876年",
+      "medium": "早期蛋白银盐摄影",
+      "domain": "早期蛋白银盐摄影",
+      "description": "真实记录南太平洋铁路穿过加州坚硬山体的最长隧道洞口与轨道，呈现工业文明开辟自然隘口的史诗级纪实景象。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "掘进",
+        "劳动",
+        "联通"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/MM2-01.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/MM2-01.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "MM2-02",
+      "catalogueNumber": "MM2-02",
+      "mappingKey": "MM2-02",
+      "index": 24,
+      "category": "MM",
+      "categoryLabel": "隧道-毫米",
+      "subcategory": "工程与技术",
+      "scale": "MM",
+      "title": "格雷特黑德盾构",
+      "author": "詹姆斯·亨利·格雷特黑德",
+      "source": "詹姆斯·亨利·格雷特黑德",
+      "year": "1870年代",
+      "medium": "工程技术史",
+      "domain": "工程技术史",
+      "description": "格雷特黑德将圆筒盾构、压缩空气作业与预制衬砌结合，推动盾构从早期实验走向城市软土地层中的实用施工。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "掘进",
+        "构造"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/MM2-02.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/MM2-02.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "MM2-03",
+      "catalogueNumber": "MM2-03",
+      "mappingKey": "MM2-03",
+      "index": 25,
+      "category": "MM",
+      "categoryLabel": "隧道-毫米",
+      "subcategory": "工程与技术",
+      "scale": "MM",
+      "title": "英法海底隧道TBM施工",
+      "author": "Eurotunnel / TransManche Link",
+      "source": "Eurotunnel / TransManche Link",
+      "year": "1988–1994",
+      "medium": "工程/基础设施",
+      "domain": "工程/基础设施",
+      "description": "英法两侧多台隧道掘进机相向开挖，在海峡白垩层中完成三条平行隧道，成为大规模机械化海底隧道施工的代表。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "掘进",
+        "联通"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/MM2-03.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/MM2-03.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "MM2-04",
+      "catalogueNumber": "MM2-04",
+      "mappingKey": "MM2-04",
+      "index": 26,
+      "category": "MM",
+      "categoryLabel": "隧道-毫米",
+      "subcategory": "工程与技术",
+      "scale": "MM",
+      "title": "圣哥达基线隧道TBM",
+      "author": "AlpTransit Gotthard AG",
+      "source": "AlpTransit Gotthard AG",
+      "year": "1999–2016",
+      "medium": "工程/基础设施",
+      "domain": "工程/基础设施",
+      "description": "工程采用大型硬岩TBM与钻爆法穿越阿尔卑斯山深部地层，并依靠高精度测量控制多个工作面汇合。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "掘进",
+        "构造"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/MM2-04.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/MM2-04.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "MM2-05",
+      "catalogueNumber": "MM2-05",
+      "mappingKey": "MM2-05",
+      "index": 27,
+      "category": "MM",
+      "categoryLabel": "隧道-毫米",
+      "subcategory": "工程与技术",
+      "scale": "MM",
+      "title": "青函隧道超前钻探与注浆",
+      "author": "日本国有铁道",
+      "source": "日本国有铁道",
+      "year": "1971–1988",
+      "medium": "工程/基础设施",
+      "domain": "工程/基础设施",
+      "description": "青函隧道在复杂海底地质中依靠超前钻探、排水和高压注浆控制涌水，展示长距离海底岩隧道的风险管理技术。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "掘进",
+        "构造",
+        "生存"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/MM2-05.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/MM2-05.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "MM2-06",
+      "catalogueNumber": "MM2-06",
+      "mappingKey": "MM2-06",
+      "index": 28,
+      "category": "MM",
+      "categoryLabel": "隧道-毫米",
+      "subcategory": "工程与技术",
+      "scale": "MM",
+      "title": "“伯莎”超大直径盾构",
+      "author": "WSDOT / Hitachi Zosen",
+      "source": "WSDOT / Hitachi Zosen",
+      "year": "2013–2017",
+      "medium": "工程/基础设施",
+      "domain": "工程/基础设施",
+      "description": "“伯莎”以约17.5米刀盘开挖西雅图SR 99隧道，其故障、维修井与复工过程体现超大直径盾构的复杂性。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "掘进",
+        "构造"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/MM2-06.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/MM2-06.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "MM2-07",
+      "catalogueNumber": "MM2-07",
+      "mappingKey": "MM2-07",
+      "index": 29,
+      "category": "MM",
+      "categoryLabel": "隧道-毫米",
+      "subcategory": "工程与技术",
+      "scale": "MM",
+      "title": "Crossrail盾构群",
+      "author": "Crossrail Ltd",
+      "source": "Crossrail Ltd",
+      "year": "2012–2015",
+      "medium": "工程/基础设施",
+      "domain": "工程/基础设施",
+      "description": "伦敦Crossrail使用八台TBM在密集城市地下同步掘进，通过预制管片、物流系统和监测技术控制施工影响。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "掘进",
+        "构造",
+        "输运"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/MM2-07.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/MM2-07.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "MM2-08",
+      "catalogueNumber": "MM2-08",
+      "mappingKey": "MM2-08",
+      "index": 30,
+      "category": "MM",
+      "categoryLabel": "隧道-毫米",
+      "subcategory": "工程与技术",
+      "scale": "MM",
+      "title": "布伦纳基线隧道施工系统",
+      "author": "BBT SE",
+      "source": "BBT SE",
+      "year": "2008–建设中",
+      "medium": "工程/基础设施",
+      "domain": "工程/基础设施",
+      "description": "项目通过勘探廊道、TBM、钻爆法与自动化监测共同组织阿尔卑斯山下的超长铁路隧道施工。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "掘进",
+        "构造"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/MM2-08.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/MM2-08.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "MM2-09",
+      "catalogueNumber": "MM2-09",
+      "mappingKey": "MM2-09",
+      "index": 31,
+      "category": "MM",
+      "categoryLabel": "隧道-毫米",
+      "subcategory": "工程与技术",
+      "scale": "MM",
+      "title": "新奥法（NATM）",
+      "author": "Ladislaus von Rabcewicz 等",
+      "source": "Ladislaus von Rabcewicz 等",
+      "year": "20世纪中期",
+      "medium": "工程技术史",
+      "domain": "工程技术史",
+      "description": "新奥法利用围岩自身承载能力，结合喷射混凝土、锚杆和持续监测，根据变形反馈调整支护。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "构造",
+        "掘进"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/MM2-09.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/MM2-09.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "MM2-10",
+      "catalogueNumber": "MM2-10",
+      "mappingKey": "MM2-10",
+      "index": 32,
+      "category": "MM",
+      "categoryLabel": "隧道-毫米",
+      "subcategory": "工程与技术",
+      "scale": "MM",
+      "title": "TBM 命名传统",
+      "author": "VTA / 多国隧道工程机构",
+      "source": "VTA / 多国隧道工程机构",
+      "year": "长期",
+      "medium": "工程/基础设施；民俗/大众文化",
+      "domain": "工程/基础设施；民俗/大众文化",
+      "description": "大型隧道掘进机开工前常被赋予女性名字，许多项目还向公众征名，以纪念当地人物或女性先驱。巨型工业机器因此获得人格与故事，施工过程也从纯技术行为变成可被社区参与、媒体报道和记忆的公共事件。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "掘进",
+        "交往",
+        "记忆"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/MM2-10.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/MM2-10.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "MM3-01",
+      "catalogueNumber": "MM3-01",
+      "mappingKey": "MM3-01",
+      "index": 33,
+      "category": "MM",
+      "categoryLabel": "隧道-毫米",
+      "subcategory": "工业与生产",
+      "scale": "MM",
+      "title": "《圣拉扎尔车站：蒸汽与隧道》",
+      "author": "克洛德·莫奈 (Claude Monet)",
+      "source": "克洛德·莫奈 (Claude Monet)",
+      "year": "1877年",
+      "medium": "布面油画",
+      "domain": "布面油画",
+      "description": "莫奈捕捉火车驶出烟雾弥漫的铁道隧道与车站穹顶的瞬息光色，展现工业文明带来的流动感知与现代性体验。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "感知",
+        "输运"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/MM3-01.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/MM3-01.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "MM3-02",
+      "catalogueNumber": "MM3-02",
+      "mappingKey": "MM3-02",
+      "index": 34,
+      "category": "MM",
+      "categoryLabel": "隧道-毫米",
+      "subcategory": "工业与生产",
+      "scale": "MM",
+      "title": "沃平隧道",
+      "author": "乔治·斯蒂芬森 / 利物浦—曼彻斯特铁路",
+      "source": "乔治·斯蒂芬森 / 利物浦—曼彻斯特铁路",
+      "year": "1829",
+      "medium": "铁路/工业遗产",
+      "domain": "铁路/工业遗产",
+      "description": "沃平隧道把利物浦港口与铁路货运系统直接连接，是早期铁路隧道参与工业城市物流组织的代表。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "输运",
+        "联通"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/MM3-02.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/MM3-02.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "MM3-03",
+      "catalogueNumber": "MM3-03",
+      "mappingKey": "MM3-03",
+      "index": 35,
+      "category": "MM",
+      "categoryLabel": "隧道-毫米",
+      "subcategory": "工业与生产",
+      "scale": "MM",
+      "title": "大都会铁路明挖回填段",
+      "author": "Metropolitan Railway",
+      "source": "Metropolitan Railway",
+      "year": "1860年代",
+      "medium": "城市交通史",
+      "domain": "城市交通史",
+      "description": "世界最早的城市地下铁路以明挖回填法沿街道施工，显示地铁如何随工业城市人口与通勤需求出现。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "构造",
+        "输运",
+        "联通"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/MM3-03.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/MM3-03.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "MM3-04",
+      "catalogueNumber": "MM3-04",
+      "mappingKey": "MM3-04",
+      "index": 36,
+      "category": "MM",
+      "categoryLabel": "隧道-毫米",
+      "subcategory": "工业与生产",
+      "scale": "MM",
+      "title": "巴泽尔杰特伦敦下水道",
+      "author": "Joseph Bazalgette",
+      "source": "Joseph Bazalgette",
+      "year": "1859–1875",
+      "medium": "市政工程史",
+      "domain": "市政工程史",
+      "description": "伦敦主干下水道将卫生改革、人口增长与地下基础设施结合，重塑工业城市的公共健康和日常生活。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "输运",
+        "生存"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/MM3-04.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/MM3-04.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "MM3-05",
+      "catalogueNumber": "MM3-05",
+      "mappingKey": "MM3-05",
+      "index": 37,
+      "category": "MM",
+      "categoryLabel": "隧道-毫米",
+      "subcategory": "工业与生产",
+      "scale": "MM",
+      "title": "芝加哥地下货运隧道网",
+      "author": "Chicago Tunnel Company",
+      "source": "Chicago Tunnel Company",
+      "year": "1899–1959",
+      "medium": "地下物流/工业史",
+      "domain": "地下物流/工业史",
+      "description": "窄轨电车在市中心建筑之间运输煤、灰渣和货物，展示地下物流网络对高密度商业城市的支持。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "输运",
+        "联通"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/MM3-05.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/MM3-05.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "MM3-06",
+      "catalogueNumber": "MM3-06",
+      "mappingKey": "MM3-06",
+      "index": 38,
+      "category": "MM",
+      "categoryLabel": "隧道-毫米",
+      "subcategory": "工业与生产",
+      "scale": "MM",
+      "title": "伦敦邮政铁路",
+      "author": "英国邮政总局",
+      "source": "英国邮政总局",
+      "year": "1927–2003",
+      "medium": "地下物流/邮政史",
+      "domain": "地下物流/邮政史",
+      "description": "无人驾驶小型列车在邮局之间输送邮件，将地下隧道转化为工业化信息物流流水线。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "输运",
+        "联通"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/MM3-06.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/MM3-06.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "MM3-07",
+      "catalogueNumber": "MM3-07",
+      "mappingKey": "MM3-07",
+      "index": 39,
+      "category": "MM",
+      "categoryLabel": "隧道-毫米",
+      "subcategory": "工业与生产",
+      "scale": "MM",
+      "title": "荷兰隧道通风系统",
+      "author": "Clifford Holland / Ole Singstad",
+      "source": "Clifford Holland / Ole Singstad",
+      "year": "1927",
+      "medium": "交通基础设施史",
+      "domain": "交通基础设施史",
+      "description": "荷兰隧道以机械通风解决汽车尾气问题，使长距离公路隧道成为现代城市交通的一部分。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "输运",
+        "生存",
+        "构造"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/MM3-07.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/MM3-07.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "MM3-08",
+      "catalogueNumber": "MM3-08",
+      "mappingKey": "MM3-08",
+      "index": 40,
+      "category": "MM",
+      "categoryLabel": "隧道-毫米",
+      "subcategory": "工业与生产",
+      "scale": "MM",
+      "title": "纽约第三输水隧道",
+      "author": "New York City Department of Environmental Protection",
+      "source": "New York City Department of Environmental Protection",
+      "year": "1970–建设中",
+      "medium": "城市供水/基础设施",
+      "domain": "城市供水/基础设施",
+      "description": "深层输水隧道在城市地下构成新的供水主干，反映大都市通过隐蔽工程保障人口与产业运转。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "输运",
+        "生存",
+        "遮蔽"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/MM3-08.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/MM3-08.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "MM3-09",
+      "catalogueNumber": "MM3-09",
+      "mappingKey": "MM3-09",
+      "index": 41,
+      "category": "MM",
+      "categoryLabel": "隧道-毫米",
+      "subcategory": "工业与生产",
+      "scale": "MM",
+      "title": "泰晤士潮汐隧道",
+      "author": "Tideway",
+      "source": "Tideway",
+      "year": "2016–2025",
+      "medium": "污水治理/基础设施",
+      "domain": "污水治理/基础设施",
+      "description": "伦敦新建深层截污隧道以减少合流制溢流进入泰晤士河，体现现代城市对工业时代下水道系统的再升级。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "输运",
+        "生存"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/MM3-09.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/MM3-09.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "MM3-10",
+      "catalogueNumber": "MM3-10",
+      "mappingKey": "MM3-10",
+      "index": 42,
+      "category": "MM",
+      "categoryLabel": "隧道-毫米",
+      "subcategory": "工业与生产",
+      "scale": "MM",
+      "title": "首都圈外郭放水路",
+      "author": "日本国土交通省",
+      "source": "日本国土交通省",
+      "year": "1993–2006",
+      "medium": "防洪/基础设施",
+      "domain": "防洪/基础设施",
+      "description": "东京外围的大型地下泄洪系统把河流洪水导入巨大竖井和调压水槽，是高度工业化城市应对极端降雨的地下机器。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "输运",
+        "生存",
+        "构造"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/MM3-10.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/MM3-10.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "MM3-11",
+      "catalogueNumber": "MM3-11",
+      "mappingKey": "MM3-11",
+      "index": 43,
+      "category": "MM",
+      "categoryLabel": "隧道-毫米",
+      "subcategory": "工业与生产",
+      "scale": "MM",
+      "title": "特拉华输水隧道",
+      "author": "New York City Board of Water Supply",
+      "source": "New York City Board of Water Supply",
+      "year": "1937–1945",
+      "medium": "城市供水/基础设施",
+      "domain": "城市供水/基础设施",
+      "description": "超长输水隧道把卡茨基尔水库系统连接到纽约，体现现代城市对远距离水资源和地下管网的依赖。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "输运",
+        "联通",
+        "生存"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/MM3-11.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/MM3-11.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "MM3-12",
+      "catalogueNumber": "MM3-12",
+      "mappingKey": "MM3-12",
+      "index": 44,
+      "category": "MM",
+      "categoryLabel": "隧道-毫米",
+      "subcategory": "工业与生产",
+      "scale": "MM",
+      "title": "Post 10 涵洞疏通视频",
+      "author": "YouTube / Post 10",
+      "source": "YouTube / Post 10",
+      "year": "2016–今",
+      "medium": "网络/数字文化；工程/基础设施",
+      "domain": "网络/数字文化；工程/基础设施",
+      "description": "创作者Post 10长期拍摄清理堵塞涵洞、排水口和地下水道的视频，积水突然被释放的过程吸引大量观众。原本枯燥的基础设施维护被网络转化成“解压内容”，让隧道式排水系统成为观看对象。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "劳动",
+        "输运",
+        "感知"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/MM3-12.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/MM3-12.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "MM3-13",
+      "catalogueNumber": "MM3-13",
+      "mappingKey": "MM3-13",
+      "index": 45,
+      "category": "MM",
+      "categoryLabel": "隧道-毫米",
+      "subcategory": "工业与生产",
+      "scale": "MM",
+      "title": "大型强子对撞机环形隧道",
+      "author": "CERN",
+      "source": "CERN",
+      "year": "1983年开建；后供LHC使用",
+      "medium": "科学基础设施",
+      "domain": "科学基础设施",
+      "description": "27公里环形隧道先后容纳LEP与LHC，将跨越法瑞边境的粒子实验设备组织为连续地下网络。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "循环",
+        "构造",
+        "联通"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/MM3-13.jpeg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/MM3-13.jpeg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "MM3-14",
+      "catalogueNumber": "MM3-14",
+      "mappingKey": "MM3-14",
+      "index": 46,
+      "category": "MM",
+      "categoryLabel": "隧道-毫米",
+      "subcategory": "工业与生产",
+      "scale": "MM",
+      "title": "伦敦电力隧道地下电缆系统",
+      "author": "National Grid / Skanska",
+      "source": "National Grid / Skanska",
+      "year": "2011—2017年",
+      "medium": "能源基础设施",
+      "domain": "能源基础设施",
+      "description": "英国国家电网第一期伦敦电力隧道在城市地下修建约32千米通道，集中敷设高压电缆并便于检修。它让隧道成为持续生产与分配城市能源的工业空间。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "输运",
+        "联通",
+        "劳动"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/MM3-14.jpg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/MM3-14.jpg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "M1-01",
+      "catalogueNumber": "M1-01",
+      "mappingKey": "M1-01",
+      "index": 47,
+      "category": "M",
+      "categoryLabel": "隧道-米",
+      "subcategory": "身体与行动",
+      "scale": "M",
+      "title": "《太阳隧道》",
+      "author": "南希·霍尔特 (Nancy Holt)",
+      "source": "南希·霍尔特 (Nancy Holt)",
+      "year": "1976年",
+      "medium": "混凝土巨型地景装置",
+      "domain": "混凝土巨型地景装置",
+      "description": "在犹他沙漠设置四根对齐冬夏至日落日出视线的巨型混凝土隧道，壁孔映射星座，将宇宙秩序尺度引入身体通道。",
+      "tunnelType": "装置隧道",
+      "tunnelTypes": [
+        "装置隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "感知",
+        "构造"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/M1-01.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/M1-01.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "M1-02",
+      "catalogueNumber": "M1-02",
+      "mappingKey": "M1-02",
+      "index": 48,
+      "category": "M",
+      "categoryLabel": "隧道-米",
+      "subcategory": "身体与行动",
+      "scale": "M",
+      "title": "《扭曲椭圆隧道》",
+      "author": "理查德·塞拉 (Richard Serra)",
+      "source": "理查德·塞拉 (Richard Serra)",
+      "year": "1996年",
+      "medium": "耐候钢巨型场地装置",
+      "domain": "耐候钢巨型场地装置",
+      "description": "倾斜的巨大耐候钢板拼合出蜿蜒的狭长隧道，观众穿行时感受到重力偏转与空间包裹带来的身体知觉震荡。",
+      "tunnelType": "装置隧道",
+      "tunnelTypes": [
+        "装置隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "感知",
+        "构造"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/M1-02.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/M1-02.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "M1-03",
+      "catalogueNumber": "M1-03",
+      "mappingKey": "M1-03",
+      "index": 49,
+      "category": "M",
+      "categoryLabel": "隧道-米",
+      "subcategory": "身体与行动",
+      "scale": "M",
+      "title": "《描绘圆锥的直线》",
+      "author": "安东尼·麦考尔 (Anthony McCall)",
+      "source": "安东尼·麦考尔 (Anthony McCall)",
+      "year": "1973年",
+      "medium": "结构电影与烟雾实体光隧道",
+      "domain": "结构电影与烟雾实体光隧道",
+      "description": "投影机在含烟雾空间中缓慢投射出一个渐扩的圆锥光束，将原本无形的光线塑造成触手可及的穿行光隧道。",
+      "tunnelType": "装置隧道",
+      "tunnelTypes": [
+        "装置隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "感知",
+        "构造"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/M1-03.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/M1-03.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "M1-04",
+      "catalogueNumber": "M1-04",
+      "mappingKey": "M1-04",
+      "index": 50,
+      "category": "M",
+      "categoryLabel": "隧道-米",
+      "subcategory": "身体与行动",
+      "scale": "M",
+      "title": "《狭长走廊与视频监控》",
+      "author": "布鲁斯·瑙曼 (Bruce Nauman)",
+      "source": "布鲁斯·瑙曼 (Bruce Nauman)",
+      "year": "1970年",
+      "medium": "狭长走廊与视频监控装置",
+      "domain": "狭长走廊与视频监控装置",
+      "description": "构建仅容一人勉强通过的极其狭窄的走廊隧道，配合延迟监控画面，激发观者幽闭恐惧与身体被控的心理张力。",
+      "tunnelType": "装置隧道",
+      "tunnelTypes": [
+        "装置隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "感知",
+        "异化",
+        "遮蔽"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/M1-04.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/M1-04.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "M1-05",
+      "catalogueNumber": "M1-05",
+      "mappingKey": "M1-05",
+      "index": 51,
+      "category": "M",
+      "categoryLabel": "隧道-米",
+      "subcategory": "身体与行动",
+      "scale": "M",
+      "title": "《试验场：不锈钢滑梯隧道》",
+      "author": "卡斯滕·霍勒 (Carsten Höller)",
+      "source": "卡斯滕·霍勒 (Carsten Höller)",
+      "year": "2006年",
+      "medium": "巨型管状滑梯装置",
+      "domain": "巨型管状滑梯装置",
+      "description": "在美术馆高空构建不锈钢透明管状滑梯隧道，让观众通过高速滑行体验失重感与肾上腺素飙升，打破观展冷漠。",
+      "tunnelType": "装置隧道",
+      "tunnelTypes": [
+        "装置隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "感知",
+        "输运"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/M1-05.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/M1-05.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "M1-06",
+      "catalogueNumber": "M1-06",
+      "mappingKey": "M1-06",
+      "index": 52,
+      "category": "M",
+      "categoryLabel": "隧道-米",
+      "subcategory": "身体与行动",
+      "scale": "M",
+      "title": "《罗丹坑：阿尔法天体隧道》",
+      "author": "詹姆斯·特瑞尔 (James Turrell)",
+      "source": "詹姆斯·特瑞尔 (James Turrell)",
+      "year": "1977年",
+      "medium": "死火山内部裸眼天体观测建筑隧道",
+      "domain": "死火山内部裸眼天体观测建筑隧道",
+      "description": "在死火山内部开凿数千英尺精密地下隧道，将日光、月光与特定天体轨迹聚焦于洞口，打造极致纯粹的宇宙感知场。",
+      "tunnelType": "装置隧道",
+      "tunnelTypes": [
+        "装置隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "感知",
+        "掘进",
+        "构造"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/M1-06.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/M1-06.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "M1-07",
+      "catalogueNumber": "M1-07",
+      "mappingKey": "M1-07",
+      "index": 53,
+      "category": "M",
+      "categoryLabel": "隧道-米",
+      "subcategory": "身体与行动",
+      "scale": "M",
+      "title": "你的盲人乘客（Your blind passenger）",
+      "author": "奥拉维尔·埃利亚松（Olafur Eliasson）",
+      "source": "奥拉维尔·埃利亚松（Olafur Eliasson）",
+      "year": "2010",
+      "medium": "装置艺术",
+      "domain": "装置艺术",
+      "description": "90米长的隧道装置，内部充满浓雾，能见度仅1.5米，观众需依赖视觉以外的感官定向，探索感知边界与身体与空间的关系。",
+      "tunnelType": "装置隧道",
+      "tunnelTypes": [
+        "装置隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "感知",
+        "遮蔽"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/M1-07.jpg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/M1-07.jpg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "M1-08",
+      "catalogueNumber": "M1-08",
+      "mappingKey": "M1-08",
+      "index": 54,
+      "category": "M",
+      "categoryLabel": "隧道-米",
+      "subcategory": "身体与行动",
+      "scale": "M",
+      "title": "单向色彩隧道（One-way colour tunnel）",
+      "author": "奥拉维尔·埃利亚松（Olafur Eliasson）",
+      "source": "奥拉维尔·埃利亚松（Olafur Eliasson）",
+      "year": "2007",
+      "medium": "装置艺术",
+      "domain": "装置艺术",
+      "description": "旧金山现代艺术博物馆的永久性装置，由三角形彩色玻璃构成的隧道形结构，二向色玻璃随视角变化呈现不同色彩，创造万花筒般的视觉体验。",
+      "tunnelType": "装置隧道",
+      "tunnelTypes": [
+        "装置隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "感知",
+        "构造"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/M1-08.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/M1-08.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "M1-09",
+      "catalogueNumber": "M1-09",
+      "mappingKey": "M1-09",
+      "index": 55,
+      "category": "M",
+      "categoryLabel": "隧道-米",
+      "subcategory": "身体与行动",
+      "scale": "M",
+      "title": "新桥洞穴（La Caverne du Pont Neuf）",
+      "author": "JR（法国街头艺术家）",
+      "source": "JR（法国街头艺术家）",
+      "year": "2026",
+      "medium": "公共艺术",
+      "domain": "公共艺术",
+      "description": "JR将巴黎最古老的新桥包裹成120米长的巨型洞穴装置，内部为岩石纹理的幽暗通道，结合声音、气味和增强现实，致敬克里斯托的包裹艺术。",
+      "tunnelType": "装置隧道",
+      "tunnelTypes": [
+        "装置隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "感知",
+        "想象",
+        "记忆"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/M1-09.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/M1-09.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "M1-10",
+      "catalogueNumber": "M1-10",
+      "mappingKey": "M1-10",
+      "index": 56,
+      "category": "M",
+      "categoryLabel": "隧道-米",
+      "subcategory": "身体与行动",
+      "scale": "M",
+      "title": "穿行（Passage）",
+      "author": "安东尼·葛姆雷（Antony Gormley）",
+      "source": "安东尼·葛姆雷（Antony Gormley）",
+      "year": "2016",
+      "medium": "装置",
+      "domain": "装置",
+      "description": "英国雕塑家葛姆雷以自身身体比例为蓝本，创造12米长的人形钢铁隧道，观众可进入其中穿行，在黑暗中体验身体内部空间与光的十字架。",
+      "tunnelType": "装置隧道",
+      "tunnelTypes": [
+        "装置隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "感知",
+        "阈限",
+        "构造"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/M1-10.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/M1-10.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "M1-11",
+      "catalogueNumber": "M1-11",
+      "mappingKey": "M1-11",
+      "index": 57,
+      "category": "M",
+      "categoryLabel": "隧道-米",
+      "subcategory": "身体与行动",
+      "scale": "M",
+      "title": "光隧道系列（Light Tunnel）",
+      "author": "詹姆斯·特瑞尔（James Turrell）",
+      "source": "詹姆斯·特瑞尔（James Turrell）",
+      "year": "当代",
+      "medium": "装置",
+      "domain": "装置",
+      "description": "美国光艺术家特瑞尔的标志性作品系列，以精确控制的光线在空间中创造看似具有质量和体积的光隧道，挑战观众对视觉与现实的认知。",
+      "tunnelType": "装置隧道",
+      "tunnelTypes": [
+        "装置隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "感知",
+        "想象"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/M1-11.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/M1-11.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "M1-12",
+      "catalogueNumber": "M1-12",
+      "mappingKey": "M1-12",
+      "index": 58,
+      "category": "M",
+      "categoryLabel": "隧道-米",
+      "subcategory": "身体与行动",
+      "scale": "M",
+      "title": "滑梯（The Slide）",
+      "author": "卡斯滕·霍勒（Carsten Höller）",
+      "source": "卡斯滕·霍勒（Carsten Höller）",
+      "year": "2016",
+      "medium": "互动装置",
+      "domain": "互动装置",
+      "description": "比利时艺术家为伦敦阿塞洛米塔尔轨道塔设计的178米长隧道滑梯，世界最高最长，40秒下降过程中12次转弯，透明段可瞥见城市景观，将雕塑转化为身体体验。",
+      "tunnelType": "装置隧道",
+      "tunnelTypes": [
+        "装置隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "感知",
+        "输运"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/M1-12.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/M1-12.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "M1-13",
+      "catalogueNumber": "M1-13",
+      "mappingKey": "M1-13",
+      "index": 59,
+      "category": "M",
+      "categoryLabel": "隧道-米",
+      "subcategory": "身体与行动",
+      "scale": "M",
+      "title": "穿越重重纸屏（Breaking through many paper screens）",
+      "author": "村上三郎（Saburo Murakami）",
+      "source": "村上三郎（Saburo Murakami）",
+      "year": "1956",
+      "medium": "行为艺术,具体派,突破,日本",
+      "domain": "行为艺术,具体派,突破,日本",
+      "description": "日本具体派艺术家村上三郎的标志性行为作品，将六张纸屏排成一排，艺术家猛力冲过每一张纸屏，以身体穿越纸张的瞬间行动挑战传统绘画边界，是行为艺术先驱。",
+      "tunnelType": "装置隧道",
+      "tunnelTypes": [
+        "装置隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "阈限",
+        "感知",
+        "构造"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/M1-13.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/M1-13.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "M1-14",
+      "catalogueNumber": "M1-14",
+      "mappingKey": "M1-14",
+      "index": 60,
+      "category": "M",
+      "categoryLabel": "隧道-米",
+      "subcategory": "身体与行动",
+      "scale": "M",
+      "title": "孤山秘密隧道",
+      "author": "《霍比特人》，托尔金",
+      "source": "《霍比特人》，托尔金",
+      "year": "1937",
+      "medium": "文学/叙事",
+      "domain": "文学/叙事",
+      "description": "比尔博与矮人钻入龙山隧道，象征冒险、潜行、贪欲与英雄成长。",
+      "tunnelType": "虚构隧道",
+      "tunnelTypes": [
+        "虚构隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "想象",
+        "遮蔽",
+        "阈限"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/M1-14.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/M1-14.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "M1-15",
+      "catalogueNumber": "M1-15",
+      "mappingKey": "M1-15",
+      "index": 61,
+      "category": "M",
+      "categoryLabel": "隧道-米",
+      "subcategory": "身体与行动",
+      "scale": "M",
+      "title": "高速隧道视觉催眠",
+      "author": "驾驶安全研究 / 短视频平台",
+      "source": "驾驶安全研究 / 短视频平台",
+      "year": "当代",
+      "medium": "网络/数字文化",
+      "domain": "网络/数字文化",
+      "description": "长隧道中灯具、墙面和车道线不断重复，会制造单调、速度错觉和注意力下降，因此一些隧道会刻意加入灯光分区。它提供了“重复如何改变时间感”的破题方向，也与网络循环影像高度相似。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "感知",
+        "循环"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/M1-15.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/M1-15.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "M1-16",
+      "catalogueNumber": "M1-16",
+      "mappingKey": "M1-16",
+      "index": 62,
+      "category": "M",
+      "categoryLabel": "隧道-米",
+      "subcategory": "身体与行动",
+      "scale": "M",
+      "title": "MRI 隧道幽闭恐惧",
+      "author": "医学影像研究",
+      "source": "医学影像研究",
+      "year": "现代",
+      "medium": "",
+      "domain": "",
+      "description": "MRI扫描仪的狭长筒形空间会让部分患者产生明显幽闭恐惧，设备直径、长度、噪声和照明都会影响体验。医疗机构因此发展开放式或短筒设备，说明“像隧道一样”的形态会直接改变人是否愿意接受治疗。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "感知",
+        "异化",
+        "构造"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/M1-16.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/M1-16.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "M1-17",
+      "catalogueNumber": "M1-17",
+      "mappingKey": "M1-17",
+      "index": 63,
+      "category": "M",
+      "categoryLabel": "隧道-米",
+      "subcategory": "身体与行动",
+      "scale": "M",
+      "title": "维也纳“十二音”隧道艺术",
+      "author": "维也纳公共艺术机构",
+      "source": "维也纳公共艺术机构",
+      "year": "2019–今",
+      "medium": "艺术/文化空间",
+      "domain": "艺术/文化空间",
+      "description": "维也纳中央车站附近一条120米通道安装连续彩色陶瓷模块，人在步行或骑行时会看到不断变化的视觉效果。作品必须通过移动才能成立，让“穿过隧道”本身成为观看艺术的方式，而不是到达展品前停下。",
+      "tunnelType": "装置隧道",
+      "tunnelTypes": [
+        "装置隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "感知",
+        "构造"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/M1-17.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/M1-17.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "M1-18",
+      "catalogueNumber": "M1-18",
+      "mappingKey": "M1-18",
+      "index": 64,
+      "category": "M",
+      "categoryLabel": "隧道-米",
+      "subcategory": "身体与行动",
+      "scale": "M",
+      "title": "纳蒂普蒂洞穴狭缝",
+      "author": "犹他州洞穴系统",
+      "source": "犹他州洞穴系统",
+      "year": "20世纪被系统探索",
+      "medium": "洞穴探险",
+      "domain": "洞穴探险",
+      "description": "极窄、曲折且方向难辨的洞道要求探险者匍匐和侧身移动，直接暴露身体尺度与通行风险。",
+      "tunnelType": "天然隧道",
+      "tunnelTypes": [
+        "天然隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "感知",
+        "生存"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/M1-18.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/M1-18.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "M1-19",
+      "catalogueNumber": "M1-19",
+      "mappingKey": "M1-19",
+      "index": 65,
+      "category": "M",
+      "categoryLabel": "隧道-米",
+      "subcategory": "身体与行动",
+      "scale": "M",
+      "title": "韩松洞",
+      "author": "越南广平省自然洞穴",
+      "source": "越南广平省自然洞穴",
+      "year": "2009年后广为勘测",
+      "medium": "洞穴/地理",
+      "domain": "洞穴/地理",
+      "description": "巨大的洞厅、地下河与塌陷天窗让人体显得极小，形成强烈的人与地下空间尺度对比。",
+      "tunnelType": "天然隧道",
+      "tunnelTypes": [
+        "天然隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "感知"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/M1-19.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/M1-19.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "M1-20",
+      "catalogueNumber": "M1-20",
+      "mappingKey": "M1-20",
+      "index": 66,
+      "category": "M",
+      "categoryLabel": "隧道-米",
+      "subcategory": "身体与行动",
+      "scale": "M",
+      "title": "西罗亚隧道",
+      "author": "古代耶路撒冷工程者",
+      "source": "古代耶路撒冷工程者",
+      "year": "约公元前8世纪",
+      "medium": "古代工程/考古",
+      "domain": "古代工程/考古",
+      "description": "狭长水道需要人在浅水中弯腰行走，身体通过方式与古代城市供水结构直接结合。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "感知",
+        "输运",
+        "构造"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/M1-20.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/M1-20.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "M1-21",
+      "catalogueNumber": "M1-21",
+      "mappingKey": "M1-21",
+      "index": 67,
+      "category": "M",
+      "categoryLabel": "隧道-米",
+      "subcategory": "身体与行动",
+      "scale": "M",
+      "title": "康果洞“魔鬼烟囱”",
+      "author": "南非康果洞穴系统",
+      "source": "南非康果洞穴系统",
+      "year": "19世纪起开放参观",
+      "medium": "洞穴/旅游",
+      "domain": "洞穴/旅游",
+      "description": "探险线路包含低矮、狭窄的通道，游客需弯腰、侧身和攀爬，洞穴体验由身体动作构成。",
+      "tunnelType": "天然隧道",
+      "tunnelTypes": [
+        "天然隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "感知"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/M1-21.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/M1-21.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "M1-22",
+      "catalogueNumber": "M1-22",
+      "mappingKey": "M1-22",
+      "index": 68,
+      "category": "M",
+      "categoryLabel": "隧道-米",
+      "subcategory": "身体与行动",
+      "scale": "M",
+      "title": "怀托摩萤火虫洞",
+      "author": "新西兰怀托摩洞穴系统",
+      "source": "新西兰怀托摩洞穴系统",
+      "year": "1887年起开发参观",
+      "medium": "洞穴/旅游",
+      "domain": "洞穴/旅游",
+      "description": "游客乘小船在黑暗地下河中缓慢移动，身体的漂流体验与洞顶发光生物共同形成感知通道。",
+      "tunnelType": "天然隧道",
+      "tunnelTypes": [
+        "天然隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "感知"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/M1-22.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/M1-22.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "M1-23",
+      "catalogueNumber": "M1-23",
+      "mappingKey": "M1-23",
+      "index": 69,
+      "category": "M",
+      "categoryLabel": "隧道-米",
+      "subcategory": "身体与行动",
+      "scale": "M",
+      "title": "Dos Ojos水下洞穴",
+      "author": "墨西哥尤卡坦洞穴系统",
+      "source": "墨西哥尤卡坦洞穴系统",
+      "year": "1980年代起勘探",
+      "medium": "洞穴潜水",
+      "domain": "洞穴潜水",
+      "description": "潜水者在充水洞道中依靠导引绳和呼吸设备通行，身体行动受水压、能见度和洞壁共同限制。",
+      "tunnelType": "天然隧道",
+      "tunnelTypes": [
+        "天然隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "感知",
+        "生存"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/M1-23.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/M1-23.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "M1-24",
+      "catalogueNumber": "M1-24",
+      "mappingKey": "M1-24",
+      "index": 70,
+      "category": "M",
+      "categoryLabel": "隧道-米",
+      "subcategory": "身体与行动",
+      "scale": "M",
+      "title": "Bonne Terre矿井潜水通道",
+      "author": "美国密苏里旧铅矿",
+      "source": "美国密苏里旧铅矿",
+      "year": "20世纪后期转为潜水场地",
+      "medium": "工业遗产/洞穴潜水",
+      "domain": "工业遗产/洞穴潜水",
+      "description": "废弃矿井被地下水淹没后形成柱廊般潜水路线，潜水者在人工开凿空间中重新学习方向与尺度。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "感知",
+        "记忆"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/M1-24.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/M1-24.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "M1-25",
+      "catalogueNumber": "M1-25",
+      "mappingKey": "M1-25",
+      "index": 71,
+      "category": "M",
+      "categoryLabel": "隧道-米",
+      "subcategory": "身体与行动",
+      "scale": "M",
+      "title": "水晶洞穴",
+      "author": "墨西哥奈卡矿山",
+      "source": "墨西哥奈卡矿山",
+      "year": "2000年发现",
+      "medium": "地质/矿业",
+      "domain": "地质/矿业",
+      "description": "高温高湿环境与巨型石膏晶体迫使进入者穿戴冷却装备并限制停留时间，身体成为环境尺度和危险的测量工具。",
+      "tunnelType": "天然隧道",
+      "tunnelTypes": [
+        "天然隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "生存",
+        "感知"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/M1-25.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/M1-25.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "M1-26",
+      "catalogueNumber": "M1-26",
+      "mappingKey": "M1-26",
+      "index": 72,
+      "category": "M",
+      "categoryLabel": "隧道-米",
+      "subcategory": "身体与行动",
+      "scale": "M",
+      "title": "贝尔热深渊",
+      "author": "法国韦科尔洞穴系统",
+      "source": "法国韦科尔洞穴系统",
+      "year": "1953年发现",
+      "medium": "洞穴探险",
+      "domain": "洞穴探险",
+      "description": "长距离垂直下降、狭窄通道和地下河要求绳索、攀爬与持续体力管理，是深洞通行的经典案例。",
+      "tunnelType": "天然隧道",
+      "tunnelTypes": [
+        "天然隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "生存",
+        "感知"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/M1-26.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/M1-26.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "M1-27",
+      "catalogueNumber": "M1-27",
+      "mappingKey": "M1-27",
+      "index": 73,
+      "category": "M",
+      "categoryLabel": "隧道-米",
+      "subcategory": "身体与行动",
+      "scale": "M",
+      "title": "韦廖夫金洞穴",
+      "author": "阿布哈兹洞穴探险队",
+      "source": "阿布哈兹洞穴探险队",
+      "year": "1968年发现，21世纪深入测量",
+      "medium": "洞穴探险",
+      "domain": "洞穴探险",
+      "description": "多段竖井、狭缝和地下水道构成极深路线，探险者需连续垂降、搬运和地下宿营。",
+      "tunnelType": "天然隧道",
+      "tunnelTypes": [
+        "天然隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "生存",
+        "感知",
+        "输运"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/M1-27.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/M1-27.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "M1-28",
+      "catalogueNumber": "M1-28",
+      "mappingKey": "M1-28",
+      "index": 74,
+      "category": "M",
+      "categoryLabel": "隧道-米",
+      "subcategory": "身体与行动",
+      "scale": "M",
+      "title": "巴塞罗那攀岩隧道",
+      "author": "Manolo Sánchez及当地攀岩者社群",
+      "source": "Manolo Sánchez及当地攀岩者社群",
+      "year": "1990年代初开始形成；2004年被正式认可为公共城市攀岩场地",
+      "medium": "城市公共空间改造 / 攀岩场地 / 基础设施再利用",
+      "domain": "城市公共空间改造 / 攀岩场地 / 基础设施再利用",
+      "description": "La Foixarda是一座位于巴塞罗那Montjuïc的旧交通隧道。20世纪90年代，攀岩者Manolo Sánchez及社群逐渐将其改造成免费的城市攀岩场。混凝土拱壁、涂鸦与数千个攀岩点共同构成独特的地下运动空间，使废弃基础设施成为持续生长的公共文化场所。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "感知",
+        "交往",
+        "构造"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/M1-28.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/M1-28.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "M1-29",
+      "catalogueNumber": "M1-29",
+      "mappingKey": "M1-29",
+      "index": 75,
+      "category": "M",
+      "categoryLabel": "隧道-米",
+      "subcategory": "身体与行动",
+      "scale": "M",
+      "title": "孔德步行隧道",
+      "author": " Kond Pedestrian Tunnel",
+      "source": " Kond Pedestrian Tunnel",
+      "year": "苏联时期–今",
+      "medium": "艺术/文化空间；建筑/公共空间",
+      "domain": "艺术/文化空间；建筑/公共空间",
+      "description": "隧道最直接的功能是穿过复杂坡地，把原本需要上下绕行的路线压缩成较短的水平通道。它体现“隧道”作为城市捷径的基本逻辑：不是为了地下本身，而是通过穿透地形重新组织距离。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "联通",
+        "感知"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/M1-29.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/M1-29.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "M1-30",
+      "catalogueNumber": "M1-30",
+      "mappingKey": "M1-30",
+      "index": 76,
+      "category": "M",
+      "categoryLabel": "隧道-米",
+      "subcategory": "身体与行动",
+      "scale": "M",
+      "title": "Cave Clan 地下探险社群",
+      "author": "VICE",
+      "source": "VICE",
+      "year": "1986–今",
+      "medium": "网络/数字文化",
+      "domain": "网络/数字文化",
+      "description": "澳大利亚Cave Clan从1980年代开始探索城市排水隧道，并通过地下聚会、刊物和后来的网站形成稳定社群。互联网让入口信息、照片和经验更易传播，也使隧道探险从小圈子发展成跨城市亚文化。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "交往",
+        "感知",
+        "遮蔽"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/M1-30.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/M1-30.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "M1-31",
+      "catalogueNumber": "M1-31",
+      "mappingKey": "M1-31",
+      "index": 77,
+      "category": "M",
+      "categoryLabel": "隧道-米",
+      "subcategory": "身体与行动",
+      "scale": "M",
+      "title": "GPS 隧道失效",
+      "author": "导航技术资料",
+      "source": "导航技术资料",
+      "year": "2000年代–今",
+      "medium": "网络/数字文化",
+      "domain": "网络/数字文化",
+      "description": "车辆进入隧道后卫星信号常会消失，但导航系统仍需要显示用户位置，于是会根据速度、方向和惯性数据继续推算。此时屏幕上的“你”可能不再是真实测量，而是算法预测出的数字替身。",
+      "tunnelType": "信息隧道",
+      "tunnelTypes": [
+        "信息隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "遮蔽",
+        "感知"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/M1-31.jpeg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/M1-31.jpeg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "M1-32",
+      "catalogueNumber": "M1-32",
+      "mappingKey": "M1-32",
+      "index": 78,
+      "category": "M",
+      "categoryLabel": "隧道-米",
+      "subcategory": "身体与行动",
+      "scale": "M",
+      "title": "Full Circle 地铁站圆形断面装置",
+      "author": "Knut Henrik Henriksen / Art on the Underground",
+      "source": "Knut Henrik Henriksen / Art on the Underground",
+      "year": "2009—2011年",
+      "medium": "公共艺术与身体感知",
+      "domain": "公共艺术与身体感知",
+      "description": "伦敦国王十字圣潘克拉斯地铁站的两处装置，把地道圆形断面被地面截去的部分以钢材重新放回乘客视野。行人在通道尽头接近作品时，能以身体尺度重新感知隧道的形状与边界。",
+      "tunnelType": "装置隧道",
+      "tunnelTypes": [
+        "装置隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "感知",
+        "构造"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/M1-32.jpg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/M1-32.jpg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "M2-01",
+      "catalogueNumber": "M2-01",
+      "mappingKey": "M2-01",
+      "index": 79,
+      "category": "M",
+      "categoryLabel": "隧道-米",
+      "subcategory": "劳动与生存",
+      "scale": "M",
+      "title": "深层连接（Deep Connections）",
+      "author": "肯·卡拉戈齐安（Ken Karagozian）",
+      "source": "肯·卡拉戈齐安（Ken Karagozian）",
+      "year": "1980s-2010s",
+      "medium": "纪实摄影",
+      "domain": "纪实摄影",
+      "description": "摄影师耗时30年记录洛杉矶地铁隧道建设，一万多张胶片精选成集，以中画幅相机捕捉地下施工的重型机械与工人劳作，呈现城市地下的宏大工程。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "劳动",
+        "掘进",
+        "构造"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/M2-01.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/M2-01.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "M2-02",
+      "catalogueNumber": "M2-02",
+      "mappingKey": "M2-02",
+      "index": 80,
+      "category": "M",
+      "categoryLabel": "隧道-米",
+      "subcategory": "劳动与生存",
+      "scale": "M",
+      "title": "冀中地道战系列",
+      "author": "石少华（中国摄影家）",
+      "source": "石少华（中国摄影家）",
+      "year": "1940s",
+      "medium": "纪实摄影",
+      "domain": "纪实摄影",
+      "description": "中国革命摄影先驱石少华在抗日战争时期深入冀中地道拍摄的系列作品，记录游击队员在地下隧道网络中的战斗生活，克服地道采光困难完成拍摄。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "生存",
+        "遮蔽",
+        "记忆"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/M2-02.jpg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/M2-02.jpg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "M2-03",
+      "catalogueNumber": "M2-03",
+      "mappingKey": "M2-03",
+      "index": 81,
+      "category": "M",
+      "categoryLabel": "隧道-米",
+      "subcategory": "劳动与生存",
+      "scale": "M",
+      "title": "防空洞",
+      "author": "老舍《四世同堂》",
+      "source": "老舍《四世同堂》",
+      "year": "1944–1950",
+      "medium": "文学/叙事",
+      "domain": "文学/叙事",
+      "description": "北平人防空洞通道象征沦陷区恐惧、苟活与民族屈辱。",
+      "tunnelType": "虚构隧道",
+      "tunnelTypes": [
+        "虚构隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "生存",
+        "异化"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/M2-03.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/M2-03.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "M2-04",
+      "catalogueNumber": "M2-04",
+      "mappingKey": "M2-04",
+      "index": 82,
+      "category": "M",
+      "categoryLabel": "隧道-米",
+      "subcategory": "劳动与生存",
+      "scale": "M",
+      "title": "永木地道",
+      "author": "越南永木村居民",
+      "source": "越南永木村居民",
+      "year": "1960年代",
+      "medium": "战争史/民防工程",
+      "domain": "战争史/民防工程",
+      "description": "村民在轰炸环境中修建地下居住、医疗和生产空间，使隧道成为战争中的集体避难与持续生活设施。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "生存",
+        "交往",
+        "遮蔽"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/M2-04.jpeg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/M2-04.jpeg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "M2-05",
+      "catalogueNumber": "M2-05",
+      "mappingKey": "M2-05",
+      "index": 83,
+      "category": "M",
+      "categoryLabel": "隧道-米",
+      "subcategory": "劳动与生存",
+      "scale": "M",
+      "title": "萨拉热窝希望隧道",
+      "author": "波斯尼亚军队与萨拉热窝居民",
+      "source": "波斯尼亚军队与萨拉热窝居民",
+      "year": "1993",
+      "medium": "战争史/城市生存",
+      "domain": "战争史/城市生存",
+      "description": "围城期间，隧道穿过机场下方连接被切断的城市区域，用于运输物资、人员和信息。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "生存",
+        "输运",
+        "联通"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/M2-05.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/M2-05.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "M2-06",
+      "catalogueNumber": "M2-06",
+      "mappingKey": "M2-06",
+      "index": 84,
+      "category": "M",
+      "categoryLabel": "隧道-米",
+      "subcategory": "劳动与生存",
+      "scale": "M",
+      "title": "“大逃亡”战俘营隧道",
+      "author": "Stalag Luft III盟军战俘",
+      "source": "Stalag Luft III盟军战俘",
+      "year": "1943–1944",
+      "medium": "第二次世界大战史",
+      "domain": "第二次世界大战史",
+      "description": "战俘秘密修建Tom、Dick和Harry三条逃亡隧道，以隐蔽排土、通风和轨道系统组织集体越狱。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "生存",
+        "掘进",
+        "遮蔽"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/M2-06.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/M2-06.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "M2-07",
+      "catalogueNumber": "M2-07",
+      "mappingKey": "M2-07",
+      "index": 85,
+      "category": "M",
+      "categoryLabel": "隧道-米",
+      "subcategory": "劳动与生存",
+      "scale": "M",
+      "title": "华沙起义下水道路线",
+      "author": "波兰家乡军与华沙市民",
+      "source": "波兰家乡军与华沙市民",
+      "year": "1944",
+      "medium": "战争史/城市基础设施",
+      "domain": "战争史/城市基础设施",
+      "description": "起义者利用城市下水道在被封锁的街区之间转移人员和信息，公共设施被临时转化为抵抗网络。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "生存",
+        "输运",
+        "遮蔽"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/M2-07.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/M2-07.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "M2-08",
+      "catalogueNumber": "M2-08",
+      "mappingKey": "M2-08",
+      "index": 86,
+      "category": "M",
+      "categoryLabel": "隧道-米",
+      "subcategory": "劳动与生存",
+      "scale": "M",
+      "title": "波纳里逃亡隧道",
+      "author": "波纳里焚尸队囚犯",
+      "source": "波纳里焚尸队囚犯",
+      "year": "1944",
+      "medium": "大屠杀史/逃亡",
+      "domain": "大屠杀史/逃亡",
+      "description": "被迫处理尸体的囚犯用手工工具挖出逃亡隧道，少数人由此逃离纳粹杀戮现场。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "生存",
+        "劳动",
+        "掘进"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/M2-08.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/M2-08.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "M2-09",
+      "catalogueNumber": "M2-09",
+      "mappingKey": "M2-09",
+      "index": 87,
+      "category": "M",
+      "categoryLabel": "隧道-米",
+      "subcategory": "劳动与生存",
+      "scale": "M",
+      "title": "下水道逃亡地道",
+      "author": "《地下人》（The Man Who Lived Underground），理查德·赖特",
+      "source": "《地下人》（The Man Who Lived Underground），理查德·赖特",
+      "year": "1944",
+      "medium": "文学/叙事",
+      "domain": "文学/叙事",
+      "description": "下水道如道德灰色隧道，象征罪、清白、社会排斥与精神流亡。",
+      "tunnelType": "虚构隧道",
+      "tunnelTypes": [
+        "虚构隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "生存",
+        "异化",
+        "遮蔽"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/M2-09.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/M2-09.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "M2-10",
+      "catalogueNumber": "M2-10",
+      "mappingKey": "M2-10",
+      "index": 88,
+      "category": "M",
+      "categoryLabel": "隧道-米",
+      "subcategory": "劳动与生存",
+      "scale": "M",
+      "title": "地下二次元 / 下水道少年",
+      "author": "绵矢莉莎《Install》、金原瞳等“地狱门”式都市写作",
+      "source": "绵矢莉莎《Install》、金原瞳等“地狱门”式都市写作",
+      "year": "2000年代",
+      "medium": "文学/叙事",
+      "domain": "文学/叙事",
+      "description": "地下通道象征青少年逃避、城市匿名、身体与网络边界。",
+      "tunnelType": "虚构隧道",
+      "tunnelTypes": [
+        "虚构隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "异化",
+        "遮蔽",
+        "阈限"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/M2-10.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/M2-10.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "M2-11",
+      "catalogueNumber": "M2-11",
+      "mappingKey": "M2-11",
+      "index": 89,
+      "category": "M",
+      "categoryLabel": "隧道-米",
+      "subcategory": "劳动与生存",
+      "scale": "M",
+      "title": "挖凿 / 查科战俘地道",
+      "author": "《挖掘》（La excavación），奥古斯托·罗亚·巴斯托斯",
+      "source": "《挖掘》（La excavación），奥古斯托·罗亚·巴斯托斯",
+      "year": "1953",
+      "medium": "文学/叙事",
+      "domain": "文学/叙事",
+      "description": "战俘挖逃亡隧道，地道象征罪、希望、被嘲弄的自由。",
+      "tunnelType": "虚构隧道",
+      "tunnelTypes": [
+        "虚构隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "生存",
+        "掘进",
+        "异化"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/M2-11.jpeg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/M2-11.jpeg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "M2-12",
+      "catalogueNumber": "M2-12",
+      "mappingKey": "M2-12",
+      "index": 90,
+      "category": "M",
+      "categoryLabel": "隧道-米",
+      "subcategory": "劳动与生存",
+      "scale": "M",
+      "title": "越战“Tunnel Rats”",
+      "author": "军事历史资料",
+      "source": "军事历史资料",
+      "year": "1960年代–1970年代",
+      "medium": "社会/政治",
+      "domain": "社会/政治",
+      "description": "越战期间，美澳等军队出现专门进入狭窄地道搜索、侦察和清除目标的“Tunnel Rats”。这种工作极度依赖身体尺寸、心理承受和近距离判断，隧道因此直接创造了一种特殊职业身份与地下作战文化。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "劳动",
+        "生存",
+        "感知"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/M2-12.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/M2-12.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "M2-13",
+      "catalogueNumber": "M2-13",
+      "mappingKey": "M2-13",
+      "index": 91,
+      "category": "M",
+      "categoryLabel": "隧道-米",
+      "subcategory": "劳动与生存",
+      "scale": "M",
+      "title": "压缩空气隧道病",
+      "author": "职业医学研究",
+      "source": "职业医学研究",
+      "year": "19世纪末–20世纪",
+      "medium": "工程/基础设施；身体/医学",
+      "domain": "工程/基础设施；身体/医学",
+      "description": "早期水下隧道施工常用高压空气阻止地下水进入，工人离开高压环境过快会出现严重减压病，因此曾被称为“隧道病”。现代职业安全制度的一部分，正是从这些地下劳动者身体遭受的风险中逐步形成。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "劳动",
+        "生存"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/M2-13.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/M2-13.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "M2-14",
+      "catalogueNumber": "M2-14",
+      "mappingKey": "M2-14",
+      "index": 92,
+      "category": "M",
+      "categoryLabel": "隧道-米",
+      "subcategory": "劳动与生存",
+      "scale": "M",
+      "title": "运河隧道 Legging",
+      "author": "英国运河与河流信托",
+      "source": "英国运河与河流信托",
+      "year": "18–19世纪",
+      "medium": "工程/基础设施",
+      "domain": "工程/基础设施",
+      "description": "早期没有拖船或机械动力时，英国运河工人会躺在船板上，用双脚蹬隧道墙壁把船向前推，这种方法被称为“legging”。人的身体直接成为推进装置，显示狭窄隧道如何迫使交通产生完全不同于地面的劳动方式。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "劳动",
+        "输运",
+        "感知"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/M2-14.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/M2-14.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "M2-15",
+      "catalogueNumber": "M2-15",
+      "mappingKey": "M2-15",
+      "index": 93,
+      "category": "M",
+      "categoryLabel": "隧道-米",
+      "subcategory": "劳动与生存",
+      "scale": "M",
+      "title": "惠灵顿隧道鸣笛",
+      "author": "新西兰国家广播电台",
+      "source": "新西兰国家广播电台",
+      "year": "1931–今",
+      "medium": "网络/数字文化；民俗/大众文化；建筑/公共空间",
+      "domain": "网络/数字文化；民俗/大众文化；建筑/公共空间",
+      "description": "新西兰惠灵顿Mount Victoria隧道长期流行驾车时鸣笛的习惯，关于起源存在工人警示、纪念死者等多种说法。这个行为同时被部分居民视为传统、被行人与政府视为噪声，形成典型的公共空间习俗冲突。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "交往",
+        "记忆",
+        "感知"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/M2-15.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/M2-15.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "M2-16",
+      "catalogueNumber": "M2-16",
+      "mappingKey": "M2-16",
+      "index": 94,
+      "category": "M",
+      "categoryLabel": "隧道-米",
+      "subcategory": "劳动与生存",
+      "scale": "M",
+      "title": "鹰巢隧道灾难",
+      "author": "Union Carbide承包工程工人",
+      "source": "Union Carbide承包工程工人",
+      "year": "1930–1931",
+      "medium": "劳工史/工业灾难",
+      "domain": "劳工史/工业灾难",
+      "description": "工人在缺乏防护的高硅尘环境中开挖隧道，大量人员罹患矽肺，成为美国劳工安全史的重要事件。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "劳动",
+        "生存",
+        "掘进"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/M2-16.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/M2-16.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "M2-17",
+      "catalogueNumber": "M2-17",
+      "mappingKey": "M2-17",
+      "index": 95,
+      "category": "M",
+      "categoryLabel": "隧道-米",
+      "subcategory": "劳动与生存",
+      "scale": "M",
+      "title": "2010年智利矿工救援",
+      "author": "圣何塞铜金矿矿工与国际救援团队",
+      "source": "圣何塞铜金矿矿工与国际救援团队",
+      "year": "2010",
+      "medium": "矿业/救援史",
+      "domain": "矿业/救援史",
+      "description": "33名矿工在地下约700米处被困69天，依靠狭窄钻孔补给并最终通过救生舱升井。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "生存",
+        "劳动",
+        "输运"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/M2-17.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/M2-17.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "M2-18",
+      "catalogueNumber": "M2-18",
+      "mappingKey": "M2-18",
+      "index": 96,
+      "category": "M",
+      "categoryLabel": "隧道-米",
+      "subcategory": "劳动与生存",
+      "scale": "M",
+      "title": "奎克里克矿难救援",
+      "author": "美国宾夕法尼亚州矿工与救援队",
+      "source": "美国宾夕法尼亚州矿工与救援队",
+      "year": "2002",
+      "medium": "矿业/救援史",
+      "domain": "矿业/救援史",
+      "description": "九名矿工因误入积水旧矿区被困，救援人员钻设竖井并用救生舱逐一撤离。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "生存",
+        "掘进",
+        "输运"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/M2-18.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/M2-18.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "M2-19",
+      "catalogueNumber": "M2-19",
+      "mappingKey": "M2-19",
+      "index": 97,
+      "category": "M",
+      "categoryLabel": "隧道-米",
+      "subcategory": "劳动与生存",
+      "scale": "M",
+      "title": "派克河矿难",
+      "author": "Pike River Coal矿工",
+      "source": "Pike River Coal矿工",
+      "year": "2010",
+      "medium": "矿业/工业灾难",
+      "domain": "矿业/工业灾难",
+      "description": "新西兰煤矿爆炸造成29名矿工死亡，后续长期封闭与调查凸显地下劳动、通风和救援条件的脆弱性。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "劳动",
+        "生存",
+        "记忆"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/M2-19.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/M2-19.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "M2-20",
+      "catalogueNumber": "M2-20",
+      "mappingKey": "M2-20",
+      "index": 98,
+      "category": "M",
+      "categoryLabel": "隧道-米",
+      "subcategory": "劳动与生存",
+      "scale": "M",
+      "title": "维利奇卡盐矿",
+      "author": "波兰历代盐矿工人",
+      "source": "波兰历代盐矿工人",
+      "year": "13世纪–1996",
+      "medium": "矿业史/文化遗产",
+      "domain": "矿业史/文化遗产",
+      "description": "矿工在地下开采盐层并雕刻礼拜堂、雕像和生活空间，劳动过程形成延续数百年的地下文化。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "劳动",
+        "记忆",
+        "构造"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/M2-20.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/M2-20.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "M2-21",
+      "catalogueNumber": "M2-21",
+      "mappingKey": "M2-21",
+      "index": 99,
+      "category": "M",
+      "categoryLabel": "隧道-米",
+      "subcategory": "劳动与生存",
+      "scale": "M",
+      "title": "克乌拉盐矿",
+      "author": "巴基斯坦旁遮普盐矿工人",
+      "source": "巴基斯坦旁遮普盐矿工人",
+      "year": "古代开采，19世纪工业化",
+      "medium": "矿业史",
+      "domain": "矿业史",
+      "description": "大规模地下盐层开采形成长距离巷道、作业空间与矿工社区，体现身体劳动与地质材料的直接关系。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "劳动",
+        "掘进",
+        "交往"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/M2-21.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/M2-21.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "M2-22",
+      "catalogueNumber": "M2-22",
+      "mappingKey": "M2-22",
+      "index": 100,
+      "category": "M",
+      "categoryLabel": "隧道-米",
+      "subcategory": "劳动与生存",
+      "scale": "M",
+      "title": "伦敦地铁防空避难生活",
+      "author": "伦敦市民 / London Underground",
+      "source": "伦敦市民 / London Underground",
+      "year": "1940–1945",
+      "medium": "战争史/城市生活",
+      "domain": "战争史/城市生活",
+      "description": "空袭期间，大量市民在地铁站台和隧道中睡眠、进食与等待，使交通空间转化为临时集体居所。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "生存",
+        "交往",
+        "记忆"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/M2-22.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/M2-22.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "M2-23",
+      "catalogueNumber": "M2-23",
+      "mappingKey": "M2-23",
+      "index": 101,
+      "category": "M",
+      "categoryLabel": "隧道-米",
+      "subcategory": "劳动与生存",
+      "scale": "M",
+      "title": "代林库尤地下城",
+      "author": "卡帕多西亚历代居民",
+      "source": "卡帕多西亚历代居民",
+      "year": "古代–中世纪",
+      "medium": "地下聚落/防御",
+      "domain": "地下聚落/防御",
+      "description": "多层地下空间包含居室、储藏、通风井和封门石，可在冲突时期容纳社区长期避难。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "生存",
+        "遮蔽",
+        "构造"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/M2-23.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/M2-23.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "M2-24",
+      "catalogueNumber": "M2-24",
+      "mappingKey": "M2-24",
+      "index": 102,
+      "category": "M",
+      "categoryLabel": "隧道-米",
+      "subcategory": "劳动与生存",
+      "scale": "M",
+      "title": "库伯佩迪地下住宅",
+      "author": "澳大利亚蛋白石矿工社区",
+      "source": "澳大利亚蛋白石矿工社区",
+      "year": "20世纪–今",
+      "medium": "矿业社区/地下居住",
+      "domain": "矿业社区/地下居住",
+      "description": "矿工利用开采形成的洞室建造住宅、教堂和商店，以地下恒温环境应对沙漠高温。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "生存",
+        "劳动",
+        "构造"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/M2-24.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/M2-24.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "M2-25",
+      "catalogueNumber": "M2-25",
+      "mappingKey": "M2-25",
+      "index": 103,
+      "category": "M",
+      "categoryLabel": "隧道-米",
+      "subcategory": "劳动与生存",
+      "scale": "M",
+      "title": "北京地下城",
+      "author": "北京市民防工程",
+      "source": "北京市民防工程",
+      "year": "1969–1979",
+      "medium": "民防/地下城市",
+      "domain": "民防/地下城市",
+      "description": "大规模地下通道、仓储和避难设施为战争威胁下的城市生存准备，后来部分空间被用于居住和商业。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "生存",
+        "遮蔽",
+        "记忆"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/M2-25.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/M2-25.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "M2-26",
+      "catalogueNumber": "M2-26",
+      "mappingKey": "M2-26",
+      "index": 104,
+      "category": "M",
+      "categoryLabel": "隧道-米",
+      "subcategory": "劳动与生存",
+      "scale": "M",
+      "title": "巴黎下水道",
+      "author": "雨果\n《悲惨世界》",
+      "source": "雨果\n《悲惨世界》",
+      "year": "",
+      "medium": "文学 / 城市文化 / 社会批判",
+      "domain": "文学 / 城市文化 / 社会批判",
+      "description": "雨果将巴黎下水道称为“一座城市的良心”。地面上的繁华与秩序，在地下显露出被隐藏的污秽和社会现实。地面象征社会秩序，却发生了杀戮。地下充满污秽，却发生了无私的拯救。地面象征社会秩序，却发生了杀戮。地下充满污秽，却发生了无私的拯救。",
+      "tunnelType": "虚构隧道",
+      "tunnelTypes": [
+        "虚构隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "生存",
+        "异化",
+        "遮蔽"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/M2-26.jpeg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/M2-26.jpeg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "M2-27",
+      "catalogueNumber": "M2-27",
+      "mappingKey": "M2-27",
+      "index": 105,
+      "category": "M",
+      "categoryLabel": "隧道-米",
+      "subcategory": "劳动与生存",
+      "scale": "M",
+      "title": "矿井诗",
+      "author": "《煤矿工人》，左翼新诗（蒲风等）",
+      "source": "《煤矿工人》，左翼新诗（蒲风等）",
+      "year": "1930年代",
+      "medium": "文学/叙事",
+      "domain": "文学/叙事",
+      "description": "矿道象征被压榨阶级、黑暗劳动与地火。",
+      "tunnelType": "隐喻隧道",
+      "tunnelTypes": [
+        "隐喻隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "劳动",
+        "异化",
+        "想象"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/M2-27.jpg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/M2-27.jpg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "M2-28",
+      "catalogueNumber": "M2-28",
+      "mappingKey": "M2-28",
+      "index": 106,
+      "category": "M",
+      "categoryLabel": "隧道-米",
+      "subcategory": "劳动与生存",
+      "scale": "M",
+      "title": "白教堂“脂肪山”",
+      "author": "伦敦博物馆 / 泰晤士水务",
+      "source": "伦敦博物馆 / 泰晤士水务",
+      "year": "2017",
+      "medium": "工程/基础设施",
+      "domain": "工程/基础设施",
+      "description": "伦敦白教堂下水道发现约250米长的巨大“脂肪山”，由油脂、湿巾等日常消费废弃物堆积形成，并被博物馆收藏展示。地下隧道在这里像城市肠道，让看不见的消费后果突然以实体怪物的形式出现。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "遮蔽",
+        "输运",
+        "记忆"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/M2-28.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/M2-28.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "M2-29",
+      "catalogueNumber": "M2-29",
+      "mappingKey": "M2-29",
+      "index": 107,
+      "category": "M",
+      "categoryLabel": "隧道-米",
+      "subcategory": "劳动与生存",
+      "scale": "M",
+      "title": "Cu Chi Tunnels（古芝地道）",
+      "author": "越南古芝地区当地居民及越南抗法、抗美战争时期的抵抗力量共同修建。",
+      "source": "越南古芝地区当地居民及越南抗法、抗美战争时期的抵抗力量共同修建。",
+      "year": "1945—1975",
+      "medium": "地下建筑",
+      "domain": "地下建筑",
+      "description": "古芝地道是越南战争时期形成的大型地下交通与防御网络。当地居民利用简单工具人工挖掘，将分散的地下通道连接成多层系统，内部设有生活区、厨房、医疗室、储藏室和指挥空间，形成了一个隐蔽于地表之下的「地下村庄」。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "生存",
+        "掘进",
+        "遮蔽"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/M2-29.jpeg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/M2-29.jpeg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "M2-30",
+      "catalogueNumber": "M2-30",
+      "mappingKey": "M2-30",
+      "index": 108,
+      "category": "M",
+      "categoryLabel": "隧道-米",
+      "subcategory": "劳动与生存",
+      "scale": "M",
+      "title": "Burro Schmidt Tunnel（驴子施密特隧道）",
+      "author": "位于美国加利福尼亚州东部山脉",
+      "source": "位于美国加利福尼亚州东部山脉",
+      "year": "1906——1938，由施密特一人独自完成。",
+      "medium": "个人工程",
+      "domain": "个人工程",
+      "description": "Burro Schmidt Tunnel 是一条由施密特独自在坚硬花岗岩山体中开凿的人工隧道，全长约半英里。最初计划作为运输矿石、穿越山体的捷径，但在运输需求发生变化后，他仍持续挖掘，最终耗费32年完成这项近乎执念式的个人工程，成为个人意志与坚持的象征。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "劳动",
+        "掘进"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/M2-30.jpeg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/M2-30.jpeg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "M2-31",
+      "catalogueNumber": "M2-31",
+      "mappingKey": "M2-31",
+      "index": 109,
+      "category": "M",
+      "categoryLabel": "隧道-米",
+      "subcategory": "劳动与生存",
+      "scale": "M",
+      "title": "Freedom Tunnel",
+      "author": "Atlas Obscura / 城市探险资料",
+      "source": "Atlas Obscura / 城市探险资料",
+      "year": "1980年代–今",
+      "medium": "网络/数字文化；工程/基础设施；艺术/文化空间",
+      "domain": "网络/数字文化；工程/基础设施；艺术/文化空间",
+      "description": "纽约Freedom Tunnel曾长期与无家者居住、铁路设施和大型涂鸦联系在一起，后来又成为城市探险与摄影对象。同一条隧道同时叠加了基础设施、边缘居住、街头艺术和互联网探险文化。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "生存",
+        "交往",
+        "异化"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/M2-31.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/M2-31.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "M2-32",
+      "catalogueNumber": "M2-32",
+      "mappingKey": "M2-32",
+      "index": 110,
+      "category": "M",
+      "categoryLabel": "隧道-米",
+      "subcategory": "劳动与生存",
+      "scale": "M",
+      "title": "拉斯维加斯地下住区",
+      "author": "《拉斯维加斯评论报》",
+      "source": "《拉斯维加斯评论报》",
+      "year": "2000年代–今",
+      "medium": "工程/基础设施",
+      "domain": "工程/基础设施",
+      "description": "拉斯维加斯巨大的排洪隧道在干燥时期被部分无家者当作临时住所，内部出现床铺、物品和生活区。为洪水设计的空间被改成非正式居住地，但暴雨来临时又会迅速恢复危险的排洪功能。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "生存",
+        "异化",
+        "输运"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/M2-32.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/M2-32.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "M2-33",
+      "catalogueNumber": "M2-33",
+      "mappingKey": "M2-33",
+      "index": 111,
+      "category": "M",
+      "categoryLabel": "隧道-米",
+      "subcategory": "劳动与生存",
+      "scale": "M",
+      "title": "泰国睡美人洞穴救援",
+      "author": "泰国救援队及国际潜水员 / 泰国海军照片",
+      "source": "泰国救援队及国际潜水员 / 泰国海军照片",
+      "year": "2018年",
+      "medium": "洞穴救援与生存",
+      "domain": "洞穴救援与生存",
+      "description": "2018年，12名少年和教练被暴雨困在泰国睡美人洞穴。泰国救援队与国际潜水员在淹水、狭窄、黑暗的通道中协作，最终将13人救出，凸显地下空间中的生存条件、救援劳动和身体风险。",
+      "tunnelType": "天然隧道",
+      "tunnelTypes": [
+        "天然隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "生存",
+        "劳动",
+        "感知"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/M2-33.jpg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/M2-33.jpg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "M3-01",
+      "catalogueNumber": "M3-01",
+      "mappingKey": "M3-01",
+      "index": 112,
+      "category": "M",
+      "categoryLabel": "隧道-米",
+      "subcategory": "记忆与情感",
+      "scale": "M",
+      "title": "Spirit Tunnel",
+      "author": "《人物》杂志 / TikTok",
+      "source": "《人物》杂志 / TikTok",
+      "year": "2025–今",
+      "medium": "网络/数字文化",
+      "domain": "网络/数字文化",
+      "description": "《詹妮弗·哈德森秀》让嘉宾穿过工作人员夹道欢呼的“Spirit Tunnel”，2025年大量剪辑在TikTok走红。普通走廊被重新命名为“隧道”，并逐渐发展成可模仿、可二创的网络仪式。",
+      "tunnelType": "隐喻隧道",
+      "tunnelTypes": [
+        "隐喻隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "交往",
+        "阈限"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/M3-01.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/M3-01.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "M3-02",
+      "catalogueNumber": "M3-02",
+      "mappingKey": "M3-02",
+      "index": 113,
+      "category": "M",
+      "categoryLabel": "隧道-米",
+      "subcategory": "记忆与情感",
+      "scale": "M",
+      "title": "泰晤士隧道竖井活动空间",
+      "author": "布鲁内尔博物馆",
+      "source": "布鲁内尔博物馆",
+      "year": "2016–今",
+      "medium": "工程/基础设施；艺术/文化空间；建筑/公共空间",
+      "domain": "工程/基础设施；艺术/文化空间；建筑/公共空间",
+      "description": "泰晤士隧道旧施工竖井经过改造后重新向公众开放，如今可举办音乐、婚礼和私人活动。曾经服务地下施工的巨大工程空腔被保留下来，并通过新的社会活动获得第二生命，工业遗产成为当代场所。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "记忆",
+        "交往",
+        "构造"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/M3-02.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/M3-02.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "M3-03",
+      "catalogueNumber": "M3-03",
+      "mappingKey": "M3-03",
+      "index": 114,
+      "category": "M",
+      "categoryLabel": "隧道-米",
+      "subcategory": "记忆与情感",
+      "scale": "M",
+      "title": "普里西拉地下墓穴（Catacomb of Priscilla）",
+      "author": "早期基督教艺术家（古罗马）",
+      "source": "早期基督教艺术家（古罗马）",
+      "year": "约200-400",
+      "medium": "古代壁画,地下墓穴",
+      "domain": "古代壁画,地下墓穴",
+      "description": "罗马地下墓穴网络，由凝灰岩开凿的隧道式墓室构成，墙壁绘有圣经场景和早期基督教主题壁画，是地下空间艺术与宗教叙事的最早范例之一。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "记忆",
+        "构造"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/M3-03.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/M3-03.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "M3-04",
+      "catalogueNumber": "M3-04",
+      "mappingKey": "M3-04",
+      "index": 115,
+      "category": "M",
+      "categoryLabel": "隧道-米",
+      "subcategory": "记忆与情感",
+      "scale": "M",
+      "title": "Priceless 地铁通道人文地图",
+      "author": "motiroti / Art on the Underground",
+      "source": "motiroti / Art on the Underground",
+      "year": "2005",
+      "medium": "公共艺术",
+      "domain": "公共艺术",
+      "description": "作品在伦敦地铁通道布置17幅墙面图形和26组地面星座，呈现站内员工与机构之间的隐形连接及个人故事。",
+      "tunnelType": "装置隧道",
+      "tunnelTypes": [
+        "装置隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "交往",
+        "记忆",
+        "联通"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/M3-04.jpeg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/M3-04.jpeg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "M3-05",
+      "catalogueNumber": "M3-05",
+      "mappingKey": "M3-05",
+      "index": 116,
+      "category": "M",
+      "categoryLabel": "隧道-米",
+      "subcategory": "记忆与情感",
+      "scale": "M",
+      "title": "厦门大学芙蓉隧道涂鸦",
+      "author": "厦门大学学生群体",
+      "source": "厦门大学学生群体",
+      "year": "2009至今",
+      "medium": "涂鸦",
+      "domain": "涂鸦",
+      "description": "中国最文艺的隧道，厦门大学学生自2009年起在1.1公里长的隧道内壁创作涂鸦，200多个区域划分给不同学院学生，色彩斑斓风格各异，成为校园文化地标。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "交往",
+        "记忆"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/M3-05.jpeg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/M3-05.jpeg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "M3-06",
+      "catalogueNumber": "M3-06",
+      "mappingKey": "M3-06",
+      "index": 117,
+      "category": "M",
+      "categoryLabel": "隧道-米",
+      "subcategory": "记忆与情感",
+      "scale": "M",
+      "title": "巴黎地下墓穴社群",
+      "author": "法国国际广播电台",
+      "source": "法国国际广播电台",
+      "year": "1990年代–今",
+      "medium": "网络/数字文化",
+      "domain": "网络/数字文化",
+      "description": "巴黎“Cataphiles”长期私下进入官方未开放的地下墓穴与采石通道，分享地图、聚会信息和空间知识。互联网出现后社群联系更紧密，地下通道逐渐形成一套与地面城市并行的非正式规则和身份文化。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "交往",
+        "遮蔽",
+        "记忆"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/M3-06.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/M3-06.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "M3-07",
+      "catalogueNumber": "M3-07",
+      "mappingKey": "M3-07",
+      "index": 118,
+      "category": "M",
+      "categoryLabel": "隧道-米",
+      "subcategory": "记忆与情感",
+      "scale": "M",
+      "title": "巴黎地下秘密影院",
+      "author": "《卫报》",
+      "source": "《卫报》",
+      "year": "2004",
+      "medium": "艺术/文化空间",
+      "domain": "艺术/文化空间",
+      "description": "2004年巴黎警方在地下通道中发现一座完整秘密影院，配有银幕、座椅、酒吧和电力系统，随后被地下行动团体承认。它展示城市隧道如何被非正式社群重新占用，变成脱离商业体系的文化空间。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "交往",
+        "遮蔽"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/M3-07.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/M3-07.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "M3-08",
+      "catalogueNumber": "M3-08",
+      "mappingKey": "M3-08",
+      "index": 119,
+      "category": "M",
+      "categoryLabel": "隧道-米",
+      "subcategory": "记忆与情感",
+      "scale": "M",
+      "title": "利克街涂鸦隧道",
+      "author": "利克街官方",
+      "source": "利克街官方",
+      "year": "2008–今",
+      "medium": "艺术/文化空间；建筑/公共空间",
+      "domain": "艺术/文化空间；建筑/公共空间",
+      "description": "伦敦利克街隧道允许并鼓励在指定墙面持续创作涂鸦，新作品不断覆盖旧作品。原本只用于通过的地下空间变成合法街头艺术场，城市管理也从“清除涂鸦”转向规范和支持创作。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "交往",
+        "记忆"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/M3-08.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/M3-08.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "M3-09",
+      "catalogueNumber": "M3-09",
+      "mappingKey": "M3-09",
+      "index": 120,
+      "category": "M",
+      "categoryLabel": "隧道-米",
+      "subcategory": "记忆与情感",
+      "scale": "M",
+      "title": "Bourbon Tunnel 多重身份",
+      "author": "那不勒斯旅游资料",
+      "source": "那不勒斯旅游资料",
+      "year": "1853–今",
+      "medium": "社会文化",
+      "domain": "社会文化",
+      "description": "那不勒斯Bourbon Tunnel最初为王室设计逃生路线，二战时期成为防空洞，战后又被用来存放扣押车辆，如今成为旅游景点。同一地下通道不断被不同时代接管，像一条记录城市制度变化的纵向时间线。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "记忆",
+        "生存"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/M3-09.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/M3-09.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "M3-10",
+      "catalogueNumber": "M3-10",
+      "mappingKey": "M3-10",
+      "index": 121,
+      "category": "M",
+      "categoryLabel": "隧道-米",
+      "subcategory": "记忆与情感",
+      "scale": "M",
+      "title": "亨利摩尔地铁防空洞透视图",
+      "author": "Henry Moore / Henry Moore Foundation",
+      "source": "Henry Moore / Henry Moore Foundation",
+      "year": "1941年",
+      "medium": "战时绘画与集体记忆",
+      "domain": "战时绘画与集体记忆",
+      "description": "亨利·摩尔在伦敦轰炸期间观察地铁避难者，创作《Tube Shelter Perspective: The Liverpool Street Extension》。画中伏卧的人群与延伸的地道拱形，将战时地下避难生活凝结为共同记忆。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "记忆",
+        "生存",
+        "感知"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/M3-10.jpg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/M3-10.jpg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "KM1-01",
+      "catalogueNumber": "KM1-01",
+      "mappingKey": "KM1-01",
+      "index": 122,
+      "category": "KM",
+      "categoryLabel": "隧道-千米",
+      "subcategory": "地理跨越",
+      "scale": "KM",
+      "title": "秦岭隧道",
+      "author": "铁路书写（如‌《天路》《青藏铁路报告文学》）",
+      "source": "铁路书写（如‌《天路》《青藏铁路报告文学》）",
+      "year": "2000年代",
+      "medium": "文学/叙事",
+      "domain": "文学/叙事",
+      "description": "山岭隧道象征地理征服、边疆进入与现代性扩张。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "联通",
+        "掘进"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/KM1-01.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/KM1-01.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "KM1-02",
+      "catalogueNumber": "KM1-02",
+      "mappingKey": "KM1-02",
+      "index": 123,
+      "category": "KM",
+      "categoryLabel": "隧道-千米",
+      "subcategory": "地理跨越",
+      "scale": "KM",
+      "title": "勃朗峰隧道",
+      "author": "法国与意大利联合工程",
+      "source": "法国与意大利联合工程",
+      "year": "1957–1965",
+      "medium": "公路交通/跨境工程",
+      "domain": "公路交通/跨境工程",
+      "description": "隧道穿越阿尔卑斯山主脉，直接连接法国霞慕尼与意大利库马约尔，压缩跨山交通距离。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "联通",
+        "输运"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/KM1-02.jpeg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/KM1-02.jpeg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "KM1-03",
+      "catalogueNumber": "KM1-03",
+      "mappingKey": "KM1-03",
+      "index": 124,
+      "category": "KM",
+      "categoryLabel": "隧道-千米",
+      "subcategory": "地理跨越",
+      "scale": "KM",
+      "title": "辛普朗隧道",
+      "author": "瑞士—意大利铁路工程",
+      "source": "瑞士—意大利铁路工程",
+      "year": "1898–1906",
+      "medium": "铁路交通/跨境工程",
+      "domain": "铁路交通/跨境工程",
+      "description": "双线铁路隧道穿越阿尔卑斯山，将瑞士布里格与意大利多莫多索拉方向连接。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "联通",
+        "输运"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/KM1-03.jpeg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/KM1-03.jpeg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "KM1-04",
+      "catalogueNumber": "KM1-04",
+      "mappingKey": "KM1-04",
+      "index": 125,
+      "category": "KM",
+      "categoryLabel": "隧道-千米",
+      "subcategory": "地理跨越",
+      "scale": "KM",
+      "title": "勒奇山基线隧道",
+      "author": "BLS AlpTransit",
+      "source": "BLS AlpTransit",
+      "year": "1999–2007",
+      "medium": "铁路交通/区域连接",
+      "domain": "铁路交通/区域连接",
+      "description": "低坡度基线隧道缩短瑞士南北铁路线路，使跨阿尔卑斯货运和客运更高效。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "联通",
+        "输运"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/KM1-04.jpeg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/KM1-04.jpeg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "KM1-05",
+      "catalogueNumber": "KM1-05",
+      "mappingKey": "KM1-05",
+      "index": 126,
+      "category": "KM",
+      "categoryLabel": "隧道-千米",
+      "subcategory": "地理跨越",
+      "scale": "KM",
+      "title": "莱尔达尔隧道",
+      "author": "挪威公共道路管理局",
+      "source": "挪威公共道路管理局",
+      "year": "1995–2000",
+      "medium": "公路交通/山地工程",
+      "domain": "公路交通/山地工程",
+      "description": "24.5公里公路隧道穿越挪威山地，以分段照明洞室缓解长距离驾驶的单调与疲劳。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "联通",
+        "感知"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/KM1-05.jpg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/KM1-05.jpg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "KM1-06",
+      "catalogueNumber": "KM1-06",
+      "mappingKey": "KM1-06",
+      "index": 127,
+      "category": "KM",
+      "categoryLabel": "隧道-千米",
+      "subcategory": "地理跨越",
+      "scale": "KM",
+      "title": "欧亚隧道",
+      "author": "Avrasya Tüneli İşletme",
+      "source": "Avrasya Tüneli İşletme",
+      "year": "2011–2016",
+      "medium": "公路交通/洲际连接",
+      "domain": "公路交通/洲际连接",
+      "description": "双层公路隧道从博斯普鲁斯海床下穿过，连接伊斯坦布尔欧洲和亚洲两岸。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "联通",
+        "输运",
+        "构造"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/KM1-06.jpeg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/KM1-06.jpeg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "KM1-07",
+      "catalogueNumber": "KM1-07",
+      "mappingKey": "KM1-07",
+      "index": 128,
+      "category": "KM",
+      "categoryLabel": "隧道-千米",
+      "subcategory": "地理跨越",
+      "scale": "KM",
+      "title": "里菲尔克海底公路隧道",
+      "author": "挪威公共道路管理局",
+      "source": "挪威公共道路管理局",
+      "year": "2013–2019",
+      "medium": "公路交通/海湾连接",
+      "domain": "公路交通/海湾连接",
+      "description": "深海底公路隧道跨越挪威峡湾水域，连接斯塔万格与里菲尔克地区。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "联通",
+        "掘进"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/KM1-07.jpeg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/KM1-07.jpeg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "KM1-08",
+      "catalogueNumber": "KM1-08",
+      "mappingKey": "KM1-08",
+      "index": 129,
+      "category": "KM",
+      "categoryLabel": "隧道-千米",
+      "subcategory": "地理跨越",
+      "scale": "KM",
+      "title": "东京湾跨海公路隧道",
+      "author": "Tokyo Bay Aqua-Line",
+      "source": "Tokyo Bay Aqua-Line",
+      "year": "1989–1997",
+      "medium": "公路交通/跨海工程",
+      "domain": "公路交通/跨海工程",
+      "description": "海底隧道、人工岛和跨海桥把东京湾两岸直接相连，显著改变区域交通路径。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "联通",
+        "构造"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/KM1-08.jpeg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/KM1-08.jpeg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "KM1-09",
+      "catalogueNumber": "KM1-09",
+      "mappingKey": "KM1-09",
+      "index": 130,
+      "category": "KM",
+      "categoryLabel": "隧道-千米",
+      "subcategory": "地理跨越",
+      "scale": "KM",
+      "title": "艾森豪威尔—约翰逊纪念隧道",
+      "author": "Colorado Department of Transportation",
+      "source": "Colorado Department of Transportation",
+      "year": "1968–1979",
+      "medium": "公路交通/山地工程",
+      "domain": "公路交通/山地工程",
+      "description": "双洞高速公路隧道穿过美国大陆分水岭，使落基山两侧形成全年稳定交通连接。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "联通",
+        "输运"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/KM1-09.jpeg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/KM1-09.jpeg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "KM1-10",
+      "catalogueNumber": "KM1-10",
+      "mappingKey": "KM1-10",
+      "index": 131,
+      "category": "KM",
+      "categoryLabel": "隧道-千米",
+      "subcategory": "地理跨越",
+      "scale": "KM",
+      "title": "法罗群岛埃斯特罗伊海底环岛隧道",
+      "author": "Eysturoyartunnilin / Visit Faroe Islands",
+      "source": "Eysturoyartunnilin / Visit Faroe Islands",
+      "year": "2020年",
+      "medium": "海底公路与地理跨越",
+      "domain": "海底公路与地理跨越",
+      "description": "全长约11.2千米的埃斯特罗伊海底隧道于2020年开通，以海底环岛连接斯特莱默伊岛与埃斯特罗伊岛。它将两岛之间的公路行程由一小时以上缩短至约15分钟，展示隧道如何重塑岛屿地理。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "联通",
+        "构造"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/KM1-10.jpg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/KM1-10.jpg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "KM2-01",
+      "catalogueNumber": "KM2-01",
+      "mappingKey": "KM2-01",
+      "index": 132,
+      "category": "KM",
+      "categoryLabel": "隧道-千米",
+      "subcategory": "城市网络",
+      "scale": "KM",
+      "title": "迪士尼 Utilidor 后台通道",
+      "author": "迪士尼 D23",
+      "source": "迪士尼 D23",
+      "year": "1971–今",
+      "medium": "建筑/公共空间",
+      "domain": "建筑/公共空间",
+      "description": "迪士尼世界利用Utilidor通道让员工、垃圾、补给和角色演员在游客视线之外移动，避免不同主题区域互相“穿帮”。地面负责制造完整幻想，地下负责真实运行，形成非常清晰的“前台—后台”双层结构。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "遮蔽",
+        "输运",
+        "劳动"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/KM2-01.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/KM2-01.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "KM2-02",
+      "catalogueNumber": "KM2-02",
+      "mappingKey": "KM2-02",
+      "index": 133,
+      "category": "KM",
+      "categoryLabel": "隧道-千米",
+      "subcategory": "城市网络",
+      "scale": "KM",
+      "title": "纽约地下（New York Underground）",
+      "author": "维利·斯皮勒（Willy Spiller）",
+      "source": "维利·斯皮勒（Willy Spiller）",
+      "year": "1977-1984",
+      "medium": "街头摄影",
+      "domain": "街头摄影",
+      "description": "瑞士摄影师斯皮勒冒险拍摄1970-80年代纽约地铁，记录犯罪率最高时期地下隧道系统中的乘客百态，以彩色胶片呈现城市地下的粗犷与活力。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "交往",
+        "记忆",
+        "异化"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/KM2-02.jpeg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/KM2-02.jpeg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "KM2-03",
+      "catalogueNumber": "KM2-03",
+      "mappingKey": "KM2-03",
+      "index": 134,
+      "category": "KM",
+      "categoryLabel": "隧道-千米",
+      "subcategory": "城市网络",
+      "scale": "KM",
+      "title": "地铁列车（The Tube Train）",
+      "author": "西里尔·鲍尔（Cyril Power）",
+      "source": "西里尔·鲍尔（Cyril Power）",
+      "year": "约1930s",
+      "medium": "亚麻油毡版画",
+      "domain": "亚麻油毡版画",
+      "description": "英国格罗夫纳学派艺术家鲍尔的经典亚麻油毡版画，以旋转的同心圆和大胆色块表现伦敦地铁车厢内的乘客，将隧道通行的速度感转化为视觉韵律。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "感知",
+        "输运"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/KM2-03.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/KM2-03.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "KM2-04",
+      "catalogueNumber": "KM2-04",
+      "mappingKey": "KM2-04",
+      "index": 135,
+      "category": "KM",
+      "categoryLabel": "隧道-千米",
+      "subcategory": "城市网络",
+      "scale": "KM",
+      "title": "地铁涂鸦通道",
+      "author": "让-米歇尔·巴斯奎特/纽约街头文学",
+      "source": "让-米歇尔·巴斯奎特/纽约街头文学",
+      "year": "1980年代",
+      "medium": "文学/叙事",
+      "domain": "文学/叙事",
+      "description": "隧道墙象征边缘青年、城市废墟与反主流发声。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "交往",
+        "异化",
+        "记忆"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/KM2-04.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/KM2-04.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "KM2-05",
+      "catalogueNumber": "KM2-05",
+      "mappingKey": "KM2-05",
+      "index": 136,
+      "category": "KM",
+      "categoryLabel": "隧道-千米",
+      "subcategory": "城市网络",
+      "scale": "KM",
+      "title": "纽约东河下方的铁路隧道",
+      "author": "《隧道尽头的光明》（This Side of Brightness），科伦·麦凯恩",
+      "source": "《隧道尽头的光明》（This Side of Brightness），科伦·麦凯恩",
+      "year": "1998",
+      "medium": "文学/叙事",
+      "domain": "文学/叙事",
+      "description": "隧道是移民、种族、底层生存与历史暗流的空间。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "交往",
+        "生存",
+        "记忆"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/KM2-05.jpg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/KM2-05.jpg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "KM2-06",
+      "catalogueNumber": "KM2-06",
+      "mappingKey": "KM2-06",
+      "index": 137,
+      "category": "KM",
+      "categoryLabel": "隧道-千米",
+      "subcategory": "城市网络",
+      "scale": "KM",
+      "title": "SMART 双重隧道",
+      "author": "SMART 隧道官方",
+      "source": "SMART 隧道官方",
+      "year": "2007–今",
+      "medium": "工程/基础设施",
+      "domain": "工程/基础设施",
+      "description": "吉隆坡SMART隧道平时承担城市道路交通，暴雨时则逐步关闭车辆通行并转为排洪设施。同一条隧道可在两种完全不同的城市任务之间切换，显示基础设施也能像“可变空间”一样被重新编程。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "输运",
+        "生存",
+        "构造"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/KM2-06.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/KM2-06.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "KM2-07",
+      "catalogueNumber": "KM2-07",
+      "mappingKey": "KM2-07",
+      "index": 138,
+      "category": "KM",
+      "categoryLabel": "隧道-千米",
+      "subcategory": "城市网络",
+      "scale": "KM",
+      "title": "Presidio Tunnel Tops 隧道顶公园",
+      "author": "旧金山 Presidio Trust",
+      "source": "旧金山 Presidio Trust",
+      "year": "2022–今",
+      "medium": "工程/基础设施；建筑/公共空间",
+      "domain": "工程/基础设施；建筑/公共空间",
+      "description": "旧金山把高速公路放入隧道后，在隧道顶部建设14英亩公共公园，重新连接被道路切开的滨水区和公园核心。隧道在这里不是目的，而是一种让交通“消失”的手段，换回连续地表与公共生活。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "联通",
+        "遮蔽",
+        "交往"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/KM2-07.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/KM2-07.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "KM2-08",
+      "catalogueNumber": "KM2-08",
+      "mappingKey": "KM2-08",
+      "index": 139,
+      "category": "KM",
+      "categoryLabel": "隧道-千米",
+      "subcategory": "城市网络",
+      "scale": "KM",
+      "title": "蒙特利尔地下城RÉSO",
+      "author": "蒙特利尔市及商业开发机构",
+      "source": "蒙特利尔市及商业开发机构",
+      "year": "1962–今",
+      "medium": "地下城市/步行网络",
+      "domain": "地下城市/步行网络",
+      "description": "地铁站、商场、办公楼与公共设施通过地下步行通道连接，形成应对寒冷气候的连续城市内部网络。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "联通",
+        "生存",
+        "交往"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/KM2-08.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/KM2-08.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "KM2-09",
+      "catalogueNumber": "KM2-09",
+      "mappingKey": "KM2-09",
+      "index": 140,
+      "category": "KM",
+      "categoryLabel": "隧道-千米",
+      "subcategory": "城市网络",
+      "scale": "KM",
+      "title": "多伦多PATH",
+      "author": "多伦多市与私营物业系统",
+      "source": "多伦多市与私营物业系统",
+      "year": "20世纪初–今",
+      "medium": "地下城市/步行网络",
+      "domain": "地下城市/步行网络",
+      "description": "大规模地下步行网络连接车站、写字楼与商业空间，形成与地面街道平行的室内城市系统。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "联通",
+        "输运"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/KM2-09.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/KM2-09.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "KM2-10",
+      "catalogueNumber": "KM2-10",
+      "mappingKey": "KM2-10",
+      "index": 141,
+      "category": "KM",
+      "categoryLabel": "隧道-千米",
+      "subcategory": "城市网络",
+      "scale": "KM",
+      "title": "芝加哥Pedway",
+      "author": "芝加哥市及沿线建筑业主",
+      "source": "芝加哥市及沿线建筑业主",
+      "year": "1951–今",
+      "medium": "地下城市/步行网络",
+      "domain": "地下城市/步行网络",
+      "description": "隧道、连桥与地下大厅连接市中心建筑和轨道交通，形成碎片化但可连续穿行的城市内部路径。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "联通",
+        "构造"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/KM2-10.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/KM2-10.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "KM2-11",
+      "catalogueNumber": "KM2-11",
+      "mappingKey": "KM2-11",
+      "index": 142,
+      "category": "KM",
+      "categoryLabel": "隧道-千米",
+      "subcategory": "城市网络",
+      "scale": "KM",
+      "title": "赫尔辛基地下总体规划",
+      "author": "City of Helsinki",
+      "source": "City of Helsinki",
+      "year": "2010–今",
+      "medium": "城市规划/地下空间",
+      "domain": "城市规划/地下空间",
+      "description": "赫尔辛基把停车、能源、体育、数据设施和避难空间纳入地下总体规划，以系统方式管理城市岩层资源。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "构造",
+        "联通",
+        "生存"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/KM2-11.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/KM2-11.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "KM2-12",
+      "catalogueNumber": "KM2-12",
+      "mappingKey": "KM2-12",
+      "index": 143,
+      "category": "KM",
+      "categoryLabel": "隧道-千米",
+      "subcategory": "城市网络",
+      "scale": "KM",
+      "title": "西雅图地下城",
+      "author": "西雅图旧城区",
+      "source": "西雅图旧城区",
+      "year": "19世纪末形成",
+      "medium": "城市历史/地下空间",
+      "domain": "城市历史/地下空间",
+      "description": "街道抬升后，旧店面与人行空间被保留在新街面下方，形成记录城市重建过程的地下层。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "记忆",
+        "构造"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/KM2-12.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/KM2-12.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "KM2-13",
+      "catalogueNumber": "KM2-13",
+      "mappingKey": "KM2-13",
+      "index": 144,
+      "category": "KM",
+      "categoryLabel": "隧道-千米",
+      "subcategory": "城市网络",
+      "scale": "KM",
+      "title": "地下亚特兰大",
+      "author": "亚特兰大市与商业开发商",
+      "source": "亚特兰大市与商业开发商",
+      "year": "20世纪中期–今",
+      "medium": "城市更新/商业空间",
+      "domain": "城市更新/商业空间",
+      "description": "高架铁路和街道改造留下的旧地面层被转化为商业与旅游空间，呈现城市高度变化形成的地下边界。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "记忆",
+        "阈限",
+        "交往"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/KM2-13.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/KM2-13.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "KM2-14",
+      "catalogueNumber": "KM2-14",
+      "mappingKey": "KM2-14",
+      "index": 145,
+      "category": "KM",
+      "categoryLabel": "隧道-千米",
+      "subcategory": "城市网络",
+      "scale": "KM",
+      "title": "莫斯科地铁",
+      "author": "莫斯科地铁系统",
+      "source": "莫斯科地铁系统",
+      "year": "1935–今",
+      "medium": "城市交通/政治文化",
+      "domain": "城市交通/政治文化",
+      "description": "深层车站、放射—环线网络与纪念性装饰把交通基础设施、国家形象和城市空间组织结合。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "联通",
+        "输运",
+        "记忆"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/KM2-14.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/KM2-14.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "KM2-15",
+      "catalogueNumber": "KM2-15",
+      "mappingKey": "KM2-15",
+      "index": 146,
+      "category": "KM",
+      "categoryLabel": "隧道-千米",
+      "subcategory": "城市网络",
+      "scale": "KM",
+      "title": "斯德哥尔摩地铁艺术系统",
+      "author": "Stockholm Public Transport及艺术家",
+      "source": "Stockholm Public Transport及艺术家",
+      "year": "1957–今",
+      "medium": "城市交通/公共艺术",
+      "domain": "城市交通/公共艺术",
+      "description": "裸露岩壁与公共艺术贯穿多座地下车站，使交通网络成为分布式城市文化空间。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "感知",
+        "联通"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/KM2-15.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/KM2-15.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "KM2-16",
+      "catalogueNumber": "KM2-16",
+      "mappingKey": "KM2-16",
+      "index": 147,
+      "category": "KM",
+      "categoryLabel": "隧道-千米",
+      "subcategory": "城市网络",
+      "scale": "KM",
+      "title": "那不勒斯地铁艺术车站",
+      "author": "那不勒斯市及国际艺术家",
+      "source": "那不勒斯市及国际艺术家",
+      "year": "2001–今",
+      "medium": "城市交通/公共艺术",
+      "domain": "城市交通/公共艺术",
+      "description": "多座地铁站通过建筑和当代艺术介入连接不同城区，将日常通勤网络转化为城市文化展示系统。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "感知",
+        "联通",
+        "交往"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/KM2-16.jpg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/KM2-16.jpg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "KM2-17",
+      "catalogueNumber": "KM2-17",
+      "mappingKey": "KM2-17",
+      "index": 148,
+      "category": "KM",
+      "categoryLabel": "隧道-千米",
+      "subcategory": "城市网络",
+      "scale": "KM",
+      "title": "墨西哥城地铁",
+      "author": "Sistema de Transporte Colectivo",
+      "source": "Sistema de Transporte Colectivo",
+      "year": "1969–今",
+      "medium": "城市交通/公共文化",
+      "domain": "城市交通/公共文化",
+      "description": "庞大轨道网络用图形符号识别车站，连接不同社会区域，也承载城市记忆、流动与阶层差异。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "联通",
+        "交往",
+        "记忆"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/KM2-17.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/KM2-17.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "KM2-18",
+      "catalogueNumber": "KM2-18",
+      "mappingKey": "KM2-18",
+      "index": 149,
+      "category": "KM",
+      "categoryLabel": "隧道-千米",
+      "subcategory": "城市网络",
+      "scale": "KM",
+      "title": "Labyrinth：肯宁顿站",
+      "author": "Mark Wallinger / Art on the Underground",
+      "source": "Mark Wallinger / Art on the Underground",
+      "year": "2013",
+      "medium": "公共艺术/地铁网络",
+      "domain": "公共艺术/地铁网络",
+      "description": "伦敦地铁270座车站各设一幅独特的迷宫图形，肯宁顿站图形把日常换乘、步行路线与网络整体联系起来。",
+      "tunnelType": "装置隧道",
+      "tunnelTypes": [
+        "装置隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "感知",
+        "联通",
+        "想象"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/KM2-18.jpeg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/KM2-18.jpeg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "KM2-19",
+      "catalogueNumber": "KM2-19",
+      "mappingKey": "KM2-19",
+      "index": 150,
+      "category": "KM",
+      "categoryLabel": "隧道-千米",
+      "subcategory": "城市网络",
+      "scale": "KM",
+      "title": "马德里M30隧道蓝牙导航信标",
+      "author": "Google / Waze / 马德里市政府",
+      "source": "Google / Waze / 马德里市政府",
+      "year": "2025年",
+      "medium": "城市地下交通网络",
+      "domain": "城市地下交通网络",
+      "description": "Google、Waze与马德里市政府在M30等隧道部署蓝牙信标，其中约1600个设置于M30隧道，使卫星定位失效时仍可提供道路级导航。案例展示城市隧道网络与数字定位基础设施的结合。",
+      "tunnelType": "信息隧道",
+      "tunnelTypes": [
+        "信息隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "联通",
+        "感知",
+        "输运"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/KM2-19.jpg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/KM2-19.jpg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "KM3-01",
+      "catalogueNumber": "KM3-01",
+      "mappingKey": "KM3-01",
+      "index": 151,
+      "category": "KM",
+      "categoryLabel": "隧道-千米",
+      "subcategory": "边界与交流",
+      "scale": "KM",
+      "title": "柏林墙29号隧道",
+      "author": "柏林墙基金会",
+      "source": "柏林墙基金会",
+      "year": "1962",
+      "medium": "社会/政治",
+      "domain": "社会/政治",
+      "description": "1962年学生从西柏林向东柏林挖掘地下通道，帮助29人越过柏林墙。当地表边界被墙、警卫和制度完全封锁后，地下成为绕开政治秩序的另一条路径，也让隧道直接参与个人自由与国家控制的冲突。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "生存",
+        "掘进",
+        "遮蔽"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/KM3-01.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/KM3-01.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "KM3-02",
+      "catalogueNumber": "KM3-02",
+      "mappingKey": "KM3-02",
+      "index": 152,
+      "category": "KM",
+      "categoryLabel": "隧道-千米",
+      "subcategory": "边界与交流",
+      "scale": "KM",
+      "title": "第三隧道",
+      "author": "韩国观光公社",
+      "source": "韩国观光公社",
+      "year": "1978发现 / 今",
+      "medium": "工程/基础设施；社会/政治",
+      "domain": "工程/基础设施；社会/政治",
+      "description": "韩国在非军事区发现的“第三隧道”被认为是朝鲜向南开挖的军事通道，后来其中一部分转为游客可参观的冷战遗址。它从秘密军事基础设施变成公共展示空间，持续承载朝韩边界与安全政治的记忆。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "记忆",
+        "遮蔽",
+        "阈限"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/KM3-02.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/KM3-02.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "KM3-03",
+      "catalogueNumber": "KM3-03",
+      "mappingKey": "KM3-03",
+      "index": 153,
+      "category": "KM",
+      "categoryLabel": "隧道-千米",
+      "subcategory": "边界与交流",
+      "scale": "KM",
+      "title": "美国—墨西哥走私隧道",
+      "author": "美国海关与边境保护局",
+      "source": "美国海关与边境保护局",
+      "year": "1990年代–今",
+      "medium": "社会/政治；语言/社会概念",
+      "domain": "社会/政治；语言/社会概念",
+      "description": "美墨边境多次发现配有照明、通风、轨道甚至电梯的走私隧道，用于绕过地表围栏和口岸检查。越强化的边境控制反而推动更复杂的地下路线，也让隧道成为边境执法与地下经济长期对抗的空间。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "遮蔽",
+        "输运",
+        "联通"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/KM3-03.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/KM3-03.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "KM3-04",
+      "catalogueNumber": "KM3-04",
+      "mappingKey": "KM3-04",
+      "index": 154,
+      "category": "KM",
+      "categoryLabel": "隧道-千米",
+      "subcategory": "边界与交流",
+      "scale": "KM",
+      "title": "尤斯顿抗议隧道",
+      "author": "《卫报》",
+      "source": "《卫报》",
+      "year": "2021",
+      "medium": "工程/基础设施；社会/政治",
+      "domain": "工程/基础设施；社会/政治",
+      "description": "反对英国HS2高铁的环保行动者在伦敦尤斯顿广场地下秘密挖掘并居住于抗议隧道，以拖延清场并吸引媒体关注。原本象征建设的挖掘行为被反转，隧道成为阻止大型基础设施建设的政治工具。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "掘进",
+        "生存",
+        "交往"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/KM3-04.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/KM3-04.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "KM3-05",
+      "catalogueNumber": "KM3-05",
+      "mappingKey": "KM3-05",
+      "index": 155,
+      "category": "KM",
+      "categoryLabel": "隧道-千米",
+      "subcategory": "边界与交流",
+      "scale": "KM",
+      "title": "西墙隧道考古争议",
+      "author": "耶路撒冷考古研究资料",
+      "source": "耶路撒冷考古研究资料",
+      "year": "1967–今",
+      "medium": "社会/政治",
+      "domain": "社会/政治",
+      "description": "耶路撒冷西墙附近的地下考古通道同时涉及宗教圣地、历史解释和城市主权，不同群体对挖掘范围与意义长期存在争议。隧道在这里不是中性的考古空间，而是地下历史与地面政治直接碰撞的场所。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "记忆",
+        "阈限",
+        "掘进"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/KM3-05.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/KM3-05.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "KM3-06",
+      "catalogueNumber": "KM3-06",
+      "mappingKey": "KM3-06",
+      "index": 156,
+      "category": "KM",
+      "categoryLabel": "隧道-千米",
+      "subcategory": "边界与交流",
+      "scale": "KM",
+      "title": "柏林“57号隧道”",
+      "author": "西柏林学生团体",
+      "source": "西柏林学生团体",
+      "year": "1964",
+      "medium": "冷战史/边界政治",
+      "domain": "冷战史/边界政治",
+      "description": "这条地下逃亡通道帮助57名东德居民抵达西柏林，是柏林墙时期规模最大的隧道逃亡行动之一。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "生存",
+        "遮蔽",
+        "联通"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/KM3-06.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/KM3-06.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "KM3-07",
+      "catalogueNumber": "KM3-07",
+      "mappingKey": "KM3-07",
+      "index": 157,
+      "category": "KM",
+      "categoryLabel": "隧道-千米",
+      "subcategory": "边界与交流",
+      "scale": "KM",
+      "title": "德罗格登隧道",
+      "author": "Øresund Link",
+      "source": "Øresund Link",
+      "year": "1995–2000",
+      "medium": "铁路与公路/跨海工程",
+      "domain": "铁路与公路/跨海工程",
+      "description": "德罗格登隧道位于丹麦与瑞典之间的厄勒海峡。隧道包含两条公路隧道、两条铁路隧道及一条服务与逃生通道。隧道段总长约4.05公里，其中沉管段约3.51公里。它与人工岛佩伯霍尔姆及厄勒海峡大桥共同构成“隧道—岛屿—桥梁”的复合跨海交通系统。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "联通",
+        "输运",
+        "构造"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/KM3-07.jpeg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/KM3-07.jpeg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "KM3-08",
+      "catalogueNumber": "KM3-08",
+      "mappingKey": "KM3-08",
+      "index": 158,
+      "category": "KM",
+      "categoryLabel": "隧道-千米",
+      "subcategory": "边界与交流",
+      "scale": "KM",
+      "title": "英法海底隧道贯通：两国矿工交换国旗",
+      "author": "Graham Fagg、Philippe Cozette / Getlink",
+      "source": "Graham Fagg、Philippe Cozette / Getlink",
+      "year": "1990",
+      "medium": "工程史/跨文化交流",
+      "domain": "工程史/跨文化交流",
+      "description": "1990年12月1日，英国矿工Graham Fagg与法国矿工Philippe Cozette在海峡海底服务隧道的贯通点相遇并交换国旗。工程连接成为两国工人面对面相见的具体时刻；1994年通车后，隧道继续承载英法探亲、旅游与文化往来。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "交往",
+        "劳动",
+        "联通"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/KM3-08.jpeg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/KM3-08.jpeg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "KM3-09",
+      "catalogueNumber": "KM3-09",
+      "mappingKey": "KM3-09",
+      "index": 159,
+      "category": "KM",
+      "categoryLabel": "隧道-千米",
+      "subcategory": "边界与交流",
+      "scale": "KM",
+      "title": "中老铁路：跨境列车上的民族歌舞交流",
+      "author": "中国日报 / 中老铁路",
+      "source": "中国日报 / 中老铁路",
+      "year": "2024",
+      "medium": "跨境铁路/文化交流",
+      "domain": "跨境铁路/文化交流",
+      "description": "中老铁路穿越云南与老挝北部山地的众多隧道，形成昆明至万象的连续通道。2024年西双版纳至琅勃拉邦列车上，演员在车厢中表演传统歌舞，让两国旅客在同一趟旅程中接触彼此文化。铁路沿线车站也举办中老戏曲、舞蹈和音乐活动。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "交往",
+        "联通"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/KM3-09.jpeg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/KM3-09.jpeg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "KM3-10",
+      "catalogueNumber": "KM3-10",
+      "mappingKey": "KM3-10",
+      "index": 160,
+      "category": "KM",
+      "categoryLabel": "隧道-千米",
+      "subcategory": "边界与交流",
+      "scale": "KM",
+      "title": "圣哥达铁路隧道：意大利筑路工人与瑞士文化",
+      "author": "瑞士资讯 SWI swissinfo.ch",
+      "source": "瑞士资讯 SWI swissinfo.ch",
+      "year": "1872—1882；后续影响延续至今",
+      "medium": "铁路史/人口迁移/文化交流",
+      "domain": "铁路史/人口迁移/文化交流",
+      "description": "修建圣哥达铁路隧道时，大批意大利工人赴瑞士工作。隧道工程开启两国人口交往的新阶段，后来意大利移民将面食、橄榄油、蔬菜烹饪方式以及音乐、时尚带入瑞士日常生活。图片记录的是隧道建设现场，不用于辨认工人的具体国籍。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "劳动",
+        "交往",
+        "记忆"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/KM3-10.jpeg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/KM3-10.jpeg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "KM3-11",
+      "catalogueNumber": "KM3-11",
+      "mappingKey": "KM3-11",
+      "index": 161,
+      "category": "KM",
+      "categoryLabel": "隧道-千米",
+      "subcategory": "边界与交流",
+      "scale": "KM",
+      "title": "舞剧《天路》：隧道边的汉藏相遇",
+      "author": "国家大剧院 / 王舸",
+      "source": "国家大剧院 / 王舸",
+      "year": "2018",
+      "medium": "舞台艺术/民族交流",
+      "domain": "舞台艺术/民族交流",
+      "description": "国家大剧院原创舞剧以青藏铁路隧道施工为背景：筑路人卢天与藏族姐弟央金、索朗因口琴结缘，经历语言与习俗的差异，逐渐建立理解；舞段以汉藏同胞共舞呈现交流。人物和情节属于舞台创作，不能当作真实施工史实。",
+      "tunnelType": "虚构隧道",
+      "tunnelTypes": [
+        "虚构隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "交往",
+        "劳动",
+        "想象"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/KM3-11.jpeg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/KM3-11.jpeg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "KM3-12",
+      "catalogueNumber": "KM3-12",
+      "mappingKey": "KM3-12",
+      "index": 162,
+      "category": "KM",
+      "categoryLabel": "隧道-千米",
+      "subcategory": "边界与交流",
+      "scale": "KM",
+      "title": "马尔马拉海底铁路日土友谊列车",
+      "author": "JICA / 土耳其交通机构",
+      "source": "JICA / 土耳其交通机构",
+      "year": "2024年",
+      "medium": "跨境协作与文明交流",
+      "domain": "跨境协作与文明交流",
+      "description": "马尔马拉海底铁路由日本融资和日土企业协作建设，连接伊斯坦布尔欧亚两岸。2024年日土建交百年纪念列车在隧道线路运行，展示工程连接延伸为两国共同记忆和持续交流。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "交往",
+        "联通",
+        "记忆"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/KM3-12.jpg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/KM3-12.jpg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "LY1-01",
+      "catalogueNumber": "LY1-01",
+      "mappingKey": "LY1-01",
+      "index": 163,
+      "category": "LY",
+      "categoryLabel": "隧道-光年",
+      "subcategory": "宇宙与时空",
+      "scale": "LY",
+      "title": "Star Gate光之通道",
+      "author": "斯坦利·库布里克（Stanley Kubrick）",
+      "source": "斯坦利·库布里克（Stanley Kubrick）",
+      "year": "1968",
+      "medium": "电影画面",
+      "domain": "电影画面",
+      "description": "Bowman进入一段没有实体墙壁的高速光影“通道”。Doug Trumbull用 slit-scan 技术制造了这种穿越未知维度的体验。",
+      "tunnelType": "虚构隧道",
+      "tunnelTypes": [
+        "虚构隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "感知",
+        "想象",
+        "跳转"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/LY1-01.jpeg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/LY1-01.jpeg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "LY1-02",
+      "catalogueNumber": "LY1-02",
+      "mappingKey": "LY1-02",
+      "index": 164,
+      "category": "LY",
+      "categoryLabel": "隧道-光年",
+      "subcategory": "宇宙与时空",
+      "scale": "LY",
+      "title": "月腹隧道",
+      "author": "《月球上的第一批人》，H.G. 威尔斯",
+      "source": "《月球上的第一批人》，H.G. 威尔斯",
+      "year": "1901",
+      "medium": "文学/叙事",
+      "domain": "文学/叙事",
+      "description": "月球内部隧道象征异星他者、科学探险与未知文明。",
+      "tunnelType": "虚构隧道",
+      "tunnelTypes": [
+        "虚构隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "想象",
+        "阈限"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/LY1-02.jpeg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/LY1-02.jpeg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "LY1-03",
+      "catalogueNumber": "LY1-03",
+      "mappingKey": "LY1-03",
+      "index": 165,
+      "category": "LY",
+      "categoryLabel": "隧道-光年",
+      "subcategory": "宇宙与时空",
+      "scale": "LY",
+      "title": "时空隧道",
+      "author": "《时间隧道》Murray Leinster",
+      "source": "《时间隧道》Murray Leinster",
+      "year": "1964",
+      "medium": "文学/叙事",
+      "domain": "文学/叙事",
+      "description": "两名旅行者跑入隧道，一阵火光后卷入另一个时空，\"时间隧道\"作为固定词组由此深入人心。",
+      "tunnelType": "虚构隧道",
+      "tunnelTypes": [
+        "虚构隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "跳转",
+        "折叠",
+        "想象"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/LY1-03.jpeg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/LY1-03.jpeg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "LY1-04",
+      "catalogueNumber": "LY1-04",
+      "mappingKey": "LY1-04",
+      "index": 166,
+      "category": "LY",
+      "categoryLabel": "隧道-光年",
+      "subcategory": "宇宙与时空",
+      "scale": "LY",
+      "title": "虫洞隧道",
+      "author": "《接触》，卡尔·萨根",
+      "source": "《接触》，卡尔·萨根",
+      "year": "1985",
+      "medium": "文学/叙事",
+      "domain": "文学/叙事",
+      "description": "时空隧道象征宇宙尺度的孤独与科学信仰。",
+      "tunnelType": "虚构隧道",
+      "tunnelTypes": [
+        "虚构隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "折叠",
+        "想象",
+        "异化"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/LY1-04.jpeg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/LY1-04.jpeg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "LY1-05",
+      "catalogueNumber": "LY1-05",
+      "mappingKey": "LY1-05",
+      "index": 167,
+      "category": "LY",
+      "categoryLabel": "隧道-光年",
+      "subcategory": "宇宙与时空",
+      "scale": "LY",
+      "title": "量子隧道",
+      "author": "《三体Ⅱ：黑暗森林》，刘慈欣",
+      "source": "《三体Ⅱ：黑暗森林》，刘慈欣",
+      "year": "2008",
+      "medium": "文学/叙事",
+      "domain": "文学/叙事",
+      "description": "智子/空间通道式意象象征文明对峙与不可知外敌",
+      "tunnelType": "虚构隧道",
+      "tunnelTypes": [
+        "虚构隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "折叠",
+        "想象",
+        "遮蔽"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/LY1-05.jpeg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/LY1-05.jpeg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "LY1-06",
+      "catalogueNumber": "LY1-06",
+      "mappingKey": "LY1-06",
+      "index": 168,
+      "category": "LY",
+      "categoryLabel": "隧道-光年",
+      "subcategory": "宇宙与时空",
+      "scale": "LY",
+      "title": "时间悖论隧道",
+      "author": "《回到未来》｜Zemeckis 编剧传统",
+      "source": "《回到未来》｜Zemeckis 编剧传统",
+      "year": "1985",
+      "medium": "文学/叙事；影视",
+      "domain": "文学/叙事；影视",
+      "description": "汽车穿时间线，象征青春、父权与历史可改写的焦虑。",
+      "tunnelType": "虚构隧道",
+      "tunnelTypes": [
+        "虚构隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "跳转",
+        "记忆",
+        "想象"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/LY1-06.jpeg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/LY1-06.jpeg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "LY1-07",
+      "catalogueNumber": "LY1-07",
+      "mappingKey": "LY1-07",
+      "index": 169,
+      "category": "LY",
+      "categoryLabel": "隧道-光年",
+      "subcategory": "宇宙与时空",
+      "scale": "LY",
+      "title": "梦中时间螺旋",
+      "author": "《盗梦空间》｜克里斯托弗·诺兰",
+      "source": "《盗梦空间》｜克里斯托弗·诺兰",
+      "year": "2010",
+      "medium": "文学/叙事；影视",
+      "domain": "文学/叙事；影视",
+      "description": "多层梦如嵌套隧道，象征负罪、哀悼与意识层级。",
+      "tunnelType": "虚构隧道",
+      "tunnelTypes": [
+        "虚构隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "折叠",
+        "记忆",
+        "想象"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/LY1-07.jpeg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/LY1-07.jpeg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "LY1-08",
+      "catalogueNumber": "LY1-08",
+      "mappingKey": "LY1-08",
+      "index": 170,
+      "category": "LY",
+      "categoryLabel": "隧道-光年",
+      "subcategory": "宇宙与时空",
+      "scale": "LY",
+      "title": "虫洞",
+      "author": "相对论科普 / 科幻文化",
+      "source": "相对论科普 / 科幻文化",
+      "year": "20世纪–今",
+      "medium": "科学/数学",
+      "domain": "科学/数学",
+      "description": "把两个原本相距极远的位置直接折叠到一起。隧道不再依赖长度，而变成一种空间关系：中间过程被压缩、远距离突然相邻，可用于非连续排版和跳跃式交互。",
+      "tunnelType": "理论隧道",
+      "tunnelTypes": [
+        "理论隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "折叠",
+        "联通",
+        "跳转"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/LY1-08.jpeg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/LY1-08.jpeg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "LY1-09",
+      "catalogueNumber": "LY1-09",
+      "mappingKey": "LY1-09",
+      "index": 171,
+      "category": "LY",
+      "categoryLabel": "隧道-光年",
+      "subcategory": "宇宙与时空",
+      "scale": "LY",
+      "title": "阿库别瑞曲速泡",
+      "author": "Miguel Alcubierre",
+      "source": "Miguel Alcubierre",
+      "year": "1994",
+      "medium": "理论物理/科幻概念",
+      "domain": "理论物理/科幻概念",
+      "description": "设想通过压缩飞船前方时空、扩张后方时空形成曲速泡，使远距离移动被转化为时空几何变化。",
+      "tunnelType": "理论隧道",
+      "tunnelTypes": [
+        "理论隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "折叠",
+        "输运"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/LY1-09.jpeg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/LY1-09.jpeg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "LY1-10",
+      "catalogueNumber": "LY1-10",
+      "mappingKey": "LY1-10",
+      "index": 172,
+      "category": "LY",
+      "categoryLabel": "隧道-光年",
+      "subcategory": "宇宙与时空",
+      "scale": "LY",
+      "title": "克拉斯尼科夫管",
+      "author": "Sergey Krasnikov",
+      "source": "Sergey Krasnikov",
+      "year": "1995",
+      "medium": "理论物理/科幻概念",
+      "domain": "理论物理/科幻概念",
+      "description": "理论上在时空中建立一条具有特殊几何性质的长管道，使往返旅程的有效时间被大幅压缩。",
+      "tunnelType": "理论隧道",
+      "tunnelTypes": [
+        "理论隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "折叠",
+        "联通"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/LY1-10.jpeg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/LY1-10.jpeg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "LY1-11",
+      "catalogueNumber": "LY1-11",
+      "mappingKey": "LY1-11",
+      "index": 173,
+      "category": "LY",
+      "categoryLabel": "隧道-光年",
+      "subcategory": "宇宙与时空",
+      "scale": "LY",
+      "title": "蒂普勒圆柱",
+      "author": "Frank Tipler",
+      "source": "Frank Tipler",
+      "year": "1974",
+      "medium": "理论物理/时间旅行",
+      "domain": "理论物理/时间旅行",
+      "description": "高速旋转的超长圆柱被设想可扭曲周围时空并产生封闭类时曲线，成为时间旅行的概念装置。",
+      "tunnelType": "理论隧道",
+      "tunnelTypes": [
+        "理论隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "折叠",
+        "循环"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/LY1-11.jpeg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/LY1-11.jpeg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "LY1-12",
+      "catalogueNumber": "LY1-12",
+      "mappingKey": "LY1-12",
+      "index": 174,
+      "category": "LY",
+      "categoryLabel": "隧道-光年",
+      "subcategory": "宇宙与时空",
+      "scale": "LY",
+      "title": "封闭类时曲线",
+      "author": "广义相对论概念",
+      "source": "广义相对论概念",
+      "year": "20世纪–今",
+      "medium": "理论物理/时间概念",
+      "domain": "理论物理/时间概念",
+      "description": "一条世界线最终返回自身过去，使时间不再是单向通道，而成为可能自我闭合的路径。",
+      "tunnelType": "理论隧道",
+      "tunnelTypes": [
+        "理论隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "循环",
+        "折叠"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/LY1-12.jpeg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/LY1-12.jpeg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "LY1-13",
+      "catalogueNumber": "LY1-13",
+      "mappingKey": "LY1-13",
+      "index": 175,
+      "category": "LY",
+      "categoryLabel": "隧道-光年",
+      "subcategory": "宇宙与时空",
+      "scale": "LY",
+      "title": "哥德尔宇宙",
+      "author": "Kurt Gödel",
+      "source": "Kurt Gödel",
+      "year": "1949",
+      "medium": "宇宙学/时间概念",
+      "domain": "宇宙学/时间概念",
+      "description": "旋转宇宙解允许封闭类时曲线存在，把宇宙整体想象成可能回到过去的时间结构。",
+      "tunnelType": "理论隧道",
+      "tunnelTypes": [
+        "理论隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "循环",
+        "折叠"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/LY1-13.jpeg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/LY1-13.jpeg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "LY1-14",
+      "catalogueNumber": "LY1-14",
+      "mappingKey": "LY1-14",
+      "index": 176,
+      "category": "LY",
+      "categoryLabel": "隧道-光年",
+      "subcategory": "宇宙与时空",
+      "scale": "LY",
+      "title": "白洞",
+      "author": "广义相对论理论对象",
+      "source": "广义相对论理论对象",
+      "year": "20世纪中期–今",
+      "medium": "理论物理/宇宙概念",
+      "domain": "理论物理/宇宙概念",
+      "description": "白洞被设想为只能向外喷出物质、无法从外部进入的时空区域，与黑洞形成方向相反的边界。",
+      "tunnelType": "理论隧道",
+      "tunnelTypes": [
+        "理论隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "阈限",
+        "输运"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/LY1-14.jpeg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/LY1-14.jpeg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "LY1-15",
+      "catalogueNumber": "LY1-15",
+      "mappingKey": "LY1-15",
+      "index": 177,
+      "category": "LY",
+      "categoryLabel": "隧道-光年",
+      "subcategory": "宇宙与时空",
+      "scale": "LY",
+      "title": "ER=EPR猜想",
+      "author": "Juan Maldacena / Leonard Susskind",
+      "source": "Juan Maldacena / Leonard Susskind",
+      "year": "2013",
+      "medium": "量子引力/理论物理",
+      "domain": "量子引力/理论物理",
+      "description": "猜想把量子纠缠与爱因斯坦—罗森桥联系起来，将不可见的信息关联理解为微观时空连接。",
+      "tunnelType": "理论隧道",
+      "tunnelTypes": [
+        "理论隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "联通",
+        "折叠"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/LY1-15.jpeg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/LY1-15.jpeg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "LY1-16",
+      "catalogueNumber": "LY1-16",
+      "mappingKey": "LY1-16",
+      "index": 178,
+      "category": "LY",
+      "categoryLabel": "隧道-光年",
+      "subcategory": "宇宙与时空",
+      "scale": "LY",
+      "title": "TARDIS时空通道",
+      "author": "BBC《神秘博士》",
+      "source": "BBC《神秘博士》",
+      "year": "1963–今",
+      "medium": "科幻影视/时间旅行",
+      "domain": "科幻影视/时间旅行",
+      "description": "TARDIS在不同时间与空间之间跳转，外部尺寸与内部空间不一致，使“通道”被压缩成一扇可移动的门。",
+      "tunnelType": "虚构隧道",
+      "tunnelTypes": [
+        "虚构隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "跳转",
+        "折叠"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/LY1-16.jpeg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/LY1-16.jpeg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "LY1-17",
+      "catalogueNumber": "LY1-17",
+      "mappingKey": "LY1-17",
+      "index": 179,
+      "category": "LY",
+      "categoryLabel": "隧道-光年",
+      "subcategory": "宇宙与时空",
+      "scale": "LY",
+      "title": "《时间机器》",
+      "author": "H. G. Wells",
+      "source": "H. G. Wells",
+      "year": "1895",
+      "medium": "科幻文学/时间旅行",
+      "domain": "科幻文学/时间旅行",
+      "description": "时间旅行者通过机器沿时间维度前进，把历史未来想象成可穿行的连续方向。",
+      "tunnelType": "虚构隧道",
+      "tunnelTypes": [
+        "虚构隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "跳转",
+        "想象"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/LY1-17.jpeg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/LY1-17.jpeg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "LY1-18",
+      "catalogueNumber": "LY1-18",
+      "mappingKey": "LY1-18",
+      "index": 180,
+      "category": "LY",
+      "categoryLabel": "隧道-光年",
+      "subcategory": "宇宙与时空",
+      "scale": "LY",
+      "title": "《平面国》维度穿越",
+      "author": "Edwin A. Abbott",
+      "source": "Edwin A. Abbott",
+      "year": "1884",
+      "medium": "文学/数学想象",
+      "domain": "文学/数学想象",
+      "description": "二维居民通过与三维存在相遇理解更高维度，维度差异被叙述为从封闭世界进入不可想象空间的认知通道。",
+      "tunnelType": "虚构隧道",
+      "tunnelTypes": [
+        "虚构隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "折叠",
+        "阈限",
+        "想象"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/LY1-18.jpeg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/LY1-18.jpeg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "LY1-19",
+      "catalogueNumber": "LY1-19",
+      "mappingKey": "LY1-19",
+      "index": 181,
+      "category": "LY",
+      "categoryLabel": "隧道-光年",
+      "subcategory": "宇宙与时空",
+      "scale": "LY",
+      "title": "NASA黑洞视界沉浸式可视化",
+      "author": "NASA / Jeremy Schnittman",
+      "source": "NASA / Jeremy Schnittman",
+      "year": "2024",
+      "medium": "科学可视化",
+      "domain": "科学可视化",
+      "description": "基于广义相对论的计算可视化模拟镜头逼近并越过黑洞事件视界时的光线与时空形变；这是科学模拟，不是真实的宇宙隧道照片。",
+      "tunnelType": "理论隧道",
+      "tunnelTypes": [
+        "理论隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "阈限",
+        "感知",
+        "折叠"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/LY1-19.jpeg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/LY1-19.jpeg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "LY1-20",
+      "catalogueNumber": "LY1-20",
+      "mappingKey": "LY1-20",
+      "index": 182,
+      "category": "LY",
+      "categoryLabel": "隧道-光年",
+      "subcategory": "宇宙与时空",
+      "scale": "LY",
+      "title": "莫比乌斯带",
+      "author": "数学概念",
+      "source": "数学概念",
+      "year": "1858–今",
+      "medium": "科学/数学",
+      "domain": "科学/数学",
+      "description": "莫比乌斯带只有一个连续表面，沿着路径前进会在不知不觉中回到起点。重点不是“环形外观”，而是内外失效、首尾相连的逻辑，可转译成无始无终的阅读路径和循环网页。",
+      "tunnelType": "理论隧道",
+      "tunnelTypes": [
+        "理论隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "循环",
+        "折叠"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/LY1-20.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/LY1-20.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "LY1-21",
+      "catalogueNumber": "LY1-21",
+      "mappingKey": "LY1-21",
+      "index": 183,
+      "category": "LY",
+      "categoryLabel": "隧道-光年",
+      "subcategory": "宇宙与时空",
+      "scale": "LY",
+      "title": "克莱因瓶",
+      "author": "拓扑学",
+      "source": "拓扑学",
+      "year": "1882–今",
+      "medium": "科学/数学",
+      "domain": "科学/数学",
+      "description": "克莱因瓶没有传统意义上的内部与外部，表面必须穿过自身才能闭合。可把隧道转化为“空间穿过自己”的形式，让入口、出口、内部和外部不再稳定，产生自我嵌套与方向错乱。",
+      "tunnelType": "理论隧道",
+      "tunnelTypes": [
+        "理论隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "折叠",
+        "循环"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/LY1-21.jpg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/LY1-21.jpg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "LY1-22",
+      "catalogueNumber": "LY1-22",
+      "mappingKey": "LY1-22",
+      "index": 184,
+      "category": "LY",
+      "categoryLabel": "隧道-光年",
+      "subcategory": "宇宙与时空",
+      "scale": "LY",
+      "title": "非欧几何",
+      "author": "数学 / 建筑想象",
+      "source": "数学 / 建筑想象",
+      "year": "19世纪–今",
+      "medium": "科学/数学；建筑/空间",
+      "domain": "科学/数学；建筑/空间",
+      "description": "非欧几何允许平行线、距离和角度不再遵循日常空间经验。用它发散隧道，可以让直行不再等于最短路径、出口出现在不可能的位置，从而形成“空间规则本身被改写”的视觉系统。",
+      "tunnelType": "理论隧道",
+      "tunnelTypes": [
+        "理论隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "折叠",
+        "构造"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/LY1-22.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/LY1-22.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "LY1-23",
+      "catalogueNumber": "LY1-23",
+      "mappingKey": "LY1-23",
+      "index": 185,
+      "category": "LY",
+      "categoryLabel": "隧道-光年",
+      "subcategory": "宇宙与时空",
+      "scale": "LY",
+      "title": "星际穿越虫洞穿行影像",
+      "author": "Christopher Nolan / DNEG / Kip Thorne",
+      "source": "Christopher Nolan / DNEG / Kip Thorne",
+      "year": "2014年",
+      "medium": "科幻电影与时空可视化",
+      "domain": "科幻电影与时空可视化",
+      "description": "电影《星际穿越》把土星附近的假想虫洞设为通往另一星系的入口。视觉特效团队与物理学家基普·索恩合作，用引力透镜计算生成虫洞穿行影像；配图为团队论文展示的连续模拟帧，并非真实发现的虫洞。",
+      "tunnelType": "虚构隧道",
+      "tunnelTypes": [
+        "虚构隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "折叠",
+        "跳转",
+        "想象"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/LY1-23.jpg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/LY1-23.jpg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "LY2-01",
+      "catalogueNumber": "LY2-01",
+      "mappingKey": "LY2-01",
+      "index": 186,
+      "category": "LY",
+      "categoryLabel": "隧道-光年",
+      "subcategory": "心理与认知",
+      "scale": "LY",
+      "title": "“我的隧道”",
+      "author": "《隧道》（El túnel），埃内斯托·萨瓦托",
+      "source": "《隧道》（El túnel），埃内斯托·萨瓦托",
+      "year": "1948",
+      "medium": "文学/叙事",
+      "domain": "文学/叙事",
+      "description": "每人困于自身意识隧道，象征存在孤独与人际不可沟通。",
+      "tunnelType": "隐喻隧道",
+      "tunnelTypes": [
+        "隐喻隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "异化",
+        "遮蔽"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/LY2-01.jpeg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/LY2-01.jpeg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "LY2-02",
+      "catalogueNumber": "LY2-02",
+      "mappingKey": "LY2-02",
+      "index": 187,
+      "category": "LY",
+      "categoryLabel": "隧道-光年",
+      "subcategory": "心理与认知",
+      "scale": "LY",
+      "title": "无尽火车隧道",
+      "author": "《隧道》，弗里德里希·迪伦马特",
+      "source": "《隧道》，弗里德里希·迪伦马特",
+      "year": "1950",
+      "medium": "文学/叙事",
+      "domain": "文学/叙事",
+      "description": "火车在隧道中失控，象征现代世界荒诞、历史失控、末日感。",
+      "tunnelType": "虚构隧道",
+      "tunnelTypes": [
+        "虚构隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "异化",
+        "想象"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/LY2-02.jpeg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/LY2-02.jpeg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "LY2-03",
+      "catalogueNumber": "LY2-03",
+      "mappingKey": "LY2-03",
+      "index": 188,
+      "category": "LY",
+      "categoryLabel": "隧道-光年",
+      "subcategory": "心理与认知",
+      "scale": "LY",
+      "title": "米诺斯迷宫",
+      "author": "《变形记》等希腊神话，奥维德/古典传统",
+      "source": "《变形记》等希腊神话，奥维德/古典传统",
+      "year": "公元前1世纪—公元1世纪",
+      "medium": "文学/叙事",
+      "domain": "文学/叙事",
+      "description": "迷宫式隧道象征欲望、权力、兽性与不可逃脱的命运。",
+      "tunnelType": "虚构隧道",
+      "tunnelTypes": [
+        "虚构隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "异化",
+        "想象",
+        "遮蔽"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/LY2-03.jpeg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/LY2-03.jpeg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "LY2-04",
+      "catalogueNumber": "LY2-04",
+      "mappingKey": "LY2-04",
+      "index": 189,
+      "category": "LY",
+      "categoryLabel": "隧道-光年",
+      "subcategory": "心理与认知",
+      "scale": "LY",
+      "title": "世界底下隧道",
+      "author": "《世界底下的隧道》（The Tunnel Under the World），弗雷德里克·波尔",
+      "source": "《世界底下的隧道》（The Tunnel Under the World），弗雷德里克·波尔",
+      "year": "1955",
+      "medium": "文学/叙事",
+      "domain": "文学/叙事",
+      "description": "地下隧道揭开被广告资本操控的模拟世界。",
+      "tunnelType": "虚构隧道",
+      "tunnelTypes": [
+        "虚构隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "异化",
+        "遮蔽",
+        "阈限"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/LY2-04.jpeg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/LY2-04.jpeg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "LY2-05",
+      "catalogueNumber": "LY2-05",
+      "mappingKey": "LY2-05",
+      "index": 190,
+      "category": "LY",
+      "categoryLabel": "隧道-光年",
+      "subcategory": "心理与认知",
+      "scale": "LY",
+      "title": "后室",
+      "author": "Know Your Meme（网络迷因资料库）",
+      "source": "Know Your Meme（网络迷因资料库）",
+      "year": "2019–今",
+      "medium": "网络/数字文化；语言/社会概念；民俗/大众文化",
+      "domain": "网络/数字文化；语言/社会概念；民俗/大众文化",
+      "description": "一张普通室内照片被网友赋予“穿出现实”的设定，逐渐发展成共享世界观，成为互联网原生空间神话。这种由网友共同补完的空间想象，也让“隧道”成为逃离现实的入口隐喻。",
+      "tunnelType": "虚构隧道",
+      "tunnelTypes": [
+        "虚构隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "阈限",
+        "异化",
+        "想象"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/LY2-05.jpeg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/LY2-05.jpeg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "LY2-06",
+      "catalogueNumber": "LY2-06",
+      "mappingKey": "LY2-06",
+      "index": 191,
+      "category": "LY",
+      "categoryLabel": "隧道-光年",
+      "subcategory": "心理与认知",
+      "scale": "LY",
+      "title": "阈限空间",
+      "author": "麻省理工学院出版社",
+      "source": "麻省理工学院出版社",
+      "year": "2010年代–今",
+      "medium": "网络/数字文化；民俗/大众文化；建筑/公共空间",
+      "domain": "网络/数字文化；民俗/大众文化；建筑/公共空间",
+      "description": "走廊、地下通道和停车场等“只用于经过”的空间被大量分享，形成熟悉、空旷又不安的互联网视觉类型。它反映人们对熟悉公共空间失去正常功能后所产生的怀旧、孤独和不安。",
+      "tunnelType": "隐喻隧道",
+      "tunnelTypes": [
+        "隐喻隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "阈限",
+        "异化",
+        "记忆"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/LY2-06.jpeg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/LY2-06.jpeg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "LY2-07",
+      "catalogueNumber": "LY2-07",
+      "mappingKey": "LY2-07",
+      "index": 192,
+      "category": "LY",
+      "categoryLabel": "隧道-光年",
+      "subcategory": "心理与认知",
+      "scale": "LY",
+      "title": "Tunnel Vision",
+      "author": "剑桥词典 / 社交媒体",
+      "source": "剑桥词典 / 社交媒体",
+      "year": "长期",
+      "medium": "网络/数字文化；语言/社会概念",
+      "domain": "网络/数字文化；语言/社会概念",
+      "description": "“Tunnel Vision”原指视野像隧道一样收窄，也被广泛用于描述只盯着一个目标、忽略周围信息的状态。放到算法推荐和信息茧房语境中，它可以被转化为“世界没有变窄，只是可见的部分被过滤掉”。",
+      "tunnelType": "隐喻隧道",
+      "tunnelTypes": [
+        "隐喻隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "遮蔽",
+        "感知"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/LY2-07.jpeg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/LY2-07.jpeg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "LY2-08",
+      "catalogueNumber": "LY2-08",
+      "mappingKey": "LY2-08",
+      "index": 193,
+      "category": "LY",
+      "categoryLabel": "隧道-光年",
+      "subcategory": "心理与认知",
+      "scale": "LY",
+      "title": "互联网兔子洞",
+      "author": "维基词典 / 网络文化资料",
+      "source": "维基词典 / 网络文化资料",
+      "year": "2000年代–今",
+      "medium": "网络/数字文化",
+      "domain": "网络/数字文化",
+      "description": "“掉进兔子洞”常用来描述从一个链接不断点入另一个链接，最终深陷某个网络话题。虽然来源不是现代隧道，但它在当代互联网中形成了典型的“入口—深入—失去时间感”结构，与隧道式浏览体验高度相似。",
+      "tunnelType": "信息隧道",
+      "tunnelTypes": [
+        "信息隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "跳转",
+        "循环",
+        "感知"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/LY2-08.jpeg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/LY2-08.jpeg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "LY2-09",
+      "catalogueNumber": "LY2-09",
+      "mappingKey": "LY2-09",
+      "index": 194,
+      "category": "LY",
+      "categoryLabel": "隧道-光年",
+      "subcategory": "心理与认知",
+      "scale": "LY",
+      "title": "Noclip 穿模",
+      "author": "Know Your Meme（网络迷因资料库）",
+      "source": "Know Your Meme（网络迷因资料库）",
+      "year": "2010年代–今",
+      "medium": "网络/数字文化；游戏/数字媒介；民俗/大众文化",
+      "domain": "网络/数字文化；游戏/数字媒介；民俗/大众文化",
+      "description": "游戏中的“穿模”原本是角色越过碰撞边界的程序错误，后来被后室文化改造成“从现实掉入隐藏世界”的入口。它把隧道从人工挖出的通路转化为系统漏洞：不是找到入口，而是直接穿过规则本身。",
+      "tunnelType": "信息隧道",
+      "tunnelTypes": [
+        "信息隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "跳转",
+        "阈限"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/LY2-09.jpeg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/LY2-09.jpeg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "LY2-10",
+      "catalogueNumber": "LY2-10",
+      "mappingKey": "LY2-10",
+      "index": 195,
+      "category": "LY",
+      "categoryLabel": "隧道-光年",
+      "subcategory": "心理与认知",
+      "scale": "LY",
+      "title": "黑箱",
+      "author": "系统论 / 工程学",
+      "source": "系统论 / 工程学",
+      "year": "20世纪–今",
+      "medium": "系统/交互",
+      "domain": "系统/交互",
+      "description": "黑箱只允许看到输入和输出，中间过程被刻意隐藏。它与隧道高度相似：进入前和出来后可以被观察，但内部不可见。可转化为被遮蔽的版面、折叠内容和不可解释的中间状态。",
+      "tunnelType": "隐喻隧道",
+      "tunnelTypes": [
+        "隐喻隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "遮蔽"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/LY2-10.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/LY2-10.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "LY2-11",
+      "catalogueNumber": "LY2-11",
+      "mappingKey": "LY2-11",
+      "index": 196,
+      "category": "LY",
+      "categoryLabel": "隧道-光年",
+      "subcategory": "心理与认知",
+      "scale": "LY",
+      "title": "信息孤岛",
+      "author": "组织与信息系统概念",
+      "source": "组织与信息系统概念",
+      "year": "20世纪–今",
+      "medium": "信息管理/组织研究",
+      "domain": "信息管理/组织研究",
+      "description": "数据被封闭在互不连通的部门、平台或系统中，用户只能沿局部路径行动，无法获得整体视野。",
+      "tunnelType": "信息隧道",
+      "tunnelTypes": [
+        "信息隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "遮蔽",
+        "异化"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/LY2-11.jpeg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/LY2-11.jpeg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "LY2-12",
+      "catalogueNumber": "LY2-12",
+      "mappingKey": "LY2-12",
+      "index": 197,
+      "category": "LY",
+      "categoryLabel": "隧道-光年",
+      "subcategory": "心理与认知",
+      "scale": "LY",
+      "title": "确认偏误",
+      "author": "认知心理学概念",
+      "source": "认知心理学概念",
+      "year": "20世纪系统研究–今",
+      "medium": "心理学/认知研究",
+      "domain": "心理学/认知研究",
+      "description": "人们更容易寻找、解释并记住支持既有信念的信息，使认知路径不断朝同一结论收窄。",
+      "tunnelType": "隐喻隧道",
+      "tunnelTypes": [
+        "隐喻隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "遮蔽",
+        "循环"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/LY2-12.jpeg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/LY2-12.jpeg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "LY2-13",
+      "catalogueNumber": "LY2-13",
+      "mappingKey": "LY2-13",
+      "index": 198,
+      "category": "LY",
+      "categoryLabel": "隧道-光年",
+      "subcategory": "心理与认知",
+      "scale": "LY",
+      "title": "选择性接触",
+      "author": "传播学与心理学概念",
+      "source": "传播学与心理学概念",
+      "year": "20世纪–今",
+      "medium": "传播学/认知研究",
+      "domain": "传播学/认知研究",
+      "description": "个体倾向选择与自身立场一致的媒体和信息源，长期累积后形成自我强化的认知范围。",
+      "tunnelType": "隐喻隧道",
+      "tunnelTypes": [
+        "隐喻隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "遮蔽",
+        "循环"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/LY2-13.jpeg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/LY2-13.jpeg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "LY3-01",
+      "catalogueNumber": "LY3-01",
+      "mappingKey": "LY3-01",
+      "index": 199,
+      "category": "LY",
+      "categoryLabel": "隧道-光年",
+      "subcategory": "艺术与想象",
+      "scale": "LY",
+      "title": "《铁幕：油桶墙（维斯康蒂隧道）》",
+      "author": "克里斯托与珍妮-克劳德 (Christo and Jeanne-Claude)",
+      "source": "克里斯托与珍妮-克劳德 (Christo and Jeanne-Claude)",
+      "year": "1962年",
+      "medium": "现场临时特定场域装置",
+      "domain": "现场临时特定场域装置",
+      "description": "用89个铁质油桶彻底封死巴黎狭窄的巷道隧道，作为对柏林墙建立的艺术抗议，将通道瞬间转化为绝对政治禁区。",
+      "tunnelType": "装置隧道",
+      "tunnelTypes": [
+        "装置隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "遮蔽",
+        "阈限",
+        "构造"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/LY3-01.jpg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/LY3-01.jpg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "LY3-02",
+      "catalogueNumber": "LY3-02",
+      "mappingKey": "LY3-02",
+      "index": 200,
+      "category": "LY",
+      "categoryLabel": "隧道-光年",
+      "subcategory": "艺术与想象",
+      "scale": "LY",
+      "title": "地道战",
+      "author": "《地道战》抗战通俗文艺/电影文学本",
+      "source": "《地道战》抗战通俗文艺/电影文学本",
+      "year": "1965",
+      "medium": "文学/叙事；影视；社会/政治",
+      "domain": "文学/叙事；影视；社会/政治",
+      "description": "村落地下网象征人民战争、出其不意的生存逻辑。",
+      "tunnelType": "虚构隧道",
+      "tunnelTypes": [
+        "虚构隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "生存",
+        "遮蔽",
+        "联通"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/LY3-02.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/LY3-02.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "LY3-03",
+      "catalogueNumber": "LY3-03",
+      "mappingKey": "LY3-03",
+      "index": 201,
+      "category": "LY",
+      "categoryLabel": "隧道-光年",
+      "subcategory": "艺术与想象",
+      "scale": "LY",
+      "title": "《虚构的监狱：穹顶地下通道》",
+      "author": "乔瓦尼·巴蒂斯塔·皮拉内西 (G. B. Piranesi)",
+      "source": "乔瓦尼·巴蒂斯塔·皮拉内西 (G. B. Piranesi)",
+      "year": "1750年",
+      "medium": "铜版画/蚀刻版画",
+      "domain": "铜版画/蚀刻版画",
+      "description": "皮拉内西错综复杂的地下拱廊与隧道迷宫，巨石拱门与吊索交织，构建出强烈心理压抑感与空间张力。",
+      "tunnelType": "虚构隧道",
+      "tunnelTypes": [
+        "虚构隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "异化",
+        "构造",
+        "想象"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/LY3-03.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/LY3-03.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "LY3-04",
+      "catalogueNumber": "LY3-04",
+      "mappingKey": "LY3-04",
+      "index": 202,
+      "category": "LY",
+      "categoryLabel": "隧道-光年",
+      "subcategory": "艺术与想象",
+      "scale": "LY",
+      "title": "《极乐世界（深渊隧道）》",
+      "author": "伊万·纳瓦罗 (Iván Navarro)",
+      "source": "伊万·纳瓦罗 (Iván Navarro)",
+      "year": "2008年",
+      "medium": "霓虹灯与单向镜装置",
+      "domain": "霓虹灯与单向镜装置",
+      "description": "利用单向透视镜与霓虹灯管在地面下凿出无限延伸的深度隧道错觉，暗喻独裁统治下的秘密羁押与无尽深渊。",
+      "tunnelType": "装置隧道",
+      "tunnelTypes": [
+        "装置隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "感知",
+        "异化",
+        "循环"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/LY3-04.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/LY3-04.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "LY3-05",
+      "catalogueNumber": "LY3-05",
+      "mappingKey": "LY3-05",
+      "index": 203,
+      "category": "LY",
+      "categoryLabel": "隧道-光年",
+      "subcategory": "艺术与想象",
+      "scale": "LY",
+      "title": "隧道（摄影）",
+      "author": "杉本博司（Hiroshi Sugimoto）",
+      "source": "杉本博司（Hiroshi Sugimoto）",
+      "year": "当代",
+      "medium": "摄影,建筑",
+      "domain": "摄影,建筑",
+      "description": "日本摄影大师杉本博司以长曝光拍摄的隧道系列，将隧道内部的光线与空间抽象化为极简的明暗构成，延续其对时间、记忆与视觉本质的哲学探索。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "感知",
+        "记忆"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/LY3-05.jpg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/LY3-05.jpg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "LY3-06",
+      "catalogueNumber": "LY3-06",
+      "mappingKey": "LY3-06",
+      "index": 204,
+      "category": "LY",
+      "categoryLabel": "隧道-光年",
+      "subcategory": "艺术与想象",
+      "scale": "LY",
+      "title": "回声溶解系列（Echolyse Series）",
+      "author": "奥利维耶·拉齐（Olivier Ratsi）",
+      "source": "奥利维耶·拉齐（Olivier Ratsi）",
+      "year": "当代",
+      "medium": "投影艺术",
+      "domain": "投影艺术",
+      "description": "法国艺术家拉齐的投影装置系列，将几何结构投影到建筑空间中，模拟非物质的三维隧道空间，随时间分解碎裂，挑战观众对真实空间的感知。",
+      "tunnelType": "装置隧道",
+      "tunnelTypes": [
+        "装置隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "感知",
+        "构造",
+        "想象"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/LY3-06.jpg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/LY3-06.jpg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "LY3-07",
+      "catalogueNumber": "LY3-07",
+      "mappingKey": "LY3-07",
+      "index": 205,
+      "category": "LY",
+      "categoryLabel": "隧道-光年",
+      "subcategory": "艺术与想象",
+      "scale": "LY",
+      "title": "黑夜里在隧道里打斗的黑人",
+      "author": "阿方斯·阿莱（Alphonse Allais）",
+      "source": "阿方斯·阿莱（Alphonse Allais）",
+      "year": "1884",
+      "medium": "单色画",
+      "domain": "单色画",
+      "description": "法国幽默作家阿莱的概念性作品，整幅画布为纯黑色，以标题暗示隧道中黑夜打斗的场景，是极简主义和概念艺术的先驱。",
+      "tunnelType": "虚构隧道",
+      "tunnelTypes": [
+        "虚构隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "遮蔽",
+        "想象"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/LY3-07.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/LY3-07.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "LY3-08",
+      "catalogueNumber": "LY3-08",
+      "mappingKey": "LY3-08",
+      "index": 206,
+      "category": "LY",
+      "categoryLabel": "隧道-光年",
+      "subcategory": "艺术与想象",
+      "scale": "LY",
+      "title": "大西洋底隧道（Tunnel under the Atlantic）",
+      "author": "莫奔（Maurice Benayoun）",
+      "source": "莫奔（Maurice Benayoun）",
+      "year": "1995",
+      "medium": "虚拟现实",
+      "domain": "虚拟现实",
+      "description": "，是远程互动艺术的先驱。",
+      "tunnelType": "装置隧道",
+      "tunnelTypes": [
+        "装置隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "交往",
+        "联通",
+        "跳转"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/LY3-08.jpeg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/LY3-08.jpeg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "LY3-09",
+      "catalogueNumber": "LY3-09",
+      "mappingKey": "LY3-09",
+      "index": 207,
+      "category": "LY",
+      "categoryLabel": "隧道-光年",
+      "subcategory": "艺术与想象",
+      "scale": "LY",
+      "title": "Roblox 无限通道 UGC",
+      "author": "Roblox",
+      "source": "Roblox",
+      "year": "2010年代–今",
+      "medium": "游戏/数字媒介",
+      "domain": "游戏/数字媒介",
+      "description": "Roblox玩家会自行制作无限走廊、地下通道、迷宫和循环空间，并邀请其他玩家共同体验。隧道由专业设计对象变成普通用户可以生产、修改和传播的空间素材，体现平台化创作如何扩散空间想象。",
+      "tunnelType": "虚构隧道",
+      "tunnelTypes": [
+        "虚构隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "想象",
+        "循环",
+        "交往"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/LY3-09.jpeg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/LY3-09.jpeg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "LY3-10",
+      "catalogueNumber": "LY3-10",
+      "mappingKey": "LY3-10",
+      "index": 208,
+      "category": "LY",
+      "categoryLabel": "隧道-光年",
+      "subcategory": "艺术与想象",
+      "scale": "LY",
+      "title": "“互联网是一系列管子”",
+      "author": "美国国会档案 / 网络迷因",
+      "source": "美国国会档案 / 网络迷因",
+      "year": "2006–今",
+      "medium": "网络/数字文化；语言/社会概念",
+      "domain": "网络/数字文化；语言/社会概念",
+      "description": "美国参议员Ted Stevens曾把互联网形容成“a series of tubes”，随后成为著名网络梗。虽然常被嘲笑，这个比喻却很直观：公众仍习惯用管道和隧道理解数据流动。",
+      "tunnelType": "隐喻隧道",
+      "tunnelTypes": [
+        "隐喻隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "输运",
+        "联通",
+        "想象"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/LY3-10.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/LY3-10.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "LY3-11",
+      "catalogueNumber": "LY3-11",
+      "mappingKey": "LY3-11",
+      "index": 209,
+      "category": "LY",
+      "categoryLabel": "隧道-光年",
+      "subcategory": "艺术与想象",
+      "scale": "LY",
+      "title": "平面隧道",
+      "author": "梁绍基（中国当代艺术家）",
+      "source": "梁绍基（中国当代艺术家）",
+      "year": "当代",
+      "medium": "当代装置",
+      "domain": "当代装置",
+      "description": "梁绍基以蚕吐丝制成薄如蝉翼的圆形丝箔，悬挂于墙面投下淡影，在平面中营造出无限延伸的隧道感，融合马王堆素纱襌衣的灵感与生命时间思考。",
+      "tunnelType": "装置隧道",
+      "tunnelTypes": [
+        "装置隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "感知",
+        "构造",
+        "记忆"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/LY3-11.jpg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/LY3-11.jpg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "LY3-12",
+      "catalogueNumber": "LY3-12",
+      "mappingKey": "LY3-12",
+      "index": 210,
+      "category": "LY",
+      "categoryLabel": "隧道-光年",
+      "subcategory": "艺术与想象",
+      "scale": "LY",
+      "title": "宇宙发生器（隧道变体）",
+      "author": "米卡·罗滕伯格（Mika Rottenberg）",
+      "source": "米卡·罗滕伯格（Mika Rottenberg）",
+      "year": "2017",
+      "medium": "视频装置",
+      "domain": "视频装置",
+      "description": "阿根廷裔艺术家罗滕伯格的单通道视频装置，以荒诞叙事描绘隧道中的劳动与生产，融合奇幻场景与社会评论，是其对全球供应链与身体劳动的持续探索。",
+      "tunnelType": "虚构隧道",
+      "tunnelTypes": [
+        "虚构隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "劳动",
+        "异化",
+        "想象"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/LY3-12.jpg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/LY3-12.jpg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "LY3-13",
+      "catalogueNumber": "LY3-13",
+      "mappingKey": "LY3-13",
+      "index": 211,
+      "category": "LY",
+      "categoryLabel": "隧道-光年",
+      "subcategory": "艺术与想象",
+      "scale": "LY",
+      "title": "Submedia 隧道动画广告",
+      "author": "Submedia / 《华盛顿邮报》",
+      "source": "Submedia / 《华盛顿邮报》",
+      "year": "2000年代",
+      "medium": "工程/基础设施",
+      "domain": "工程/基础设施",
+      "description": "Submedia把一系列静态画面安装在地铁隧道墙上，列车高速经过时，乘客从车窗看到的却像一段连续动画。黑暗隧道由无人注意的基础设施表面变成动态广告屏幕，空间速度本身被转化成媒介技术。",
+      "tunnelType": "装置隧道",
+      "tunnelTypes": [
+        "装置隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "感知",
+        "循环",
+        "输运"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/LY3-13.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/LY3-13.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "LY3-14",
+      "catalogueNumber": "LY3-14",
+      "mappingKey": "LY3-14",
+      "index": 212,
+      "category": "LY",
+      "categoryLabel": "隧道-光年",
+      "subcategory": "艺术与想象",
+      "scale": "LY",
+      "title": "《〈迷宫〉舞台幕布设计》",
+      "author": "Salvador Dalí / 萨尔瓦多·达利",
+      "source": "Salvador Dalí / 萨尔瓦多·达利",
+      "year": "1941",
+      "medium": "布面油画",
+      "domain": "布面油画",
+      "description": "达利将巨大的女性躯干转化为舞台建筑，腹部被打开成为幽暗入口，身体、洞穴与迷宫融为一体。作品为1941年芭蕾《Labyrinth》设计，将希腊神话中的迷宫转化为充满潜意识意味的超现实空间。",
+      "tunnelType": "虚构隧道",
+      "tunnelTypes": [
+        "虚构隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "想象",
+        "阈限",
+        "异化"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/LY3-14.jpeg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/LY3-14.jpeg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "LY3-15",
+      "catalogueNumber": "LY3-15",
+      "mappingKey": "LY3-15",
+      "index": 213,
+      "category": "LY",
+      "categoryLabel": "隧道-光年",
+      "subcategory": "艺术与想象",
+      "scale": "LY",
+      "title": "彭罗斯楼梯",
+      "author": "不可能图形",
+      "source": "不可能图形",
+      "year": "1958–今",
+      "medium": "科学/数学",
+      "domain": "科学/数学",
+      "description": "彭罗斯楼梯让人持续向上却最终回到原处。可把隧道转化为“运动真实、结果虚假”的空间机制：看似一直前进，实际没有离开，可发展循环导航、假出口和方向悖论。",
+      "tunnelType": "理论隧道",
+      "tunnelTypes": [
+        "理论隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "循环",
+        "折叠",
+        "感知"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/LY3-15.jpeg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/LY3-15.jpeg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "LY3-16",
+      "catalogueNumber": "LY3-16",
+      "mappingKey": "LY3-16",
+      "index": 214,
+      "category": "LY",
+      "categoryLabel": "隧道-光年",
+      "subcategory": "艺术与想象",
+      "scale": "LY",
+      "title": "埃舍尔空间",
+      "author": "M.C. Escher",
+      "source": "M.C. Escher",
+      "year": "20世纪",
+      "medium": "建筑/空间",
+      "domain": "建筑/空间",
+      "description": "埃舍尔作品常让不同重力方向和建筑平面在同一画面中共存。可把隧道处理成多重方向系统：墙面可变成地面、出口可位于上方或背后，让空间失去单一重力和统一视点。",
+      "tunnelType": "虚构隧道",
+      "tunnelTypes": [
+        "虚构隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "折叠",
+        "感知",
+        "想象"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/LY3-16.jpeg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/LY3-16.jpeg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "LY3-17",
+      "catalogueNumber": "LY3-17",
+      "mappingKey": "LY3-17",
+      "index": 215,
+      "category": "LY",
+      "categoryLabel": "隧道-光年",
+      "subcategory": "艺术与想象",
+      "scale": "LY",
+      "title": "迷宫",
+      "author": "古典空间原型",
+      "source": "古典空间原型",
+      "year": "古代–今",
+      "medium": "建筑/空间",
+      "domain": "建筑/空间",
+      "description": "迷宫把通道从连接工具变成寻找工具，路径的价值来自错误、回退和试探。可让隧道系统增加死路、假出口和循环，使“找到正确路径”成为视觉与交互的一部分。",
+      "tunnelType": "理论隧道",
+      "tunnelTypes": [
+        "理论隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "循环",
+        "感知",
+        "构造"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/LY3-17.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/LY3-17.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "LY3-18",
+      "catalogueNumber": "LY3-18",
+      "mappingKey": "LY3-18",
+      "index": 216,
+      "category": "LY",
+      "categoryLabel": "隧道-光年",
+      "subcategory": "艺术与想象",
+      "scale": "LY",
+      "title": "你的螺旋视野镜面隧道",
+      "author": "Olafur Eliasson / Studio Olafur Eliasson",
+      "source": "Olafur Eliasson / Studio Olafur Eliasson",
+      "year": "2002年",
+      "medium": "艺术装置与空间幻觉",
+      "domain": "艺术装置与空间幻觉",
+      "description": "奥拉维尔·埃利亚松以不锈钢镜面构成约八米长的双向螺旋隧道。观众行走其中时，入口、出口和自身被镜面不断切分和重复，产生万花筒般的空间错觉。",
+      "tunnelType": "装置隧道",
+      "tunnelTypes": [
+        "装置隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "感知",
+        "折叠",
+        "循环"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/LY3-18.jpg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/LY3-18.jpg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "LY3-19",
+      "catalogueNumber": "LY3-19",
+      "mappingKey": "LY3-19",
+      "index": 217,
+      "category": "LY",
+      "categoryLabel": "隧道-光年",
+      "subcategory": "艺术与想象",
+      "scale": "LY",
+      "title": "光之内在美术馆地道",
+      "author": "James Turrell / Museum of Fine Arts Houston",
+      "source": "James Turrell / Museum of Fine Arts Houston",
+      "year": "1999年",
+      "medium": "光艺术与空间体验",
+      "domain": "光艺术与空间体验",
+      "description": "詹姆斯·特瑞尔为休斯敦美术馆两座建筑之间的地下连廊创作《The Light Inside》。霓虹光和环境光让真实通道的墙面与出口变成不断变色的感知场，使穿行本身成为作品。",
+      "tunnelType": "装置隧道",
+      "tunnelTypes": [
+        "装置隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "感知",
+        "联通"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/LY3-19.jpg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/LY3-19.jpg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "LY3-20",
+      "catalogueNumber": "LY3-20",
+      "mappingKey": "LY3-20",
+      "index": 218,
+      "category": "LY",
+      "categoryLabel": "隧道-光年",
+      "subcategory": "艺术与想象",
+      "scale": "LY",
+      "title": "清津峡光之隧道镜面洞口",
+      "author": "马岩松 / MAD Architects / 大地艺术祭",
+      "source": "马岩松 / MAD Architects / 大地艺术祭",
+      "year": "2018年",
+      "medium": "建筑艺术与空间想象",
+      "domain": "建筑艺术与空间想象",
+      "description": "MAD建筑事务所改造日本新潟县约750米长的清津峡观景隧道，以镜面墙与浅水池把峡谷、天空和来访者映入洞口，使隧道终点成为现实风景与想象空间交汇的界面。",
+      "tunnelType": "装置隧道",
+      "tunnelTypes": [
+        "装置隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "感知",
+        "阈限",
+        "想象"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/LY3-20.jpg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/LY3-20.jpg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "E2-01",
+      "catalogueNumber": "E2-01",
+      "mappingKey": "E2-01",
+      "index": 219,
+      "category": "E2",
+      "categoryLabel": "出口",
+      "subcategory": "出口案例",
+      "scale": "E2",
+      "title": "《光之隧道》",
+      "author": "马岩松 / MAD 建筑事务所",
+      "source": "马岩松 / MAD 建筑事务所",
+      "year": "2018年",
+      "medium": "建筑/景观改建装置",
+      "domain": "建筑/景观改建装置",
+      "description": "改造750米废弃观景隧道，终点借浅水池 mirror 倒影峡谷全景，将冰冷工程洞穴升华为人与自然天人合一的仪式空间。",
+      "tunnelType": "装置隧道",
+      "tunnelTypes": [
+        "装置隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "感知",
+        "阈限",
+        "想象"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/E2-01.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/E2-01.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "E2-02",
+      "catalogueNumber": "E2-02",
+      "mappingKey": "E2-02",
+      "index": 220,
+      "category": "E2",
+      "categoryLabel": "出口",
+      "subcategory": "出口案例",
+      "scale": "E2",
+      "title": "从隧道看富士山（Mt. Fuji Seen Through a Tunnel）",
+      "author": "高桥松亭（Takahashi Shotei）",
+      "source": "高桥松亭（Takahashi Shotei）",
+      "year": "约1929-1932",
+      "medium": "木版画",
+      "domain": "木版画",
+      "description": "日本新版画艺术家高桥松亭的木版画，以隧道口为框架远眺富士山，将传统富士山题材与现代隧道结构结合，是昭和时期新版画的代表作品。",
+      "tunnelType": "工程隧道",
+      "tunnelTypes": [
+        "工程隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "感知",
+        "阈限"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/E2-02.jpg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/E2-02.jpg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "E2-03",
+      "catalogueNumber": "E2-03",
+      "mappingKey": "E2-03",
+      "index": 221,
+      "category": "E2",
+      "categoryLabel": "出口",
+      "subcategory": "出口案例",
+      "scale": "E2",
+      "title": "生死隧道",
+      "author": "濒死体验文学",
+      "source": "濒死体验文学",
+      "year": "20世纪后期普及",
+      "medium": "文学/叙事",
+      "domain": "文学/叙事",
+      "description": "白光长隧道象征灵魂出体、来世、医学与宗教交界。",
+      "tunnelType": "隐喻隧道",
+      "tunnelTypes": [
+        "隐喻隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "阈限",
+        "感知",
+        "想象"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/E2-03.jpg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/E2-03.jpg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "E2-04",
+      "catalogueNumber": "E2-04",
+      "mappingKey": "E2-04",
+      "index": 222,
+      "category": "E2",
+      "categoryLabel": "出口",
+      "subcategory": "出口案例",
+      "scale": "E2",
+      "title": "隧道尽头的光",
+      "author": "基督教/灵修文学传统，‌《约翰福音》注经传统+现代布道文学",
+      "source": "基督教/灵修文学传统，‌《约翰福音》注经传统+现代布道文学",
+      "year": "",
+      "medium": "文学/叙事",
+      "domain": "文学/叙事",
+      "description": "光口隧道象征死亡彼岸、恩典、盼望",
+      "tunnelType": "隐喻隧道",
+      "tunnelTypes": [
+        "隐喻隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "阈限",
+        "想象"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/E2-04.jpg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/E2-04.jpg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "E2-05",
+      "catalogueNumber": "E2-05",
+      "mappingKey": "E2-05",
+      "index": 223,
+      "category": "E2",
+      "categoryLabel": "出口",
+      "subcategory": "出口案例",
+      "scale": "E2",
+      "title": "舞台隧道口",
+      "author": "《等待戈多》，贝克特",
+      "source": "《等待戈多》，贝克特",
+      "year": "1953",
+      "medium": "文学/叙事",
+      "domain": "文学/叙事",
+      "description": "荒路/土包/洞口式通道象征等待、无出路、语言空洞",
+      "tunnelType": "虚构隧道",
+      "tunnelTypes": [
+        "虚构隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "异化",
+        "阈限",
+        "循环"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/E2-05.jpg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/E2-05.jpg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "E2-06",
+      "catalogueNumber": "E2-06",
+      "mappingKey": "E2-06",
+      "index": 224,
+      "category": "E2",
+      "categoryLabel": "出口",
+      "subcategory": "出口案例",
+      "scale": "E2",
+      "title": "8号出口",
+      "author": "Steam",
+      "source": "Steam",
+      "year": "2023",
+      "medium": "游戏/数字媒介；工程/基础设施",
+      "domain": "游戏/数字媒介；工程/基础设施",
+      "description": "玩家反复经过同一段地铁通道，通过发现微小异常寻找出口，普通通道被转化为直播、截图和观察游戏。这种玩法说明最普通的通勤空间，也能因重复、细节和异常感被重新赋予叙事。",
+      "tunnelType": "虚构隧道",
+      "tunnelTypes": [
+        "虚构隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "循环",
+        "感知"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/E2-06.jpg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/E2-06.jpg"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "E2-07",
+      "catalogueNumber": "E2-07",
+      "mappingKey": "E2-07",
+      "index": 225,
+      "category": "E2",
+      "categoryLabel": "出口",
+      "subcategory": "出口案例",
+      "scale": "E2",
+      "title": "Street View 隧道断点",
+      "author": "Google Street View",
+      "source": "Google Street View",
+      "year": "2007–今",
+      "medium": "网络/数字文化",
+      "domain": "网络/数字文化",
+      "description": "Google Street View在不少隧道和地下通道中无法提供连续街景，用户会在入口附近突然中断或直接跳到出口。现实道路明明连续，数字世界却出现缺口，暴露数字城市对地下空间的天然盲区。",
+      "tunnelType": "信息隧道",
+      "tunnelTypes": [
+        "信息隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "跳转",
+        "遮蔽",
+        "联通"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/E2-07.png",
+      "images": [
+        "/A8-Tunnel/images/catalogue/E2-07.png"
+      ],
+      "reference": ""
+    },
+    {
+      "id": "E2-08",
+      "catalogueNumber": "E2-08",
+      "mappingKey": "E2-08",
+      "index": 226,
+      "category": "E2",
+      "categoryLabel": "出口",
+      "subcategory": "出口案例",
+      "scale": "E2",
+      "title": "门后的狭窄的通道",
+      "author": "尼尔·盖曼《鬼妈妈》",
+      "source": "尼尔·盖曼《鬼妈妈》",
+      "year": "2009",
+      "medium": "影视/叙事",
+      "domain": "影视/叙事",
+      "description": "隧道成为身份转换与真假世界判断的中间地带。通过门后的狭窄通道，即可到达新世界—比现实更完美的复制世界。",
+      "tunnelType": "虚构隧道",
+      "tunnelTypes": [
+        "虚构隧道"
+      ],
+      "tunnelFunctions": [],
+      "tags": [
+        "想象",
+        "异化"
+      ],
+      "image": "/A8-Tunnel/images/catalogue/E2-08.jpg",
+      "images": [
+        "/A8-Tunnel/images/catalogue/E2-08.jpg"
+      ],
+      "reference": ""
+    }
+  ]
+}

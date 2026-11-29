@@ -1,0 +1,8 @@
+.preview-route-loading {
+  position: fixed; inset: 0; display: grid; place-items: center;
+  background: var(--page-bg); color: var(--ink);
+}
+.preview-route-loading .page-transition-animation img { animation-play-state: running; }
+.preview-route-error { position: fixed; inset: 0; background: var(--page-bg); color: var(--ink); }
+.preview-route-error section { position: absolute; inset: 62px 0 0; display: grid; place-content: center; text-align: center; }
+.preview-route-error button { padding: 8px 18px; background: transparent; border: 1px solid var(--line); color: inherit; cursor: pointer; }

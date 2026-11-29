@@ -1,0 +1,78 @@
+.fifth-archive-space.is-clue{overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;touch-action:pan-y;scrollbar-color:#444 #000;scrollbar-width:thin}
+.fifth-archive-space.is-clue.has-detail{overflow-y:hidden}
+.fifth-archive-space.is-clue .fifth-detail-host{position:fixed;inset:0;z-index:70}
+.clue-explorer-host{position:relative;z-index:8;margin-top:100dvh}
+.clue-explorer{position:relative;min-height:100dvh;box-sizing:border-box;padding:76px clamp(24px,5.5vw,88px) 70px;background:#000;color:#eee;font:14px/1.6 Arial,'Noto Sans SC',sans-serif;touch-action:pan-y}
+.clue-explorer button{font-family:inherit;color:inherit;cursor:pointer;border-radius:0}
+.clue-explorer button:focus-visible,.clue-explorer input:focus-visible{outline:1px solid #fff200;outline-offset:5px}
+.clue-explorer-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:24px;margin:0 0 36px}
+.clue-explorer-eyebrow{font-size:12px;color:#888;letter-spacing:.12em}
+.clue-explorer h2{font-size:clamp(23px,2.4vw,34px);font-weight:400;letter-spacing:.08em;margin:10px 0 0}
+.clue-explorer-return{border:0;border-bottom:1px solid #555;background:transparent;padding:4px 0;font-size:13px;white-space:nowrap}
+.clue-explorer-return:hover{color:#fff200;border-color:#fff200}
+.clue-ruler-toolbar{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;gap:20px}
+.clue-ruler-toolbar p{display:flex;align-items:center;gap:10px;margin:0;color:#999;font-size:12px}
+.clue-ruler-toolbar>div{display:flex;gap:20px}
+.clue-ruler-toolbar button{border:0;background:transparent;padding:4px 0;font-size:12px;color:#999}
+.clue-ruler-toolbar button:hover{color:#fff200}
+.clue-ruler{width:100%;overflow-x:auto;overflow-y:hidden;cursor:grab;touch-action:pan-y;scrollbar-width:none;user-select:none;mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent)}
+.clue-ruler::-webkit-scrollbar{display:none}
+.clue-ruler:active{cursor:grabbing}
+.clue-ruler-track{position:relative;display:flex;width:max-content;box-sizing:content-box;padding-top:0;padding-bottom:12px}
+.clue-ruler-word{position:relative;flex:0 0 160px;width:160px;min-height:142px;display:flex;flex-direction:column;align-items:center;border:0;padding:0 0 12px;background:transparent;cursor:inherit!important}
+.clue-ruler-ticks{display:block;position:relative;align-self:stretch;height:52px;margin-bottom:14px;border-top:1px solid #b4b4b4;background:repeating-linear-gradient(90deg,#aaa 0 1px,transparent 1px 8px) 0 0/100% 17px no-repeat,repeating-linear-gradient(90deg,#aaa 0 1px,transparent 1px 40px) 0 0/100% 29px no-repeat}
+.clue-ruler-ticks::after{content:'';position:absolute;top:0;left:50%;height:47px;width:1px;background:#ddd}
+.clue-ruler-word-label{display:block;color:#ccc;font-size:21px;line-height:1.4;transition:transform .32s cubic-bezier(.2,.8,.2,1),color .25s ease;transform-origin:center}
+.clue-ruler-word small{font-size:10px;color:#777;letter-spacing:.04em;margin-top:4px}
+.clue-ruler-count{color:#666;font-size:10px;margin-top:3px}
+.clue-ruler:not(.is-dragging) .clue-ruler-word:is(:hover,:focus-visible) .clue-ruler-word-label{color:#fff200;transform:scale(1.08)}
+.clue-ruler .clue-ruler-word[aria-pressed=true] .clue-ruler-word-label{color:#fff200;transform:translateY(-2px) scale(1.16);animation:clue-word-pop .48s cubic-bezier(.2,.8,.2,1) both}
+.clue-ruler.is-dragging .clue-ruler-word:focus-visible{outline:0}
+.clue-ruler-word[aria-pressed=true] .clue-ruler-ticks::after{background:#fff200}
+.clue-case-results{position:relative;margin-top:24px;min-height:430px;animation:clue-results-reveal .32s cubic-bezier(.2,.7,.2,1) both}
+.clue-tree-heading{position:relative;height:0;z-index:2}
+.clue-tree-stem{position:absolute;top:0;left:50%;height:98px;width:1px;background:#666;transform:translateX(-50%)}
+.clue-view-all{position:absolute;right:0;top:8px;display:inline-flex;align-items:center;gap:14px;border:1px solid #555;background:#000;padding:8px 12px;font-size:12px}
+.clue-view-all span{color:#888}
+.clue-view-all:hover{color:#fff200;border-color:#fff200}
+.clue-view-all:disabled{opacity:.35;cursor:default}
+.clue-tree-viewport{overflow-x:auto;overflow-y:hidden;scrollbar-width:thin;scrollbar-color:#444 #000;padding-top:68px}
+.clue-case-tree{position:relative;display:grid;column-gap:22px;max-width:1120px;min-width:min-content;margin:0 auto;padding-top:30px}
+.clue-tree-branch{position:relative;padding-top:22px;border-top:1px solid #444;min-width:140px}
+.clue-tree-branch::before{content:'';position:absolute;left:50%;top:0;width:1px;height:18px;background:#666}
+.clue-tree-branch::after{content:'';position:absolute;right:-22px;top:-1px;width:22px;height:1px;background:#444}
+.clue-tree-branch:last-child::after{display:none}
+.clue-tree-branch h3{font-size:12px;font-weight:400;color:#aaa;text-align:center;margin:0 0 25px;white-space:nowrap}
+.clue-tree-branch h3 small{font-size:10px;color:#666;margin-left:9px}
+.clue-tree-leaves{position:relative;display:flex;align-items:center;flex-direction:column;gap:25px}
+.clue-tree-leaves::before{content:'';position:absolute;top:-20px;bottom:20px;left:50%;width:1px;background:#333}
+.clue-case-node{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:7px;width:126px;max-width:100%;padding:0;border:0;background:#000;text-align:left;font-size:11px;line-height:1.5}
+.clue-case-thumbnail{display:block;position:relative;width:100%;height:72px;background:#141414}
+.clue-case-thumbnail img{display:block;width:100%;height:100%;object-fit:contain;pointer-events:none}
+.clue-case-caption{width:100%;display:block;background:#000}
+.clue-case-caption small{display:block;color:#8d8d8d;font-size:10px;line-height:1.4;margin-bottom:2px}
+.clue-case-caption>span{display:block;color:#bbb;font-size:11px;line-height:1.5}
+.clue-case-node:hover .clue-case-caption>span{color:#fff200}
+.clue-tree-note{margin:27px 0 0;text-align:center;color:#666;font-size:11px}
+.clue-tree-mobile-hint{display:none}
+.clue-explorer-empty{margin:50px 0;color:#999;text-align:center;font-size:13px}
+.clue-all-cases{margin-top:70px;padding-top:30px;border-top:1px solid #333;scroll-margin-top:32px}
+.clue-all-heading{display:flex;justify-content:space-between;align-items:center;gap:25px;margin-bottom:30px}
+.clue-all-heading h3{font-size:17px;font-weight:400;margin:0;color:#ddd}.clue-all-heading h3 small{font-size:12px;color:#888;margin-left:10px}
+.clue-all-heading input{background:transparent;color:#ddd;border:0;border-bottom:1px solid #555;padding:8px 0;font:12px Arial;width:200px;border-radius:0}
+.clue-all-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(126px,1fr));gap:30px 24px}
+.clue-all-grid .clue-case-node{width:100%}.clue-all-grid .clue-case-thumbnail{height:100px}
+.clue-visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.fifth-clue-explore-link{position:absolute;z-index:7;bottom:20px;left:50%;transform:translateX(-50%);border:0;background:#000b;color:#999;font:11px Arial;padding:7px 12px;cursor:pointer}
+.fifth-clue-explore-link:hover{color:#fff200}
+@media(max-width:700px){
+ .clue-explorer{padding:52px 22px 50px}.clue-explorer-heading{gap:16px;margin-bottom:28px}.clue-explorer h2{font-size:22px}.clue-explorer-return{font-size:11px;margin-top:4px}
+ .clue-explorer-eyebrow{font-size:10px}.clue-ruler-toolbar{gap:10px}.clue-ruler-toolbar p{font-size:11px;gap:6px}.clue-ruler-toolbar>div{gap:12px}
+ .clue-view-all{font-size:11px;gap:6px;padding:7px 9px}
+ .clue-case-tree{column-gap:16px}.clue-tree-branch::after{width:16px;right:-16px}.clue-all-heading{align-items:flex-start;flex-direction:column;gap:12px}.clue-all-heading input{width:100%}
+ .clue-tree-mobile-hint{position:absolute;display:block;left:0;top:16px;color:#777;font-size:10px;max-width:42%}
+ .clue-all-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 18px}.fifth-clue-explore-link{bottom:40px;white-space:nowrap;font-size:10px}
+}
+@keyframes clue-word-pop{0%{transform:translateY(0) scale(1)}45%{transform:translateY(-3px) scale(1.24)}72%{transform:translateY(-1px) scale(1.12)}100%{transform:translateY(-2px) scale(1.16)}}
+@keyframes clue-results-reveal{from{opacity:.35;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){.clue-ruler-word-label{transition:none}.clue-ruler .clue-ruler-word[aria-pressed=true] .clue-ruler-word-label,.clue-case-results{animation:none}}

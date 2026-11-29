@@ -1,0 +1,5151 @@
+{
+  "frameCount": 575,
+  "assignedSlots": 575,
+  "uniqueImages": 163,
+  "repeatSlots": 412,
+  "maximumUses": 14,
+  "emptyFrames": 0,
+  "unavailableImages": [
+    "B27"
+  ],
+  "duplicateAssetsExcluded": [],
+  "unassignedImages": [],
+  "families": {
+    "red": {
+      "slots": 162,
+      "assigned": 162
+    },
+    "yellow": {
+      "slots": 100,
+      "assigned": 100
+    },
+    "neutral": {
+      "slots": 105,
+      "assigned": 105
+    },
+    "cyan": {
+      "slots": 77,
+      "assigned": 77
+    },
+    "blue": {
+      "slots": 88,
+      "assigned": 88
+    },
+    "purple": {
+      "slots": 14,
+      "assigned": 14
+    },
+    "green": {
+      "slots": 29,
+      "assigned": 29
+    }
+  },
+  "lowMatches": [
+    {
+      "id": "A35",
+      "slot": "left-blue:148",
+      "frameColor": "#180509",
+      "imageFamily": "purple",
+      "frameFamily": "red",
+      "distance": 0.2313
+    },
+    {
+      "id": "B3",
+      "slot": "top-white:14",
+      "frameColor": "#758680",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.23
+    },
+    {
+      "id": "A16",
+      "slot": "top-white:24",
+      "frameColor": "#7b775e",
+      "imageFamily": "neutral",
+      "frameFamily": "yellow",
+      "distance": 0.2244
+    },
+    {
+      "id": "A15",
+      "slot": "right-teal:14",
+      "frameColor": "#446264",
+      "imageFamily": "neutral",
+      "frameFamily": "cyan",
+      "distance": 0.2543
+    },
+    {
+      "id": "B18",
+      "slot": "right-teal:40",
+      "frameColor": "#7a8074",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.2225
+    },
+    {
+      "id": "C38",
+      "slot": "right-teal:74",
+      "frameColor": "#3e5c67",
+      "imageFamily": "neutral",
+      "frameFamily": "cyan",
+      "distance": 0.2597
+    },
+    {
+      "id": "C17",
+      "slot": "right-teal:98",
+      "frameColor": "#384742",
+      "imageFamily": "neutral",
+      "frameFamily": "green",
+      "distance": 0.212
+    },
+    {
+      "id": "C12",
+      "slot": "right-teal:100",
+      "frameColor": "#445c68",
+      "imageFamily": "neutral",
+      "frameFamily": "cyan",
+      "distance": 0.2344
+    },
+    {
+      "id": "B44",
+      "slot": "right-teal:112",
+      "frameColor": "#d7d9c4",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.2408
+    },
+    {
+      "id": "C20",
+      "slot": "bottom-cyan:38",
+      "frameColor": "#c5ddc7",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.2291
+    },
+    {
+      "id": "A9",
+      "slot": "bottom-cyan:76",
+      "frameColor": "#bfc9b0",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.2745
+    },
+    {
+      "id": "C10",
+      "slot": "bottom-cyan:90",
+      "frameColor": "#cad1bf",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.2029
+    },
+    {
+      "id": "D13",
+      "slot": "upper-right-small:22",
+      "frameColor": "#fdd0d3",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.2067
+    },
+    {
+      "id": "A4",
+      "slot": "left-blue:34",
+      "frameColor": "#771234",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.2064
+    },
+    {
+      "id": "B22",
+      "slot": "left-blue:36",
+      "frameColor": "#771234",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.2129
+    },
+    {
+      "id": "A22",
+      "slot": "left-blue:114",
+      "frameColor": "#7500ff",
+      "imageFamily": "purple",
+      "frameFamily": "purple",
+      "distance": 0.2015
+    },
+    {
+      "id": "C13",
+      "slot": "top-white:40",
+      "frameColor": "#acd1d9",
+      "imageFamily": "neutral",
+      "frameFamily": "cyan",
+      "distance": 0.218
+    },
+    {
+      "id": "D15",
+      "slot": "top-white:42",
+      "frameColor": "#acd1d9",
+      "imageFamily": "cyan",
+      "frameFamily": "cyan",
+      "distance": 0.2232
+    },
+    {
+      "id": "A47",
+      "slot": "top-white:102",
+      "frameColor": "#c8ecfa",
+      "imageFamily": "neutral",
+      "frameFamily": "cyan",
+      "distance": 0.2256
+    },
+    {
+      "id": "A47",
+      "slot": "top-white:134",
+      "frameColor": "#d1fdff",
+      "imageFamily": "neutral",
+      "frameFamily": "cyan",
+      "distance": 0.2239
+    },
+    {
+      "id": "D8",
+      "slot": "top-white:148",
+      "frameColor": "#1795c8",
+      "imageFamily": "cyan",
+      "frameFamily": "cyan",
+      "distance": 0.2168
+    },
+    {
+      "id": "B33",
+      "slot": "top-white:150",
+      "frameColor": "#0b89bc",
+      "imageFamily": "cyan",
+      "frameFamily": "cyan",
+      "distance": 0.2298
+    },
+    {
+      "id": "B14",
+      "slot": "top-white:154",
+      "frameColor": "#198cb9",
+      "imageFamily": "cyan",
+      "frameFamily": "cyan",
+      "distance": 0.2273
+    },
+    {
+      "id": "C44",
+      "slot": "top-white:156",
+      "frameColor": "#ccf5f9",
+      "imageFamily": "neutral",
+      "frameFamily": "cyan",
+      "distance": 0.2466
+    },
+    {
+      "id": "C13",
+      "slot": "top-white:172",
+      "frameColor": "#bee9fa",
+      "imageFamily": "neutral",
+      "frameFamily": "cyan",
+      "distance": 0.2318
+    },
+    {
+      "id": "C28",
+      "slot": "top-white:173",
+      "frameColor": "#bee9fa",
+      "imageFamily": "neutral",
+      "frameFamily": "cyan",
+      "distance": 0.263
+    },
+    {
+      "id": "B16",
+      "slot": "right-teal:2",
+      "frameColor": "#34beda",
+      "imageFamily": "cyan",
+      "frameFamily": "cyan",
+      "distance": 0.2002
+    },
+    {
+      "id": "D15",
+      "slot": "right-teal:8",
+      "frameColor": "#88ccd7",
+      "imageFamily": "cyan",
+      "frameFamily": "cyan",
+      "distance": 0.2303
+    },
+    {
+      "id": "B33",
+      "slot": "right-teal:16",
+      "frameColor": "#7fbbbc",
+      "imageFamily": "cyan",
+      "frameFamily": "cyan",
+      "distance": 0.223
+    },
+    {
+      "id": "B14",
+      "slot": "right-teal:18",
+      "frameColor": "#7fbbbc",
+      "imageFamily": "cyan",
+      "frameFamily": "cyan",
+      "distance": 0.2291
+    },
+    {
+      "id": "A52",
+      "slot": "right-teal:42",
+      "frameColor": "#cbfcf9",
+      "imageFamily": "neutral",
+      "frameFamily": "cyan",
+      "distance": 0.2607
+    },
+    {
+      "id": "C27",
+      "slot": "right-teal:44",
+      "frameColor": "#cbfcf9",
+      "imageFamily": "neutral",
+      "frameFamily": "cyan",
+      "distance": 0.2634
+    },
+    {
+      "id": "D14",
+      "slot": "right-teal:78",
+      "frameColor": "#95fff0",
+      "imageFamily": "neutral",
+      "frameFamily": "cyan",
+      "distance": 0.343
+    },
+    {
+      "id": "B46",
+      "slot": "right-teal:84",
+      "frameColor": "#b6ffff",
+      "imageFamily": "neutral",
+      "frameFamily": "cyan",
+      "distance": 0.3109
+    },
+    {
+      "id": "C43",
+      "slot": "right-teal:86",
+      "frameColor": "#acffeb",
+      "imageFamily": "green",
+      "frameFamily": "green",
+      "distance": 0.209
+    },
+    {
+      "id": "B2",
+      "slot": "right-teal:90",
+      "frameColor": "#affff1",
+      "imageFamily": "neutral",
+      "frameFamily": "cyan",
+      "distance": 0.32
+    },
+    {
+      "id": "A52",
+      "slot": "right-teal:92",
+      "frameColor": "#9efffc",
+      "imageFamily": "neutral",
+      "frameFamily": "cyan",
+      "distance": 0.3246
+    },
+    {
+      "id": "B33",
+      "slot": "right-teal:94",
+      "frameColor": "#7af9e8",
+      "imageFamily": "cyan",
+      "frameFamily": "cyan",
+      "distance": 0.3192
+    },
+    {
+      "id": "A47",
+      "slot": "right-teal:96",
+      "frameColor": "#a9ffff",
+      "imageFamily": "neutral",
+      "frameFamily": "cyan",
+      "distance": 0.2855
+    },
+    {
+      "id": "A23",
+      "slot": "right-teal:104",
+      "frameColor": "#a7f1f2",
+      "imageFamily": "blue",
+      "frameFamily": "cyan",
+      "distance": 0.2947
+    },
+    {
+      "id": "C44",
+      "slot": "right-teal:106",
+      "frameColor": "#b7f8fc",
+      "imageFamily": "neutral",
+      "frameFamily": "cyan",
+      "distance": 0.2827
+    },
+    {
+      "id": "B10",
+      "slot": "right-teal:118",
+      "frameColor": "#b6fff6",
+      "imageFamily": "neutral",
+      "frameFamily": "cyan",
+      "distance": 0.3182
+    },
+    {
+      "id": "A37",
+      "slot": "right-teal:124",
+      "frameColor": "#a6fef0",
+      "imageFamily": "neutral",
+      "frameFamily": "cyan",
+      "distance": 0.3377
+    },
+    {
+      "id": "C28",
+      "slot": "right-teal:126",
+      "frameColor": "#a3ffeb",
+      "imageFamily": "neutral",
+      "frameFamily": "cyan",
+      "distance": 0.3283
+    },
+    {
+      "id": "D14",
+      "slot": "right-teal:128",
+      "frameColor": "#75cdce",
+      "imageFamily": "neutral",
+      "frameFamily": "cyan",
+      "distance": 0.2987
+    },
+    {
+      "id": "B33",
+      "slot": "right-teal:134",
+      "frameColor": "#66b8b2",
+      "imageFamily": "cyan",
+      "frameFamily": "cyan",
+      "distance": 0.2307
+    },
+    {
+      "id": "C10",
+      "slot": "right-teal:138",
+      "frameColor": "#84dccc",
+      "imageFamily": "neutral",
+      "frameFamily": "cyan",
+      "distance": 0.3433
+    },
+    {
+      "id": "A41",
+      "slot": "right-teal:142",
+      "frameColor": "#8aded1",
+      "imageFamily": "neutral",
+      "frameFamily": "cyan",
+      "distance": 0.3408
+    },
+    {
+      "id": "C27",
+      "slot": "right-teal:146",
+      "frameColor": "#b9f1e6",
+      "imageFamily": "neutral",
+      "frameFamily": "cyan",
+      "distance": 0.2783
+    },
+    {
+      "id": "C13",
+      "slot": "right-teal:148",
+      "frameColor": "#b9f1e6",
+      "imageFamily": "neutral",
+      "frameFamily": "cyan",
+      "distance": 0.2577
+    },
+    {
+      "id": "B46",
+      "slot": "right-teal:150",
+      "frameColor": "#b8f1e8",
+      "imageFamily": "neutral",
+      "frameFamily": "cyan",
+      "distance": 0.2872
+    },
+    {
+      "id": "B31",
+      "slot": "right-teal:152",
+      "frameColor": "#b8f1e8",
+      "imageFamily": "neutral",
+      "frameFamily": "cyan",
+      "distance": 0.3155
+    },
+    {
+      "id": "A18",
+      "slot": "lower-right-yellow:82",
+      "frameColor": "#ffffb2",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.204
+    },
+    {
+      "id": "C2",
+      "slot": "lower-right-yellow:112",
+      "frameColor": "#ffd002",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.2421
+    },
+    {
+      "id": "C46",
+      "slot": "lower-right-yellow:114",
+      "frameColor": "#ffc90f",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.228
+    },
+    {
+      "id": "A18",
+      "slot": "lower-right-yellow:116",
+      "frameColor": "#ffba16",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.2454
+    },
+    {
+      "id": "B2",
+      "slot": "lower-right-yellow:146",
+      "frameColor": "#70fff9",
+      "imageFamily": "neutral",
+      "frameFamily": "cyan",
+      "distance": 0.3818
+    },
+    {
+      "id": "D8",
+      "slot": "lower-right-yellow:148",
+      "frameColor": "#6ffffb",
+      "imageFamily": "cyan",
+      "frameFamily": "cyan",
+      "distance": 0.3144
+    },
+    {
+      "id": "B14",
+      "slot": "lower-right-yellow:150",
+      "frameColor": "#55edd6",
+      "imageFamily": "cyan",
+      "frameFamily": "cyan",
+      "distance": 0.3226
+    },
+    {
+      "id": "C2",
+      "slot": "bottom-cyan:128",
+      "frameColor": "#fdab0a",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.2165
+    },
+    {
+      "id": "C16",
+      "slot": "upper-right-small:20",
+      "frameColor": "#ed9116",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.3088
+    },
+    {
+      "id": "A11",
+      "slot": "upper-right-small:48",
+      "frameColor": "#7cb1bf",
+      "imageFamily": "neutral",
+      "frameFamily": "cyan",
+      "distance": 0.2932
+    },
+    {
+      "id": "B13",
+      "slot": "upper-right-small:60",
+      "frameColor": "#ee8cff",
+      "imageFamily": "purple",
+      "frameFamily": "purple",
+      "distance": 0.3218
+    }
+  ],
+  "assignments": [
+    {
+      "id": "A1",
+      "slot": "top-white:162",
+      "frameColor": "#e7dcd6",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.0112
+    },
+    {
+      "id": "A1",
+      "slot": "top-white:6",
+      "frameColor": "#e4f5e3",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.0473
+    },
+    {
+      "id": "A1",
+      "slot": "lower-right-yellow:142",
+      "frameColor": "#fffed8",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.0683
+    },
+    {
+      "id": "A10",
+      "slot": "left-blue:136",
+      "frameColor": "#40404c",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.0976
+    },
+    {
+      "id": "A11",
+      "slot": "bottom-cyan:134",
+      "frameColor": "#ada6c5",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.1605
+    },
+    {
+      "id": "A11",
+      "slot": "upper-right-small:48",
+      "frameColor": "#7cb1bf",
+      "imageFamily": "neutral",
+      "frameFamily": "cyan",
+      "distance": 0.2932
+    },
+    {
+      "id": "A12",
+      "slot": "lower-left-red-orange:134",
+      "frameColor": "#b34834",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0268
+    },
+    {
+      "id": "A12",
+      "slot": "lower-left-red-orange:12",
+      "frameColor": "#891611",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0632
+    },
+    {
+      "id": "A12",
+      "slot": "lower-left-red-orange:60",
+      "frameColor": "#ab060c",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0627
+    },
+    {
+      "id": "A12",
+      "slot": "lower-left-red-orange:68",
+      "frameColor": "#a7141c",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0583
+    },
+    {
+      "id": "A12",
+      "slot": "upper-left-red:26",
+      "frameColor": "#912324",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0624
+    },
+    {
+      "id": "A12",
+      "slot": "upper-left-red:64",
+      "frameColor": "#a50e13",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0573
+    },
+    {
+      "id": "A12",
+      "slot": "upper-left-red:72",
+      "frameColor": "#a5180f",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0465
+    },
+    {
+      "id": "A13",
+      "slot": "lower-right-yellow:96",
+      "frameColor": "#542b19",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0565
+    },
+    {
+      "id": "A13",
+      "slot": "lower-left-red-orange:32",
+      "frameColor": "#480f15",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.1065
+    },
+    {
+      "id": "A13",
+      "slot": "upper-left-red:6",
+      "frameColor": "#53080d",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.1271
+    },
+    {
+      "id": "A14",
+      "slot": "bottom-cyan:22",
+      "frameColor": "#bc9e86",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0563
+    },
+    {
+      "id": "A14",
+      "slot": "upper-left-red:122",
+      "frameColor": "#ae696e",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.112
+    },
+    {
+      "id": "A15",
+      "slot": "right-teal:14",
+      "frameColor": "#446264",
+      "imageFamily": "neutral",
+      "frameFamily": "cyan",
+      "distance": 0.2543
+    },
+    {
+      "id": "A16",
+      "slot": "top-white:24",
+      "frameColor": "#7b775e",
+      "imageFamily": "neutral",
+      "frameFamily": "yellow",
+      "distance": 0.2244
+    },
+    {
+      "id": "A17",
+      "slot": "lower-right-yellow:94",
+      "frameColor": "#a9a487",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.0336
+    },
+    {
+      "id": "A17",
+      "slot": "left-blue:102",
+      "frameColor": "#fbe498",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.1365
+    },
+    {
+      "id": "A17",
+      "slot": "lower-right-yellow:6",
+      "frameColor": "#d9b64e",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.1476
+    },
+    {
+      "id": "A17",
+      "slot": "lower-right-yellow:30",
+      "frameColor": "#dbb854",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.1436
+    },
+    {
+      "id": "A17",
+      "slot": "lower-right-yellow:70",
+      "frameColor": "#fcec72",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.1993
+    },
+    {
+      "id": "A17",
+      "slot": "lower-right-yellow:86",
+      "frameColor": "#f7e9ac",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.1227
+    },
+    {
+      "id": "A17",
+      "slot": "bottom-cyan:100",
+      "frameColor": "#bdad8b",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.0417
+    },
+    {
+      "id": "A18",
+      "slot": "top-white:26",
+      "frameColor": "#7b775e",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.0243
+    },
+    {
+      "id": "A18",
+      "slot": "lower-right-yellow:14",
+      "frameColor": "#b29300",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.1793
+    },
+    {
+      "id": "A18",
+      "slot": "lower-right-yellow:60",
+      "frameColor": "#ceba64",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.1548
+    },
+    {
+      "id": "A18",
+      "slot": "lower-right-yellow:82",
+      "frameColor": "#ffffb2",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.204
+    },
+    {
+      "id": "A18",
+      "slot": "lower-right-yellow:116",
+      "frameColor": "#ffba16",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.2454
+    },
+    {
+      "id": "A18",
+      "slot": "bottom-cyan:122",
+      "frameColor": "#fbc268",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.1895
+    },
+    {
+      "id": "A19",
+      "slot": "lower-right-yellow:102",
+      "frameColor": "#81463e",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0453
+    },
+    {
+      "id": "A19",
+      "slot": "lower-left-red-orange:24",
+      "frameColor": "#570e17",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.1224
+    },
+    {
+      "id": "A19",
+      "slot": "upper-left-red:10",
+      "frameColor": "#5e130e",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.1178
+    },
+    {
+      "id": "A19",
+      "slot": "upper-left-red:127",
+      "frameColor": "#ab5b5c",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.074
+    },
+    {
+      "id": "A2",
+      "slot": "bottom-cyan:28",
+      "frameColor": "#c79a79",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0674
+    },
+    {
+      "id": "A20",
+      "slot": "top-white:118",
+      "frameColor": "#f0f1ec",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.0069
+    },
+    {
+      "id": "A20",
+      "slot": "left-blue:124",
+      "frameColor": "#fdfaeb",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.0302
+    },
+    {
+      "id": "A20",
+      "slot": "top-white:138",
+      "frameColor": "#e7fbf9",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.0346
+    },
+    {
+      "id": "A21",
+      "slot": "upper-right-small:16",
+      "frameColor": "#ec9015",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.0121
+    },
+    {
+      "id": "A21",
+      "slot": "lower-left-red-orange:98",
+      "frameColor": "#ffd14e",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.1101
+    },
+    {
+      "id": "A21",
+      "slot": "lower-left-red-orange:100",
+      "frameColor": "#ffcb36",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.1043
+    },
+    {
+      "id": "A21",
+      "slot": "lower-left-red-orange:104",
+      "frameColor": "#ffb12f",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.0449
+    },
+    {
+      "id": "A21",
+      "slot": "lower-left-red-orange:106",
+      "frameColor": "#ffc130",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.0815
+    },
+    {
+      "id": "A21",
+      "slot": "lower-left-red-orange:112",
+      "frameColor": "#ffad39",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.0379
+    },
+    {
+      "id": "A21",
+      "slot": "lower-left-red-orange:120",
+      "frameColor": "#feb109",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.0542
+    },
+    {
+      "id": "A21",
+      "slot": "top-white:0",
+      "frameColor": "#ef9d09",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.0231
+    },
+    {
+      "id": "A21",
+      "slot": "lower-right-yellow:104",
+      "frameColor": "#ecb014",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.0694
+    },
+    {
+      "id": "A21",
+      "slot": "lower-right-yellow:106",
+      "frameColor": "#f1aa00",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.0501
+    },
+    {
+      "id": "A21",
+      "slot": "lower-right-yellow:108",
+      "frameColor": "#fca90b",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.0386
+    },
+    {
+      "id": "A21",
+      "slot": "bottom-cyan:126",
+      "frameColor": "#fdab0a",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.0421
+    },
+    {
+      "id": "A21",
+      "slot": "upper-right-small:18",
+      "frameColor": "#ec9015",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.0121
+    },
+    {
+      "id": "A22",
+      "slot": "bottom-cyan:112",
+      "frameColor": "#b677ea",
+      "imageFamily": "purple",
+      "frameFamily": "purple",
+      "distance": 0.1126
+    },
+    {
+      "id": "A22",
+      "slot": "left-blue:112",
+      "frameColor": "#6f05ee",
+      "imageFamily": "purple",
+      "frameFamily": "purple",
+      "distance": 0.1737
+    },
+    {
+      "id": "A22",
+      "slot": "left-blue:114",
+      "frameColor": "#7500ff",
+      "imageFamily": "purple",
+      "frameFamily": "purple",
+      "distance": 0.2015
+    },
+    {
+      "id": "A22",
+      "slot": "left-blue:116",
+      "frameColor": "#c940ff",
+      "imageFamily": "purple",
+      "frameFamily": "purple",
+      "distance": 0.1936
+    },
+    {
+      "id": "A22",
+      "slot": "left-blue:118",
+      "frameColor": "#e777ff",
+      "imageFamily": "purple",
+      "frameFamily": "purple",
+      "distance": 0.1767
+    },
+    {
+      "id": "A22",
+      "slot": "bottom-cyan:114",
+      "frameColor": "#be7cff",
+      "imageFamily": "purple",
+      "frameFamily": "purple",
+      "distance": 0.1273
+    },
+    {
+      "id": "A22",
+      "slot": "bottom-cyan:118",
+      "frameColor": "#8010fa",
+      "imageFamily": "purple",
+      "frameFamily": "purple",
+      "distance": 0.1819
+    },
+    {
+      "id": "A22",
+      "slot": "bottom-cyan:120",
+      "frameColor": "#a937e5",
+      "imageFamily": "purple",
+      "frameFamily": "purple",
+      "distance": 0.1406
+    },
+    {
+      "id": "A22",
+      "slot": "upper-right-small:61",
+      "frameColor": "#f08eff",
+      "imageFamily": "purple",
+      "frameFamily": "purple",
+      "distance": 0.1816
+    },
+    {
+      "id": "A23",
+      "slot": "upper-right-small:44",
+      "frameColor": "#c6dfff",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.028
+    },
+    {
+      "id": "A23",
+      "slot": "left-blue:144",
+      "frameColor": "#928dc7",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.1027
+    },
+    {
+      "id": "A23",
+      "slot": "right-teal:104",
+      "frameColor": "#a7f1f2",
+      "imageFamily": "blue",
+      "frameFamily": "cyan",
+      "distance": 0.2947
+    },
+    {
+      "id": "A23",
+      "slot": "bottom-cyan:86",
+      "frameColor": "#aacaf3",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.0412
+    },
+    {
+      "id": "A23",
+      "slot": "upper-right-small:46",
+      "frameColor": "#c6dfff",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.028
+    },
+    {
+      "id": "A24",
+      "slot": "top-white:30",
+      "frameColor": "#939290",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.0059
+    },
+    {
+      "id": "A25",
+      "slot": "top-white:12",
+      "frameColor": "#b2b8b6",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.0614
+    },
+    {
+      "id": "A26",
+      "slot": "left-blue:4",
+      "frameColor": "#1415d1",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.0212
+    },
+    {
+      "id": "A26",
+      "slot": "left-blue:6",
+      "frameColor": "#1415d1",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.0212
+    },
+    {
+      "id": "A26",
+      "slot": "left-blue:8",
+      "frameColor": "#1415d1",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.0212
+    },
+    {
+      "id": "A26",
+      "slot": "left-blue:10",
+      "frameColor": "#1415d1",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.0212
+    },
+    {
+      "id": "A26",
+      "slot": "left-blue:14",
+      "frameColor": "#0003ca",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.0388
+    },
+    {
+      "id": "A26",
+      "slot": "left-blue:48",
+      "frameColor": "#070fd6",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.0289
+    },
+    {
+      "id": "A26",
+      "slot": "left-blue:50",
+      "frameColor": "#0711ca",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.0343
+    },
+    {
+      "id": "A26",
+      "slot": "bottom-cyan:110",
+      "frameColor": "#2b39e4",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.0288
+    },
+    {
+      "id": "A27",
+      "slot": "upper-right-small:38",
+      "frameColor": "#f2f8ff",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.0152
+    },
+    {
+      "id": "A27",
+      "slot": "lower-left-red-orange:160",
+      "frameColor": "#ffeeff",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.0416
+    },
+    {
+      "id": "A27",
+      "slot": "top-white:104",
+      "frameColor": "#e8f2fc",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.0202
+    },
+    {
+      "id": "A28",
+      "slot": "lower-right-yellow:92",
+      "frameColor": "#d4cfaf",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.1802
+    },
+    {
+      "id": "A29",
+      "slot": "lower-right-yellow:56",
+      "frameColor": "#845f33",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0132
+    },
+    {
+      "id": "A29",
+      "slot": "upper-left-red:16",
+      "frameColor": "#6d131d",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.1635
+    },
+    {
+      "id": "A29",
+      "slot": "top-white:86",
+      "frameColor": "#a06a2e",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0515
+    },
+    {
+      "id": "A3",
+      "slot": "lower-right-yellow:58",
+      "frameColor": "#ffe6c8",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.022
+    },
+    {
+      "id": "A3",
+      "slot": "right-teal:120",
+      "frameColor": "#fee1bf",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0276
+    },
+    {
+      "id": "A3",
+      "slot": "lower-right-yellow:144",
+      "frameColor": "#ffceae",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0575
+    },
+    {
+      "id": "A30",
+      "slot": "bottom-cyan:48",
+      "frameColor": "#97988a",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.1565
+    },
+    {
+      "id": "A31",
+      "slot": "top-white:16",
+      "frameColor": "#758680",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.1326
+    },
+    {
+      "id": "A32",
+      "slot": "right-teal:30",
+      "frameColor": "#00040e",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.0202
+    },
+    {
+      "id": "A32",
+      "slot": "bottom-cyan:62",
+      "frameColor": "#020113",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.0468
+    },
+    {
+      "id": "A33",
+      "slot": "bottom-cyan:84",
+      "frameColor": "#aacaf3",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.0616
+    },
+    {
+      "id": "A33",
+      "slot": "left-blue:66",
+      "frameColor": "#6290db",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.0884
+    },
+    {
+      "id": "A33",
+      "slot": "left-blue:138",
+      "frameColor": "#6868b0",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.104
+    },
+    {
+      "id": "A33",
+      "slot": "bottom-cyan:139",
+      "frameColor": "#b4a5e8",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.1031
+    },
+    {
+      "id": "A34",
+      "slot": "top-white:22",
+      "frameColor": "#7c5d6c",
+      "imageFamily": "purple",
+      "frameFamily": "purple",
+      "distance": 0.1182
+    },
+    {
+      "id": "A34",
+      "slot": "upper-right-small:4",
+      "frameColor": "#ae9ec5",
+      "imageFamily": "purple",
+      "frameFamily": "purple",
+      "distance": 0.1999
+    },
+    {
+      "id": "A35",
+      "slot": "left-blue:148",
+      "frameColor": "#180509",
+      "imageFamily": "purple",
+      "frameFamily": "red",
+      "distance": 0.2313
+    },
+    {
+      "id": "A36",
+      "slot": "lower-left-red-orange:150",
+      "frameColor": "#fff1d2",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.0041
+    },
+    {
+      "id": "A36",
+      "slot": "left-blue:90",
+      "frameColor": "#e6fede",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.0667
+    },
+    {
+      "id": "A36",
+      "slot": "top-white:96",
+      "frameColor": "#fcf5db",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.0188
+    },
+    {
+      "id": "A36",
+      "slot": "lower-right-yellow:140",
+      "frameColor": "#ffffd7",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.0359
+    },
+    {
+      "id": "A37",
+      "slot": "bottom-cyan:132",
+      "frameColor": "#dfdbc2",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.1389
+    },
+    {
+      "id": "A37",
+      "slot": "right-teal:124",
+      "frameColor": "#a6fef0",
+      "imageFamily": "neutral",
+      "frameFamily": "cyan",
+      "distance": 0.3377
+    },
+    {
+      "id": "A38",
+      "slot": "top-white:70",
+      "frameColor": "#0f0503",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0167
+    },
+    {
+      "id": "A38",
+      "slot": "upper-left-red:0",
+      "frameColor": "#320500",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.1057
+    },
+    {
+      "id": "A39",
+      "slot": "right-teal:156",
+      "frameColor": "#0a0f09",
+      "imageFamily": "green",
+      "frameFamily": "green",
+      "distance": 0.0768
+    },
+    {
+      "id": "A39",
+      "slot": "bottom-cyan:4",
+      "frameColor": "#26a182",
+      "imageFamily": "green",
+      "frameFamily": "green",
+      "distance": 0.1778
+    },
+    {
+      "id": "A4",
+      "slot": "bottom-cyan:32",
+      "frameColor": "#ae765f",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0827
+    },
+    {
+      "id": "A4",
+      "slot": "left-blue:34",
+      "frameColor": "#771234",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.2064
+    },
+    {
+      "id": "A40",
+      "slot": "upper-left-red:20",
+      "frameColor": "#1c0404",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0186
+    },
+    {
+      "id": "A40",
+      "slot": "lower-left-red-orange:0",
+      "frameColor": "#3c0006",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.085
+    },
+    {
+      "id": "A40",
+      "slot": "lower-left-red-orange:22",
+      "frameColor": "#3e0000",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0901
+    },
+    {
+      "id": "A40",
+      "slot": "upper-left-red:22",
+      "frameColor": "#1d0306",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0263
+    },
+    {
+      "id": "A41",
+      "slot": "bottom-cyan:78",
+      "frameColor": "#c8c1bb",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.1604
+    },
+    {
+      "id": "A41",
+      "slot": "right-teal:142",
+      "frameColor": "#8aded1",
+      "imageFamily": "neutral",
+      "frameFamily": "cyan",
+      "distance": 0.3408
+    },
+    {
+      "id": "A42",
+      "slot": "left-blue:22",
+      "frameColor": "#05069f",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.0561
+    },
+    {
+      "id": "A42",
+      "slot": "upper-left-red:110",
+      "frameColor": "#0c015d",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.0971
+    },
+    {
+      "id": "A42",
+      "slot": "left-blue:18",
+      "frameColor": "#0008c5",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.1034
+    },
+    {
+      "id": "A42",
+      "slot": "left-blue:26",
+      "frameColor": "#0400a1",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.0621
+    },
+    {
+      "id": "A42",
+      "slot": "bottom-cyan:108",
+      "frameColor": "#6c6ffc",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.1206
+    },
+    {
+      "id": "A42",
+      "slot": "upper-right-small:26",
+      "frameColor": "#6c4eee",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.149
+    },
+    {
+      "id": "A43",
+      "slot": "lower-left-red-orange:86",
+      "frameColor": "#cc1817",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0179
+    },
+    {
+      "id": "A43",
+      "slot": "lower-left-red-orange:54",
+      "frameColor": "#aa0410",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0625
+    },
+    {
+      "id": "A43",
+      "slot": "lower-left-red-orange:56",
+      "frameColor": "#b31218",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0542
+    },
+    {
+      "id": "A43",
+      "slot": "lower-left-red-orange:72",
+      "frameColor": "#df101a",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0189
+    },
+    {
+      "id": "A43",
+      "slot": "upper-left-red:40",
+      "frameColor": "#a00407",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.078
+    },
+    {
+      "id": "A43",
+      "slot": "upper-left-red:68",
+      "frameColor": "#b90e16",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0424
+    },
+    {
+      "id": "A43",
+      "slot": "upper-left-red:96",
+      "frameColor": "#e03019",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0306
+    },
+    {
+      "id": "A44",
+      "slot": "bottom-cyan:66",
+      "frameColor": "#100e26",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.0284
+    },
+    {
+      "id": "A44",
+      "slot": "left-blue:56",
+      "frameColor": "#080040",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.0985
+    },
+    {
+      "id": "A44",
+      "slot": "bottom-cyan:92",
+      "frameColor": "#0d165b",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.1129
+    },
+    {
+      "id": "A45",
+      "slot": "right-teal:36",
+      "frameColor": "#27313d",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.0229
+    },
+    {
+      "id": "A46",
+      "slot": "lower-right-yellow:40",
+      "frameColor": "#391f12",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0729
+    },
+    {
+      "id": "A46",
+      "slot": "upper-left-red:34",
+      "frameColor": "#4a0605",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.1476
+    },
+    {
+      "id": "A47",
+      "slot": "top-white:116",
+      "frameColor": "#e9faff",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.1225
+    },
+    {
+      "id": "A47",
+      "slot": "top-white:102",
+      "frameColor": "#c8ecfa",
+      "imageFamily": "neutral",
+      "frameFamily": "cyan",
+      "distance": 0.2256
+    },
+    {
+      "id": "A47",
+      "slot": "top-white:134",
+      "frameColor": "#d1fdff",
+      "imageFamily": "neutral",
+      "frameFamily": "cyan",
+      "distance": 0.2239
+    },
+    {
+      "id": "A47",
+      "slot": "right-teal:96",
+      "frameColor": "#a9ffff",
+      "imageFamily": "neutral",
+      "frameFamily": "cyan",
+      "distance": 0.2855
+    },
+    {
+      "id": "A48",
+      "slot": "top-white:80",
+      "frameColor": "#1d1210",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0192
+    },
+    {
+      "id": "A48",
+      "slot": "lower-left-red-orange:46",
+      "frameColor": "#410009",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.1399
+    },
+    {
+      "id": "A49",
+      "slot": "upper-right-small:42",
+      "frameColor": "#bcc9f5",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.0424
+    },
+    {
+      "id": "A49",
+      "slot": "left-blue:70",
+      "frameColor": "#689adf",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.0829
+    },
+    {
+      "id": "A49",
+      "slot": "left-blue:106",
+      "frameColor": "#8495ff",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.1203
+    },
+    {
+      "id": "A49",
+      "slot": "bottom-cyan:136",
+      "frameColor": "#e1d1ff",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.0837
+    },
+    {
+      "id": "A49",
+      "slot": "bottom-cyan:138",
+      "frameColor": "#b4a5e8",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.0709
+    },
+    {
+      "id": "A5",
+      "slot": "bottom-cyan:42",
+      "frameColor": "#222e48",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.0445
+    },
+    {
+      "id": "A5",
+      "slot": "bottom-cyan:54",
+      "frameColor": "#25345f",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.0838
+    },
+    {
+      "id": "A50",
+      "slot": "left-blue:149",
+      "frameColor": "#180509",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0434
+    },
+    {
+      "id": "A50",
+      "slot": "upper-left-red:18",
+      "frameColor": "#2c0001",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.1013
+    },
+    {
+      "id": "A51",
+      "slot": "top-white:72",
+      "frameColor": "#190e0a",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0173
+    },
+    {
+      "id": "A51",
+      "slot": "lower-left-red-orange:44",
+      "frameColor": "#40030b",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.1306
+    },
+    {
+      "id": "A51",
+      "slot": "upper-left-red:32",
+      "frameColor": "#300005",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.1074
+    },
+    {
+      "id": "A52",
+      "slot": "top-white:8",
+      "frameColor": "#d6e0e1",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.139
+    },
+    {
+      "id": "A52",
+      "slot": "right-teal:42",
+      "frameColor": "#cbfcf9",
+      "imageFamily": "neutral",
+      "frameFamily": "cyan",
+      "distance": 0.2607
+    },
+    {
+      "id": "A52",
+      "slot": "right-teal:92",
+      "frameColor": "#9efffc",
+      "imageFamily": "neutral",
+      "frameFamily": "cyan",
+      "distance": 0.3246
+    },
+    {
+      "id": "A6",
+      "slot": "top-white:128",
+      "frameColor": "#9a6835",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0475
+    },
+    {
+      "id": "A6",
+      "slot": "lower-left-red-orange:36",
+      "frameColor": "#4d080d",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.1272
+    },
+    {
+      "id": "A6",
+      "slot": "upper-left-red:8",
+      "frameColor": "#510207",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.1332
+    },
+    {
+      "id": "A7",
+      "slot": "right-teal:4",
+      "frameColor": "#376642",
+      "imageFamily": "green",
+      "frameFamily": "green",
+      "distance": 0.0613
+    },
+    {
+      "id": "A7",
+      "slot": "right-teal:46",
+      "frameColor": "#9acfb5",
+      "imageFamily": "green",
+      "frameFamily": "green",
+      "distance": 0.1255
+    },
+    {
+      "id": "A7",
+      "slot": "right-teal:114",
+      "frameColor": "#cdddae",
+      "imageFamily": "green",
+      "frameFamily": "green",
+      "distance": 0.1326
+    },
+    {
+      "id": "A7",
+      "slot": "bottom-cyan:12",
+      "frameColor": "#76ba95",
+      "imageFamily": "green",
+      "frameFamily": "green",
+      "distance": 0.107
+    },
+    {
+      "id": "A7",
+      "slot": "bottom-cyan:16",
+      "frameColor": "#9fbf98",
+      "imageFamily": "green",
+      "frameFamily": "green",
+      "distance": 0.09
+    },
+    {
+      "id": "A8",
+      "slot": "top-white:124",
+      "frameColor": "#a06638",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0412
+    },
+    {
+      "id": "A8",
+      "slot": "upper-left-red:2",
+      "frameColor": "#631515",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.1302
+    },
+    {
+      "id": "A8",
+      "slot": "upper-left-red:4",
+      "frameColor": "#711814",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.1206
+    },
+    {
+      "id": "A8",
+      "slot": "upper-left-red:70",
+      "frameColor": "#8d100c",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.1309
+    },
+    {
+      "id": "A8",
+      "slot": "upper-left-red:104",
+      "frameColor": "#ec8063",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0791
+    },
+    {
+      "id": "A8",
+      "slot": "upper-left-red:114",
+      "frameColor": "#cb694c",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0483
+    },
+    {
+      "id": "A9",
+      "slot": "bottom-cyan:76",
+      "frameColor": "#bfc9b0",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.2745
+    },
+    {
+      "id": "B1",
+      "slot": "left-blue:38",
+      "frameColor": "#000322",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.0147
+    },
+    {
+      "id": "B1",
+      "slot": "left-blue:44",
+      "frameColor": "#090538",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.0522
+    },
+    {
+      "id": "B1",
+      "slot": "bottom-cyan:58",
+      "frameColor": "#060320",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.0198
+    },
+    {
+      "id": "B10",
+      "slot": "lower-right-yellow:52",
+      "frameColor": "#fcecd5",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.1345
+    },
+    {
+      "id": "B10",
+      "slot": "right-teal:118",
+      "frameColor": "#b6fff6",
+      "imageFamily": "neutral",
+      "frameFamily": "cyan",
+      "distance": 0.3182
+    },
+    {
+      "id": "B11",
+      "slot": "lower-right-yellow:36",
+      "frameColor": "#623a16",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0477
+    },
+    {
+      "id": "B11",
+      "slot": "lower-left-red-orange:48",
+      "frameColor": "#57080d",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.1351
+    },
+    {
+      "id": "B11",
+      "slot": "upper-left-red:48",
+      "frameColor": "#621118",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.1352
+    },
+    {
+      "id": "B12",
+      "slot": "lower-left-red-orange:76",
+      "frameColor": "#a8121e",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0179
+    },
+    {
+      "id": "B12",
+      "slot": "lower-left-red-orange:8",
+      "frameColor": "#7e010f",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0592
+    },
+    {
+      "id": "B12",
+      "slot": "lower-left-red-orange:20",
+      "frameColor": "#690609",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0964
+    },
+    {
+      "id": "B12",
+      "slot": "lower-left-red-orange:58",
+      "frameColor": "#b5141a",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0365
+    },
+    {
+      "id": "B12",
+      "slot": "lower-left-red-orange:66",
+      "frameColor": "#a0030a",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0313
+    },
+    {
+      "id": "B12",
+      "slot": "upper-left-red:36",
+      "frameColor": "#af1610",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0359
+    },
+    {
+      "id": "B12",
+      "slot": "upper-left-red:42",
+      "frameColor": "#a3070a",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0321
+    },
+    {
+      "id": "B12",
+      "slot": "upper-left-red:98",
+      "frameColor": "#a5000b",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0333
+    },
+    {
+      "id": "B13",
+      "slot": "left-blue:54",
+      "frameColor": "#701550",
+      "imageFamily": "purple",
+      "frameFamily": "purple",
+      "distance": 0.1763
+    },
+    {
+      "id": "B13",
+      "slot": "upper-right-small:8",
+      "frameColor": "#a595bc",
+      "imageFamily": "purple",
+      "frameFamily": "purple",
+      "distance": 0.1961
+    },
+    {
+      "id": "B13",
+      "slot": "upper-right-small:60",
+      "frameColor": "#ee8cff",
+      "imageFamily": "purple",
+      "frameFamily": "purple",
+      "distance": 0.3218
+    },
+    {
+      "id": "B14",
+      "slot": "right-teal:66",
+      "frameColor": "#283432",
+      "imageFamily": "cyan",
+      "frameFamily": "cyan",
+      "distance": 0.033
+    },
+    {
+      "id": "B14",
+      "slot": "top-white:154",
+      "frameColor": "#198cb9",
+      "imageFamily": "cyan",
+      "frameFamily": "cyan",
+      "distance": 0.2273
+    },
+    {
+      "id": "B14",
+      "slot": "right-teal:18",
+      "frameColor": "#7fbbbc",
+      "imageFamily": "cyan",
+      "frameFamily": "cyan",
+      "distance": 0.2291
+    },
+    {
+      "id": "B14",
+      "slot": "right-teal:70",
+      "frameColor": "#4c828e",
+      "imageFamily": "cyan",
+      "frameFamily": "cyan",
+      "distance": 0.158
+    },
+    {
+      "id": "B14",
+      "slot": "lower-right-yellow:150",
+      "frameColor": "#55edd6",
+      "imageFamily": "cyan",
+      "frameFamily": "cyan",
+      "distance": 0.3226
+    },
+    {
+      "id": "B15",
+      "slot": "lower-left-red-orange:82",
+      "frameColor": "#e80607",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0316
+    },
+    {
+      "id": "B15",
+      "slot": "lower-left-red-orange:70",
+      "frameColor": "#e10715",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0426
+    },
+    {
+      "id": "B15",
+      "slot": "lower-left-red-orange:80",
+      "frameColor": "#e81315",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0348
+    },
+    {
+      "id": "B15",
+      "slot": "lower-left-red-orange:84",
+      "frameColor": "#e10d19",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0443
+    },
+    {
+      "id": "B15",
+      "slot": "upper-left-red:52",
+      "frameColor": "#f74c38",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0711
+    },
+    {
+      "id": "B15",
+      "slot": "upper-left-red:76",
+      "frameColor": "#ec2913",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0436
+    },
+    {
+      "id": "B16",
+      "slot": "right-teal:64",
+      "frameColor": "#133a3f",
+      "imageFamily": "cyan",
+      "frameFamily": "cyan",
+      "distance": 0.0135
+    },
+    {
+      "id": "B16",
+      "slot": "left-blue:88",
+      "frameColor": "#24baa1",
+      "imageFamily": "cyan",
+      "frameFamily": "cyan",
+      "distance": 0.1943
+    },
+    {
+      "id": "B16",
+      "slot": "top-white:46",
+      "frameColor": "#68afcb",
+      "imageFamily": "cyan",
+      "frameFamily": "cyan",
+      "distance": 0.1722
+    },
+    {
+      "id": "B16",
+      "slot": "top-white:52",
+      "frameColor": "#5eafcc",
+      "imageFamily": "cyan",
+      "frameFamily": "cyan",
+      "distance": 0.1734
+    },
+    {
+      "id": "B16",
+      "slot": "right-teal:2",
+      "frameColor": "#34beda",
+      "imageFamily": "cyan",
+      "frameFamily": "cyan",
+      "distance": 0.2002
+    },
+    {
+      "id": "B16",
+      "slot": "right-teal:56",
+      "frameColor": "#4b8390",
+      "imageFamily": "cyan",
+      "frameFamily": "cyan",
+      "distance": 0.1022
+    },
+    {
+      "id": "B16",
+      "slot": "right-teal:108",
+      "frameColor": "#6aa59f",
+      "imageFamily": "cyan",
+      "frameFamily": "cyan",
+      "distance": 0.1436
+    },
+    {
+      "id": "B16",
+      "slot": "bottom-cyan:72",
+      "frameColor": "#2fb89c",
+      "imageFamily": "cyan",
+      "frameFamily": "cyan",
+      "distance": 0.1916
+    },
+    {
+      "id": "B17",
+      "slot": "lower-right-yellow:132",
+      "frameColor": "#ffffff",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.0
+    },
+    {
+      "id": "B17",
+      "slot": "top-white:34",
+      "frameColor": "#f3f3e9",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.0274
+    },
+    {
+      "id": "B17",
+      "slot": "top-white:136",
+      "frameColor": "#e6ffff",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.0423
+    },
+    {
+      "id": "B18",
+      "slot": "right-teal:40",
+      "frameColor": "#7a8074",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.2225
+    },
+    {
+      "id": "B19",
+      "slot": "top-white:88",
+      "frameColor": "#655d5a",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.0875
+    },
+    {
+      "id": "B2",
+      "slot": "lower-right-yellow:48",
+      "frameColor": "#f6eed7",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.1462
+    },
+    {
+      "id": "B2",
+      "slot": "right-teal:90",
+      "frameColor": "#affff1",
+      "imageFamily": "neutral",
+      "frameFamily": "cyan",
+      "distance": 0.32
+    },
+    {
+      "id": "B2",
+      "slot": "lower-right-yellow:146",
+      "frameColor": "#70fff9",
+      "imageFamily": "neutral",
+      "frameFamily": "cyan",
+      "distance": 0.3818
+    },
+    {
+      "id": "B20",
+      "slot": "top-white:130",
+      "frameColor": "#e4d6cd",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.0185
+    },
+    {
+      "id": "B20",
+      "slot": "left-blue:100",
+      "frameColor": "#e0e2bb",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.0547
+    },
+    {
+      "id": "B21",
+      "slot": "right-teal:62",
+      "frameColor": "#50685b",
+      "imageFamily": "green",
+      "frameFamily": "green",
+      "distance": 0.0676
+    },
+    {
+      "id": "B21",
+      "slot": "bottom-cyan:0",
+      "frameColor": "#38a786",
+      "imageFamily": "green",
+      "frameFamily": "green",
+      "distance": 0.1705
+    },
+    {
+      "id": "B21",
+      "slot": "upper-right-small:30",
+      "frameColor": "#708b84",
+      "imageFamily": "green",
+      "frameFamily": "green",
+      "distance": 0.1127
+    },
+    {
+      "id": "B22",
+      "slot": "bottom-cyan:30",
+      "frameColor": "#b78a61",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0586
+    },
+    {
+      "id": "B22",
+      "slot": "left-blue:36",
+      "frameColor": "#771234",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.2129
+    },
+    {
+      "id": "B23",
+      "slot": "bottom-cyan:18",
+      "frameColor": "#b5b89d",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.1981
+    },
+    {
+      "id": "B24",
+      "slot": "upper-right-small:10",
+      "frameColor": "#a6adb3",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.1733
+    },
+    {
+      "id": "B25",
+      "slot": "right-teal:22",
+      "frameColor": "#fffaf2",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.0041
+    },
+    {
+      "id": "B25",
+      "slot": "lower-left-red-orange:138",
+      "frameColor": "#fffae8",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.0225
+    },
+    {
+      "id": "B25",
+      "slot": "top-white:158",
+      "frameColor": "#ebf6f0",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.026
+    },
+    {
+      "id": "B26",
+      "slot": "bottom-cyan:20",
+      "frameColor": "#bebb9a",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.0154
+    },
+    {
+      "id": "B26",
+      "slot": "lower-left-red-orange:152",
+      "frameColor": "#fee6b6",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.0938
+    },
+    {
+      "id": "B26",
+      "slot": "lower-right-yellow:4",
+      "frameColor": "#d9b64e",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.1358
+    },
+    {
+      "id": "B26",
+      "slot": "lower-right-yellow:22",
+      "frameColor": "#bfa512",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.161
+    },
+    {
+      "id": "B26",
+      "slot": "lower-right-yellow:50",
+      "frameColor": "#e4cc60",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.1418
+    },
+    {
+      "id": "B26",
+      "slot": "lower-right-yellow:68",
+      "frameColor": "#fcf570",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.1925
+    },
+    {
+      "id": "B26",
+      "slot": "lower-right-yellow:84",
+      "frameColor": "#fffeb3",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.127
+    },
+    {
+      "id": "B26",
+      "slot": "upper-right-small:14",
+      "frameColor": "#dbb878",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.0874
+    },
+    {
+      "id": "B28",
+      "slot": "lower-right-yellow:128",
+      "frameColor": "#fff9ff",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.0165
+    },
+    {
+      "id": "B28",
+      "slot": "lower-left-red-orange:162",
+      "frameColor": "#ffeeff",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.0469
+    },
+    {
+      "id": "B28",
+      "slot": "right-teal:20",
+      "frameColor": "#defffe",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.0555
+    },
+    {
+      "id": "B29",
+      "slot": "top-white:164",
+      "frameColor": "#e6ded3",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.0084
+    },
+    {
+      "id": "B29",
+      "slot": "left-blue:142",
+      "frameColor": "#e7f2ca",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.0717
+    },
+    {
+      "id": "B29",
+      "slot": "bottom-cyan:40",
+      "frameColor": "#c5ddc7",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.0573
+    },
+    {
+      "id": "B3",
+      "slot": "top-white:14",
+      "frameColor": "#758680",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.23
+    },
+    {
+      "id": "B30",
+      "slot": "bottom-cyan:82",
+      "frameColor": "#e4cfb0",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.0246
+    },
+    {
+      "id": "B30",
+      "slot": "lower-left-red-orange:132",
+      "frameColor": "#ffe499",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.1004
+    },
+    {
+      "id": "B30",
+      "slot": "lower-left-red-orange:142",
+      "frameColor": "#feeeba",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.0676
+    },
+    {
+      "id": "B30",
+      "slot": "top-white:94",
+      "frameColor": "#ece3bc",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.0387
+    },
+    {
+      "id": "B30",
+      "slot": "lower-right-yellow:46",
+      "frameColor": "#eedea3",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.0661
+    },
+    {
+      "id": "B30",
+      "slot": "lower-right-yellow:64",
+      "frameColor": "#ffff7b",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.195
+    },
+    {
+      "id": "B30",
+      "slot": "lower-right-yellow:74",
+      "frameColor": "#fff1af",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.0885
+    },
+    {
+      "id": "B30",
+      "slot": "lower-right-yellow:88",
+      "frameColor": "#f9f4b4",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.0865
+    },
+    {
+      "id": "B30",
+      "slot": "upper-right-small:50",
+      "frameColor": "#fae7ad",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.0715
+    },
+    {
+      "id": "B31",
+      "slot": "right-teal:122",
+      "frameColor": "#ffe6d8",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.1283
+    },
+    {
+      "id": "B31",
+      "slot": "right-teal:152",
+      "frameColor": "#b8f1e8",
+      "imageFamily": "neutral",
+      "frameFamily": "cyan",
+      "distance": 0.3155
+    },
+    {
+      "id": "B32",
+      "slot": "top-white:58",
+      "frameColor": "#eff4f0",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.0189
+    },
+    {
+      "id": "B32",
+      "slot": "left-blue:130",
+      "frameColor": "#e7e8ff",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.0543
+    },
+    {
+      "id": "B32",
+      "slot": "top-white:160",
+      "frameColor": "#ebf6f0",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.0262
+    },
+    {
+      "id": "B33",
+      "slot": "right-teal:32",
+      "frameColor": "#121d1f",
+      "imageFamily": "cyan",
+      "frameFamily": "cyan",
+      "distance": 0.0174
+    },
+    {
+      "id": "B33",
+      "slot": "top-white:150",
+      "frameColor": "#0b89bc",
+      "imageFamily": "cyan",
+      "frameFamily": "cyan",
+      "distance": 0.2298
+    },
+    {
+      "id": "B33",
+      "slot": "right-teal:16",
+      "frameColor": "#7fbbbc",
+      "imageFamily": "cyan",
+      "frameFamily": "cyan",
+      "distance": 0.223
+    },
+    {
+      "id": "B33",
+      "slot": "right-teal:94",
+      "frameColor": "#7af9e8",
+      "imageFamily": "cyan",
+      "frameFamily": "cyan",
+      "distance": 0.3192
+    },
+    {
+      "id": "B33",
+      "slot": "right-teal:134",
+      "frameColor": "#66b8b2",
+      "imageFamily": "cyan",
+      "frameFamily": "cyan",
+      "distance": 0.2307
+    },
+    {
+      "id": "B34",
+      "slot": "lower-left-red-orange:38",
+      "frameColor": "#730003",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0059
+    },
+    {
+      "id": "B34",
+      "slot": "lower-left-red-orange:4",
+      "frameColor": "#7e010f",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0197
+    },
+    {
+      "id": "B34",
+      "slot": "lower-left-red-orange:6",
+      "frameColor": "#7e010f",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0197
+    },
+    {
+      "id": "B34",
+      "slot": "lower-left-red-orange:16",
+      "frameColor": "#690609",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0284
+    },
+    {
+      "id": "B34",
+      "slot": "lower-left-red-orange:18",
+      "frameColor": "#690609",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0284
+    },
+    {
+      "id": "B34",
+      "slot": "lower-left-red-orange:144",
+      "frameColor": "#6d0412",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0297
+    },
+    {
+      "id": "B34",
+      "slot": "upper-left-red:28",
+      "frameColor": "#770b0b",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0102
+    },
+    {
+      "id": "B34",
+      "slot": "upper-left-red:44",
+      "frameColor": "#7a0307",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0077
+    },
+    {
+      "id": "B35",
+      "slot": "lower-right-yellow:152",
+      "frameColor": "#9a8071",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0325
+    },
+    {
+      "id": "B35",
+      "slot": "upper-left-red:120",
+      "frameColor": "#b0676e",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.1154
+    },
+    {
+      "id": "B36",
+      "slot": "right-teal:28",
+      "frameColor": "#00040e",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.0393
+    },
+    {
+      "id": "B36",
+      "slot": "bottom-cyan:64",
+      "frameColor": "#050f32",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.0595
+    },
+    {
+      "id": "B37",
+      "slot": "upper-right-small:12",
+      "frameColor": "#d6caa0",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.0091
+    },
+    {
+      "id": "B37",
+      "slot": "lower-left-red-orange:126",
+      "frameColor": "#ffe142",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.1852
+    },
+    {
+      "id": "B37",
+      "slot": "lower-left-red-orange:140",
+      "frameColor": "#fff9bf",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.0691
+    },
+    {
+      "id": "B37",
+      "slot": "lower-left-red-orange:154",
+      "frameColor": "#fee6b6",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.044
+    },
+    {
+      "id": "B37",
+      "slot": "lower-right-yellow:28",
+      "frameColor": "#dbb854",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.1126
+    },
+    {
+      "id": "B37",
+      "slot": "lower-right-yellow:54",
+      "frameColor": "#e8dca8",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.0322
+    },
+    {
+      "id": "B37",
+      "slot": "lower-right-yellow:66",
+      "frameColor": "#fff07b",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.1436
+    },
+    {
+      "id": "B37",
+      "slot": "lower-right-yellow:80",
+      "frameColor": "#fffdc5",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.073
+    },
+    {
+      "id": "B37",
+      "slot": "bottom-cyan:124",
+      "frameColor": "#fbc268",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.1148
+    },
+    {
+      "id": "B37",
+      "slot": "upper-right-small:58",
+      "frameColor": "#fff3a1",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.0934
+    },
+    {
+      "id": "B38",
+      "slot": "bottom-cyan:56",
+      "frameColor": "#283770",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.0135
+    },
+    {
+      "id": "B38",
+      "slot": "left-blue:32",
+      "frameColor": "#050670",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.123
+    },
+    {
+      "id": "B38",
+      "slot": "left-blue:58",
+      "frameColor": "#07074d",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.0849
+    },
+    {
+      "id": "B38",
+      "slot": "left-blue:74",
+      "frameColor": "#22266d",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.0466
+    },
+    {
+      "id": "B38",
+      "slot": "bottom-cyan:104",
+      "frameColor": "#3f4174",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.0286
+    },
+    {
+      "id": "B39",
+      "slot": "bottom-cyan:80",
+      "frameColor": "#ca9c85",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.017
+    },
+    {
+      "id": "B39",
+      "slot": "upper-left-red:82",
+      "frameColor": "#ffaf7e",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0972
+    },
+    {
+      "id": "B39",
+      "slot": "upper-left-red:106",
+      "frameColor": "#eaac95",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0428
+    },
+    {
+      "id": "B4",
+      "slot": "bottom-cyan:74",
+      "frameColor": "#b8dac9",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.0757
+    },
+    {
+      "id": "B4",
+      "slot": "right-teal:136",
+      "frameColor": "#c6f0da",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.107
+    },
+    {
+      "id": "B40",
+      "slot": "upper-left-red:12",
+      "frameColor": "#9d2121",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0449
+    },
+    {
+      "id": "B40",
+      "slot": "lower-left-red-orange:10",
+      "frameColor": "#891611",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0628
+    },
+    {
+      "id": "B40",
+      "slot": "lower-left-red-orange:52",
+      "frameColor": "#6b0d0b",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0957
+    },
+    {
+      "id": "B40",
+      "slot": "lower-left-red-orange:64",
+      "frameColor": "#8d0a12",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0638
+    },
+    {
+      "id": "B40",
+      "slot": "upper-left-red:14",
+      "frameColor": "#9d2121",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0449
+    },
+    {
+      "id": "B40",
+      "slot": "upper-left-red:62",
+      "frameColor": "#881117",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0635
+    },
+    {
+      "id": "B40",
+      "slot": "upper-left-red:74",
+      "frameColor": "#b1190c",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0609
+    },
+    {
+      "id": "B41",
+      "slot": "top-white:92",
+      "frameColor": "#181510",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.0068
+    },
+    {
+      "id": "B42",
+      "slot": "right-teal:34",
+      "frameColor": "#343a3a",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.0386
+    },
+    {
+      "id": "B43",
+      "slot": "left-blue:40",
+      "frameColor": "#020224",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.0104
+    },
+    {
+      "id": "B43",
+      "slot": "left-blue:42",
+      "frameColor": "#070238",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.0545
+    },
+    {
+      "id": "B43",
+      "slot": "left-blue:62",
+      "frameColor": "#00024f",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.1083
+    },
+    {
+      "id": "B43",
+      "slot": "bottom-cyan:60",
+      "frameColor": "#03001b",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.0164
+    },
+    {
+      "id": "B44",
+      "slot": "right-teal:112",
+      "frameColor": "#d7d9c4",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.2408
+    },
+    {
+      "id": "B45",
+      "slot": "bottom-cyan:102",
+      "frameColor": "#c89b7e",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0246
+    },
+    {
+      "id": "B45",
+      "slot": "upper-left-red:94",
+      "frameColor": "#fdc07d",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.1021
+    },
+    {
+      "id": "B45",
+      "slot": "upper-left-red:126",
+      "frameColor": "#e07e71",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.1292
+    },
+    {
+      "id": "B46",
+      "slot": "top-white:142",
+      "frameColor": "#f5f0ea",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.1343
+    },
+    {
+      "id": "B46",
+      "slot": "right-teal:84",
+      "frameColor": "#b6ffff",
+      "imageFamily": "neutral",
+      "frameFamily": "cyan",
+      "distance": 0.3109
+    },
+    {
+      "id": "B46",
+      "slot": "right-teal:150",
+      "frameColor": "#b8f1e8",
+      "imageFamily": "neutral",
+      "frameFamily": "cyan",
+      "distance": 0.2872
+    },
+    {
+      "id": "B47",
+      "slot": "top-white:90",
+      "frameColor": "#655d5a",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.069
+    },
+    {
+      "id": "B5",
+      "slot": "bottom-cyan:26",
+      "frameColor": "#c79a79",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0469
+    },
+    {
+      "id": "B5",
+      "slot": "upper-left-red:58",
+      "frameColor": "#985657",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0854
+    },
+    {
+      "id": "B5",
+      "slot": "upper-left-red:112",
+      "frameColor": "#cc684e",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.126
+    },
+    {
+      "id": "B6",
+      "slot": "left-blue:146",
+      "frameColor": "#190a0d",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0349
+    },
+    {
+      "id": "B6",
+      "slot": "lower-left-red-orange:26",
+      "frameColor": "#3b0912",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0891
+    },
+    {
+      "id": "B6",
+      "slot": "lower-left-red-orange:50",
+      "frameColor": "#480914",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.1128
+    },
+    {
+      "id": "B7",
+      "slot": "right-teal:60",
+      "frameColor": "#213b48",
+      "imageFamily": "cyan",
+      "frameFamily": "cyan",
+      "distance": 0.057
+    },
+    {
+      "id": "B7",
+      "slot": "top-white:50",
+      "frameColor": "#096d9e",
+      "imageFamily": "cyan",
+      "frameFamily": "cyan",
+      "distance": 0.1767
+    },
+    {
+      "id": "B7",
+      "slot": "right-teal:48",
+      "frameColor": "#296a86",
+      "imageFamily": "cyan",
+      "frameFamily": "cyan",
+      "distance": 0.1416
+    },
+    {
+      "id": "B7",
+      "slot": "right-teal:110",
+      "frameColor": "#3f7f7f",
+      "imageFamily": "cyan",
+      "frameFamily": "cyan",
+      "distance": 0.1658
+    },
+    {
+      "id": "B8",
+      "slot": "upper-left-red:116",
+      "frameColor": "#d98350",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0244
+    },
+    {
+      "id": "B8",
+      "slot": "lower-left-red-orange:90",
+      "frameColor": "#ffa246",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0559
+    },
+    {
+      "id": "B8",
+      "slot": "lower-left-red-orange:94",
+      "frameColor": "#fec47a",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0846
+    },
+    {
+      "id": "B8",
+      "slot": "upper-left-red:84",
+      "frameColor": "#fb9c4c",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0425
+    },
+    {
+      "id": "B8",
+      "slot": "upper-left-red:92",
+      "frameColor": "#cc7a3e",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0283
+    },
+    {
+      "id": "B9",
+      "slot": "upper-left-red:80",
+      "frameColor": "#e98d36",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0304
+    },
+    {
+      "id": "B9",
+      "slot": "lower-left-red-orange:108",
+      "frameColor": "#ff7d32",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.065
+    },
+    {
+      "id": "B9",
+      "slot": "lower-left-red-orange:110",
+      "frameColor": "#ff8d2d",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0451
+    },
+    {
+      "id": "B9",
+      "slot": "lower-left-red-orange:118",
+      "frameColor": "#ff711d",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0834
+    },
+    {
+      "id": "B9",
+      "slot": "lower-right-yellow:118",
+      "frameColor": "#fd920e",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0531
+    },
+    {
+      "id": "B9",
+      "slot": "lower-right-yellow:120",
+      "frameColor": "#fb8d1c",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.044
+    },
+    {
+      "id": "B9",
+      "slot": "lower-right-yellow:122",
+      "frameColor": "#fb9004",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0515
+    },
+    {
+      "id": "C1",
+      "slot": "bottom-cyan:96",
+      "frameColor": "#a9aa82",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.0358
+    },
+    {
+      "id": "C1",
+      "slot": "lower-left-red-orange:122",
+      "frameColor": "#feb109",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.1798
+    },
+    {
+      "id": "C1",
+      "slot": "lower-left-red-orange:156",
+      "frameColor": "#fff19c",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.1295
+    },
+    {
+      "id": "C1",
+      "slot": "lower-right-yellow:2",
+      "frameColor": "#d9b64e",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.104
+    },
+    {
+      "id": "C1",
+      "slot": "lower-right-yellow:12",
+      "frameColor": "#cda714",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.1247
+    },
+    {
+      "id": "C1",
+      "slot": "lower-right-yellow:26",
+      "frameColor": "#caa523",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.1144
+    },
+    {
+      "id": "C1",
+      "slot": "lower-right-yellow:90",
+      "frameColor": "#f9f4b4",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.1199
+    },
+    {
+      "id": "C1",
+      "slot": "bottom-cyan:98",
+      "frameColor": "#b8aa51",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.0654
+    },
+    {
+      "id": "C1",
+      "slot": "upper-right-small:56",
+      "frameColor": "#ffcc32",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.1734
+    },
+    {
+      "id": "C10",
+      "slot": "bottom-cyan:90",
+      "frameColor": "#cad1bf",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.2029
+    },
+    {
+      "id": "C10",
+      "slot": "right-teal:138",
+      "frameColor": "#84dccc",
+      "imageFamily": "neutral",
+      "frameFamily": "cyan",
+      "distance": 0.3433
+    },
+    {
+      "id": "C11",
+      "slot": "right-teal:157",
+      "frameColor": "#0a0f09",
+      "imageFamily": "green",
+      "frameFamily": "green",
+      "distance": 0.0324
+    },
+    {
+      "id": "C12",
+      "slot": "right-teal:100",
+      "frameColor": "#445c68",
+      "imageFamily": "neutral",
+      "frameFamily": "cyan",
+      "distance": 0.2344
+    },
+    {
+      "id": "C13",
+      "slot": "top-white:64",
+      "frameColor": "#cde0e6",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.1325
+    },
+    {
+      "id": "C13",
+      "slot": "top-white:40",
+      "frameColor": "#acd1d9",
+      "imageFamily": "neutral",
+      "frameFamily": "cyan",
+      "distance": 0.218
+    },
+    {
+      "id": "C13",
+      "slot": "top-white:172",
+      "frameColor": "#bee9fa",
+      "imageFamily": "neutral",
+      "frameFamily": "cyan",
+      "distance": 0.2318
+    },
+    {
+      "id": "C13",
+      "slot": "right-teal:148",
+      "frameColor": "#b9f1e6",
+      "imageFamily": "neutral",
+      "frameFamily": "cyan",
+      "distance": 0.2577
+    },
+    {
+      "id": "C14",
+      "slot": "lower-right-yellow:136",
+      "frameColor": "#fefeff",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.0024
+    },
+    {
+      "id": "C14",
+      "slot": "top-white:44",
+      "frameColor": "#d1eef6",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.0604
+    },
+    {
+      "id": "C14",
+      "slot": "right-teal:52",
+      "frameColor": "#dafff8",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.0639
+    },
+    {
+      "id": "C15",
+      "slot": "right-teal:140",
+      "frameColor": "#8aded1",
+      "imageFamily": "cyan",
+      "frameFamily": "cyan",
+      "distance": 0.0212
+    },
+    {
+      "id": "C15",
+      "slot": "lower-left-red-orange:158",
+      "frameColor": "#739cae",
+      "imageFamily": "cyan",
+      "frameFamily": "cyan",
+      "distance": 0.0997
+    },
+    {
+      "id": "C15",
+      "slot": "left-blue:78",
+      "frameColor": "#6ca4b3",
+      "imageFamily": "cyan",
+      "frameFamily": "cyan",
+      "distance": 0.0842
+    },
+    {
+      "id": "C15",
+      "slot": "left-blue:82",
+      "frameColor": "#97b4bc",
+      "imageFamily": "cyan",
+      "frameFamily": "cyan",
+      "distance": 0.0823
+    },
+    {
+      "id": "C15",
+      "slot": "left-blue:86",
+      "frameColor": "#6ecfd6",
+      "imageFamily": "cyan",
+      "frameFamily": "cyan",
+      "distance": 0.0497
+    },
+    {
+      "id": "C15",
+      "slot": "left-blue:94",
+      "frameColor": "#c9f6f3",
+      "imageFamily": "cyan",
+      "frameFamily": "cyan",
+      "distance": 0.0619
+    },
+    {
+      "id": "C15",
+      "slot": "left-blue:96",
+      "frameColor": "#c9f6f3",
+      "imageFamily": "cyan",
+      "frameFamily": "cyan",
+      "distance": 0.0619
+    },
+    {
+      "id": "C15",
+      "slot": "left-blue:126",
+      "frameColor": "#a3d4d8",
+      "imageFamily": "cyan",
+      "frameFamily": "cyan",
+      "distance": 0.0423
+    },
+    {
+      "id": "C15",
+      "slot": "top-white:100",
+      "frameColor": "#a9cfd2",
+      "imageFamily": "cyan",
+      "frameFamily": "cyan",
+      "distance": 0.0557
+    },
+    {
+      "id": "C15",
+      "slot": "right-teal:0",
+      "frameColor": "#52ebfd",
+      "imageFamily": "cyan",
+      "frameFamily": "cyan",
+      "distance": 0.1042
+    },
+    {
+      "id": "C15",
+      "slot": "right-teal:10",
+      "frameColor": "#82dfe7",
+      "imageFamily": "cyan",
+      "frameFamily": "cyan",
+      "distance": 0.045
+    },
+    {
+      "id": "C15",
+      "slot": "right-teal:38",
+      "frameColor": "#77d2d3",
+      "imageFamily": "cyan",
+      "frameFamily": "cyan",
+      "distance": 0.0352
+    },
+    {
+      "id": "C15",
+      "slot": "right-teal:76",
+      "frameColor": "#95fff0",
+      "imageFamily": "cyan",
+      "frameFamily": "cyan",
+      "distance": 0.0632
+    },
+    {
+      "id": "C15",
+      "slot": "right-teal:130",
+      "frameColor": "#6fd3c9",
+      "imageFamily": "cyan",
+      "frameFamily": "cyan",
+      "distance": 0.0409
+    },
+    {
+      "id": "C16",
+      "slot": "top-white:74",
+      "frameColor": "#2c2314",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.0297
+    },
+    {
+      "id": "C16",
+      "slot": "upper-right-small:20",
+      "frameColor": "#ed9116",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.3088
+    },
+    {
+      "id": "C17",
+      "slot": "right-teal:98",
+      "frameColor": "#384742",
+      "imageFamily": "neutral",
+      "frameFamily": "green",
+      "distance": 0.212
+    },
+    {
+      "id": "C18",
+      "slot": "top-white:38",
+      "frameColor": "#ded7cd",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.0173
+    },
+    {
+      "id": "C18",
+      "slot": "top-white:166",
+      "frameColor": "#dbf6ef",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.0746
+    },
+    {
+      "id": "C19",
+      "slot": "left-blue:46",
+      "frameColor": "#4913c9",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.0529
+    },
+    {
+      "id": "C19",
+      "slot": "left-blue:12",
+      "frameColor": "#0003ca",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.1063
+    },
+    {
+      "id": "C19",
+      "slot": "left-blue:16",
+      "frameColor": "#0008c5",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.0989
+    },
+    {
+      "id": "C19",
+      "slot": "left-blue:28",
+      "frameColor": "#0400a1",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.0769
+    },
+    {
+      "id": "C19",
+      "slot": "left-blue:108",
+      "frameColor": "#5d33ff",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.1115
+    },
+    {
+      "id": "C19",
+      "slot": "left-blue:110",
+      "frameColor": "#5d33ff",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.1115
+    },
+    {
+      "id": "C19",
+      "slot": "bottom-cyan:116",
+      "frameColor": "#4700f2",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.1141
+    },
+    {
+      "id": "C19",
+      "slot": "upper-right-small:24",
+      "frameColor": "#6d4dee",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.0927
+    },
+    {
+      "id": "C19",
+      "slot": "upper-right-small:28",
+      "frameColor": "#6c4eee",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.0909
+    },
+    {
+      "id": "C2",
+      "slot": "lower-right-yellow:32",
+      "frameColor": "#977132",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.0708
+    },
+    {
+      "id": "C2",
+      "slot": "top-white:4",
+      "frameColor": "#e0a92b",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.1747
+    },
+    {
+      "id": "C2",
+      "slot": "lower-right-yellow:8",
+      "frameColor": "#c4a20d",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.1569
+    },
+    {
+      "id": "C2",
+      "slot": "lower-right-yellow:18",
+      "frameColor": "#ab8204",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.111
+    },
+    {
+      "id": "C2",
+      "slot": "lower-right-yellow:112",
+      "frameColor": "#ffd002",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.2421
+    },
+    {
+      "id": "C2",
+      "slot": "bottom-cyan:128",
+      "frameColor": "#fdab0a",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.2165
+    },
+    {
+      "id": "C20",
+      "slot": "bottom-cyan:38",
+      "frameColor": "#c5ddc7",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.2291
+    },
+    {
+      "id": "C21",
+      "slot": "lower-right-yellow:153",
+      "frameColor": "#9a8071",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.035
+    },
+    {
+      "id": "C22",
+      "slot": "lower-right-yellow:42",
+      "frameColor": "#341910",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0393
+    },
+    {
+      "id": "C22",
+      "slot": "lower-left-red-orange:28",
+      "frameColor": "#39060f",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.1002
+    },
+    {
+      "id": "C22",
+      "slot": "upper-left-red:24",
+      "frameColor": "#400404",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.1116
+    },
+    {
+      "id": "C23",
+      "slot": "bottom-cyan:44",
+      "frameColor": "#6e8a7b",
+      "imageFamily": "green",
+      "frameFamily": "green",
+      "distance": 0.0595
+    },
+    {
+      "id": "C23",
+      "slot": "right-teal:24",
+      "frameColor": "#b7f1e3",
+      "imageFamily": "green",
+      "frameFamily": "green",
+      "distance": 0.1607
+    },
+    {
+      "id": "C23",
+      "slot": "right-teal:88",
+      "frameColor": "#97e3c9",
+      "imageFamily": "green",
+      "frameFamily": "green",
+      "distance": 0.1504
+    },
+    {
+      "id": "C23",
+      "slot": "right-teal:154",
+      "frameColor": "#b7ffe5",
+      "imageFamily": "green",
+      "frameFamily": "green",
+      "distance": 0.1766
+    },
+    {
+      "id": "C23",
+      "slot": "bottom-cyan:14",
+      "frameColor": "#96cea7",
+      "imageFamily": "green",
+      "frameFamily": "green",
+      "distance": 0.1132
+    },
+    {
+      "id": "C24",
+      "slot": "upper-left-red:50",
+      "frameColor": "#df513b",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0358
+    },
+    {
+      "id": "C24",
+      "slot": "lower-left-red-orange:40",
+      "frameColor": "#86121d",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0892
+    },
+    {
+      "id": "C24",
+      "slot": "lower-left-red-orange:62",
+      "frameColor": "#ac0d11",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0708
+    },
+    {
+      "id": "C24",
+      "slot": "lower-left-red-orange:74",
+      "frameColor": "#93161c",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0779
+    },
+    {
+      "id": "C24",
+      "slot": "upper-left-red:38",
+      "frameColor": "#9b1514",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0758
+    },
+    {
+      "id": "C24",
+      "slot": "upper-left-red:66",
+      "frameColor": "#a50e13",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0716
+    },
+    {
+      "id": "C24",
+      "slot": "upper-left-red:100",
+      "frameColor": "#a2000b",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0778
+    },
+    {
+      "id": "C25",
+      "slot": "right-teal:12",
+      "frameColor": "#496c94",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.0292
+    },
+    {
+      "id": "C25",
+      "slot": "left-blue:72",
+      "frameColor": "#689adf",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.0922
+    },
+    {
+      "id": "C25",
+      "slot": "left-blue:84",
+      "frameColor": "#1b4881",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.0752
+    },
+    {
+      "id": "C25",
+      "slot": "top-white:152",
+      "frameColor": "#0663a0",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.0674
+    },
+    {
+      "id": "C26",
+      "slot": "bottom-cyan:50",
+      "frameColor": "#a39d4f",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.0321
+    },
+    {
+      "id": "C26",
+      "slot": "lower-left-red-orange:124",
+      "frameColor": "#ffc519",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.1777
+    },
+    {
+      "id": "C26",
+      "slot": "lower-left-red-orange:130",
+      "frameColor": "#fadc4a",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.169
+    },
+    {
+      "id": "C26",
+      "slot": "left-blue:120",
+      "frameColor": "#ffd810",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.1925
+    },
+    {
+      "id": "C26",
+      "slot": "lower-right-yellow:10",
+      "frameColor": "#cca30b",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.1173
+    },
+    {
+      "id": "C26",
+      "slot": "lower-right-yellow:20",
+      "frameColor": "#bda409",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.1071
+    },
+    {
+      "id": "C26",
+      "slot": "lower-right-yellow:110",
+      "frameColor": "#ffd806",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.194
+    },
+    {
+      "id": "C26",
+      "slot": "lower-right-yellow:126",
+      "frameColor": "#ffd030",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.1755
+    },
+    {
+      "id": "C26",
+      "slot": "upper-right-small:54",
+      "frameColor": "#ffcc32",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.1721
+    },
+    {
+      "id": "C27",
+      "slot": "top-white:62",
+      "frameColor": "#f1f0ee",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.1256
+    },
+    {
+      "id": "C27",
+      "slot": "right-teal:44",
+      "frameColor": "#cbfcf9",
+      "imageFamily": "neutral",
+      "frameFamily": "cyan",
+      "distance": 0.2634
+    },
+    {
+      "id": "C27",
+      "slot": "right-teal:146",
+      "frameColor": "#b9f1e6",
+      "imageFamily": "neutral",
+      "frameFamily": "cyan",
+      "distance": 0.2783
+    },
+    {
+      "id": "C28",
+      "slot": "top-white:60",
+      "frameColor": "#f0f2ef",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.1274
+    },
+    {
+      "id": "C28",
+      "slot": "top-white:173",
+      "frameColor": "#bee9fa",
+      "imageFamily": "neutral",
+      "frameFamily": "cyan",
+      "distance": 0.263
+    },
+    {
+      "id": "C28",
+      "slot": "right-teal:126",
+      "frameColor": "#a3ffeb",
+      "imageFamily": "neutral",
+      "frameFamily": "cyan",
+      "distance": 0.3283
+    },
+    {
+      "id": "C29",
+      "slot": "upper-left-red:90",
+      "frameColor": "#febfae",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0315
+    },
+    {
+      "id": "C29",
+      "slot": "upper-left-red:56",
+      "frameColor": "#f69b7e",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0954
+    },
+    {
+      "id": "C29",
+      "slot": "upper-left-red:124",
+      "frameColor": "#e07e71",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.1142
+    },
+    {
+      "id": "C3",
+      "slot": "left-blue:98",
+      "frameColor": "#889093",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.0293
+    },
+    {
+      "id": "C30",
+      "slot": "top-white:126",
+      "frameColor": "#63594f",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0222
+    },
+    {
+      "id": "C30",
+      "slot": "upper-left-red:88",
+      "frameColor": "#603026",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0988
+    },
+    {
+      "id": "C31",
+      "slot": "bottom-cyan:34",
+      "frameColor": "#845452",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0626
+    },
+    {
+      "id": "C31",
+      "slot": "upper-left-red:46",
+      "frameColor": "#480405",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.1516
+    },
+    {
+      "id": "C32",
+      "slot": "upper-right-small:40",
+      "frameColor": "#f9fbff",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.0096
+    },
+    {
+      "id": "C32",
+      "slot": "top-white:32",
+      "frameColor": "#f3f3e9",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.0257
+    },
+    {
+      "id": "C32",
+      "slot": "top-white:120",
+      "frameColor": "#ebf7ff",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.0288
+    },
+    {
+      "id": "C33",
+      "slot": "left-blue:92",
+      "frameColor": "#fff1e5",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.0102
+    },
+    {
+      "id": "C33",
+      "slot": "upper-left-red:86",
+      "frameColor": "#ffd7e6",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.0696
+    },
+    {
+      "id": "C33",
+      "slot": "top-white:122",
+      "frameColor": "#fcedf0",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.0261
+    },
+    {
+      "id": "C34",
+      "slot": "lower-right-yellow:134",
+      "frameColor": "#ffffff",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.0
+    },
+    {
+      "id": "C34",
+      "slot": "top-white:54",
+      "frameColor": "#def4ff",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.0486
+    },
+    {
+      "id": "C34",
+      "slot": "lower-right-yellow:138",
+      "frameColor": "#fffdee",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.0318
+    },
+    {
+      "id": "C35",
+      "slot": "top-white:20",
+      "frameColor": "#c1d1de",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.0357
+    },
+    {
+      "id": "C35",
+      "slot": "lower-left-red-orange:164",
+      "frameColor": "#e1d4ff",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.0926
+    },
+    {
+      "id": "C36",
+      "slot": "top-white:36",
+      "frameColor": "#8c7f79",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.0595
+    },
+    {
+      "id": "C37",
+      "slot": "lower-right-yellow:78",
+      "frameColor": "#986016",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0264
+    },
+    {
+      "id": "C37",
+      "slot": "lower-left-red-orange:136",
+      "frameColor": "#641913",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.1153
+    },
+    {
+      "id": "C37",
+      "slot": "upper-left-red:60",
+      "frameColor": "#671217",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.1328
+    },
+    {
+      "id": "C38",
+      "slot": "right-teal:74",
+      "frameColor": "#3e5c67",
+      "imageFamily": "neutral",
+      "frameFamily": "cyan",
+      "distance": 0.2597
+    },
+    {
+      "id": "C39",
+      "slot": "top-white:132",
+      "frameColor": "#e5e5ef",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.0405
+    },
+    {
+      "id": "C39",
+      "slot": "top-white:114",
+      "frameColor": "#daedfc",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.0609
+    },
+    {
+      "id": "C4",
+      "slot": "bottom-cyan:24",
+      "frameColor": "#bc9e86",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0271
+    },
+    {
+      "id": "C4",
+      "slot": "upper-left-red:118",
+      "frameColor": "#d57859",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.1395
+    },
+    {
+      "id": "C40",
+      "slot": "lower-right-yellow:100",
+      "frameColor": "#4b250e",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0276
+    },
+    {
+      "id": "C40",
+      "slot": "lower-left-red-orange:2",
+      "frameColor": "#3c0006",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.1049
+    },
+    {
+      "id": "C40",
+      "slot": "lower-left-red-orange:34",
+      "frameColor": "#4a0d14",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0989
+    },
+    {
+      "id": "C40",
+      "slot": "lower-left-red-orange:148",
+      "frameColor": "#460600",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0893
+    },
+    {
+      "id": "C40",
+      "slot": "lower-right-yellow:98",
+      "frameColor": "#512816",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.031
+    },
+    {
+      "id": "C41",
+      "slot": "upper-left-red:78",
+      "frameColor": "#f85c2b",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0247
+    },
+    {
+      "id": "C41",
+      "slot": "lower-left-red-orange:78",
+      "frameColor": "#a7000c",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.1263
+    },
+    {
+      "id": "C41",
+      "slot": "lower-left-red-orange:92",
+      "frameColor": "#fd6b3c",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0383
+    },
+    {
+      "id": "C41",
+      "slot": "lower-left-red-orange:96",
+      "frameColor": "#fe7146",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0502
+    },
+    {
+      "id": "C41",
+      "slot": "lower-left-red-orange:116",
+      "frameColor": "#ff711d",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0412
+    },
+    {
+      "id": "C41",
+      "slot": "upper-left-red:54",
+      "frameColor": "#f97133",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0476
+    },
+    {
+      "id": "C42",
+      "slot": "lower-right-yellow:38",
+      "frameColor": "#462e14",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0284
+    },
+    {
+      "id": "C42",
+      "slot": "lower-left-red-orange:14",
+      "frameColor": "#4b0b09",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0968
+    },
+    {
+      "id": "C42",
+      "slot": "lower-left-red-orange:42",
+      "frameColor": "#470f10",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.092
+    },
+    {
+      "id": "C42",
+      "slot": "top-white:82",
+      "frameColor": "#3e0e02",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0743
+    },
+    {
+      "id": "C43",
+      "slot": "bottom-cyan:8",
+      "frameColor": "#00844f",
+      "imageFamily": "green",
+      "frameFamily": "green",
+      "distance": 0.0948
+    },
+    {
+      "id": "C43",
+      "slot": "right-teal:86",
+      "frameColor": "#acffeb",
+      "imageFamily": "green",
+      "frameFamily": "green",
+      "distance": 0.209
+    },
+    {
+      "id": "C43",
+      "slot": "lower-right-yellow:62",
+      "frameColor": "#f2faaf",
+      "imageFamily": "green",
+      "frameFamily": "green",
+      "distance": 0.1882
+    },
+    {
+      "id": "C43",
+      "slot": "bottom-cyan:6",
+      "frameColor": "#26a182",
+      "imageFamily": "green",
+      "frameFamily": "green",
+      "distance": 0.1354
+    },
+    {
+      "id": "C44",
+      "slot": "top-white:146",
+      "frameColor": "#eef8f9",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.1357
+    },
+    {
+      "id": "C44",
+      "slot": "top-white:156",
+      "frameColor": "#ccf5f9",
+      "imageFamily": "neutral",
+      "frameFamily": "cyan",
+      "distance": 0.2466
+    },
+    {
+      "id": "C44",
+      "slot": "right-teal:106",
+      "frameColor": "#b7f8fc",
+      "imageFamily": "neutral",
+      "frameFamily": "cyan",
+      "distance": 0.2827
+    },
+    {
+      "id": "C45",
+      "slot": "bottom-cyan:36",
+      "frameColor": "#07122e",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.0256
+    },
+    {
+      "id": "C45",
+      "slot": "left-blue:64",
+      "frameColor": "#00014b",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.1299
+    },
+    {
+      "id": "C45",
+      "slot": "bottom-cyan:46",
+      "frameColor": "#1c2448",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.0392
+    },
+    {
+      "id": "C46",
+      "slot": "lower-right-yellow:34",
+      "frameColor": "#88652d",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.0277
+    },
+    {
+      "id": "C46",
+      "slot": "top-white:2",
+      "frameColor": "#f99e09",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.1903
+    },
+    {
+      "id": "C46",
+      "slot": "lower-right-yellow:0",
+      "frameColor": "#967412",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.0741
+    },
+    {
+      "id": "C46",
+      "slot": "lower-right-yellow:16",
+      "frameColor": "#ab8204",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.1042
+    },
+    {
+      "id": "C46",
+      "slot": "lower-right-yellow:76",
+      "frameColor": "#ba893c",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.0916
+    },
+    {
+      "id": "C46",
+      "slot": "lower-right-yellow:114",
+      "frameColor": "#ffc90f",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.228
+    },
+    {
+      "id": "C46",
+      "slot": "bottom-cyan:130",
+      "frameColor": "#f0a933",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.1727
+    },
+    {
+      "id": "C47",
+      "slot": "bottom-cyan:10",
+      "frameColor": "#2dac7f",
+      "imageFamily": "green",
+      "frameFamily": "green",
+      "distance": 0.1391
+    },
+    {
+      "id": "C47",
+      "slot": "right-teal:80",
+      "frameColor": "#69e3be",
+      "imageFamily": "green",
+      "frameFamily": "green",
+      "distance": 0.1427
+    },
+    {
+      "id": "C47",
+      "slot": "right-teal:82",
+      "frameColor": "#80eac6",
+      "imageFamily": "green",
+      "frameFamily": "green",
+      "distance": 0.1453
+    },
+    {
+      "id": "C47",
+      "slot": "right-teal:116",
+      "frameColor": "#8cfadd",
+      "imageFamily": "green",
+      "frameFamily": "green",
+      "distance": 0.161
+    },
+    {
+      "id": "C48",
+      "slot": "bottom-cyan:94",
+      "frameColor": "#1f3171",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.0364
+    },
+    {
+      "id": "C48",
+      "slot": "upper-left-red:108",
+      "frameColor": "#04065d",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.0944
+    },
+    {
+      "id": "C48",
+      "slot": "left-blue:60",
+      "frameColor": "#06035c",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.0963
+    },
+    {
+      "id": "C48",
+      "slot": "left-blue:76",
+      "frameColor": "#091271",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.0893
+    },
+    {
+      "id": "C48",
+      "slot": "bottom-cyan:106",
+      "frameColor": "#7e77e7",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.1269
+    },
+    {
+      "id": "C49",
+      "slot": "left-blue:80",
+      "frameColor": "#1a3b8a",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.0196
+    },
+    {
+      "id": "C49",
+      "slot": "lower-left-red-orange:166",
+      "frameColor": "#0f0464",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.0554
+    },
+    {
+      "id": "C49",
+      "slot": "lower-left-red-orange:167",
+      "frameColor": "#0f0464",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.0554
+    },
+    {
+      "id": "C49",
+      "slot": "left-blue:30",
+      "frameColor": "#050670",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.0609
+    },
+    {
+      "id": "C49",
+      "slot": "left-blue:68",
+      "frameColor": "#00065c",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.0604
+    },
+    {
+      "id": "C49",
+      "slot": "bottom-cyan:52",
+      "frameColor": "#122470",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.0292
+    },
+    {
+      "id": "C49",
+      "slot": "upper-right-small:34",
+      "frameColor": "#150d7a",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.0557
+    },
+    {
+      "id": "C5",
+      "slot": "right-teal:6",
+      "frameColor": "#376642",
+      "imageFamily": "green",
+      "frameFamily": "green",
+      "distance": 0.0507
+    },
+    {
+      "id": "C5",
+      "slot": "right-teal:132",
+      "frameColor": "#81d9c3",
+      "imageFamily": "green",
+      "frameFamily": "green",
+      "distance": 0.1958
+    },
+    {
+      "id": "C5",
+      "slot": "bottom-cyan:2",
+      "frameColor": "#38a786",
+      "imageFamily": "green",
+      "frameFamily": "green",
+      "distance": 0.1496
+    },
+    {
+      "id": "C5",
+      "slot": "bottom-cyan:70",
+      "frameColor": "#bbca93",
+      "imageFamily": "green",
+      "frameFamily": "green",
+      "distance": 0.1481
+    },
+    {
+      "id": "C50",
+      "slot": "top-white:84",
+      "frameColor": "#a06a2e",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0428
+    },
+    {
+      "id": "C50",
+      "slot": "lower-left-red-orange:146",
+      "frameColor": "#460600",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.1224
+    },
+    {
+      "id": "C50",
+      "slot": "upper-left-red:102",
+      "frameColor": "#520b0f",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.1325
+    },
+    {
+      "id": "C6",
+      "slot": "top-white:28",
+      "frameColor": "#6d6155",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0262
+    },
+    {
+      "id": "C7",
+      "slot": "top-white:106",
+      "frameColor": "#fbfffe",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.0072
+    },
+    {
+      "id": "C7",
+      "slot": "top-white:56",
+      "frameColor": "#def4ff",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.0486
+    },
+    {
+      "id": "C7",
+      "slot": "upper-right-small:0",
+      "frameColor": "#eeebfc",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.0437
+    },
+    {
+      "id": "C8",
+      "slot": "top-white:78",
+      "frameColor": "#1d120e",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0155
+    },
+    {
+      "id": "C8",
+      "slot": "lower-left-red-orange:30",
+      "frameColor": "#39060f",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.1017
+    },
+    {
+      "id": "C8",
+      "slot": "upper-left-red:30",
+      "frameColor": "#270001",
+      "imageFamily": "red",
+      "frameFamily": "red",
+      "distance": 0.0841
+    },
+    {
+      "id": "C9",
+      "slot": "top-white:76",
+      "frameColor": "#2c2314",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.0285
+    },
+    {
+      "id": "D1",
+      "slot": "left-blue:104",
+      "frameColor": "#e1c77a",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.0193
+    },
+    {
+      "id": "D1",
+      "slot": "lower-left-red-orange:88",
+      "frameColor": "#ffd470",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.0678
+    },
+    {
+      "id": "D1",
+      "slot": "lower-left-red-orange:102",
+      "frameColor": "#ffd170",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.0662
+    },
+    {
+      "id": "D1",
+      "slot": "lower-left-red-orange:114",
+      "frameColor": "#ffb530",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.1159
+    },
+    {
+      "id": "D1",
+      "slot": "lower-left-red-orange:128",
+      "frameColor": "#fcc14b",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.0911
+    },
+    {
+      "id": "D1",
+      "slot": "left-blue:122",
+      "frameColor": "#fdde21",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.1461
+    },
+    {
+      "id": "D1",
+      "slot": "lower-right-yellow:24",
+      "frameColor": "#caa523",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.0785
+    },
+    {
+      "id": "D1",
+      "slot": "lower-right-yellow:44",
+      "frameColor": "#f1d46c",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.0626
+    },
+    {
+      "id": "D1",
+      "slot": "lower-right-yellow:72",
+      "frameColor": "#fdeb6d",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.1066
+    },
+    {
+      "id": "D1",
+      "slot": "lower-right-yellow:124",
+      "frameColor": "#fec401",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.1279
+    },
+    {
+      "id": "D1",
+      "slot": "upper-right-small:52",
+      "frameColor": "#ffcc32",
+      "imageFamily": "yellow",
+      "frameFamily": "yellow",
+      "distance": 0.1159
+    },
+    {
+      "id": "D10",
+      "slot": "top-white:108",
+      "frameColor": "#fcfdff",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.0053
+    },
+    {
+      "id": "D10",
+      "slot": "top-white:66",
+      "frameColor": "#e1f4ff",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.0445
+    },
+    {
+      "id": "D10",
+      "slot": "upper-right-small:2",
+      "frameColor": "#eeebfc",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.0437
+    },
+    {
+      "id": "D11",
+      "slot": "top-white:144",
+      "frameColor": "#f9fffb",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.0134
+    },
+    {
+      "id": "D11",
+      "slot": "top-white:68",
+      "frameColor": "#f2f4ff",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.0276
+    },
+    {
+      "id": "D12",
+      "slot": "right-teal:54",
+      "frameColor": "#fcfaff",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.0123
+    },
+    {
+      "id": "D12",
+      "slot": "top-white:98",
+      "frameColor": "#fcf5db",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.0575
+    },
+    {
+      "id": "D13",
+      "slot": "upper-right-small:22",
+      "frameColor": "#fdd0d3",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.2067
+    },
+    {
+      "id": "D14",
+      "slot": "top-white:18",
+      "frameColor": "#c1d1de",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.1583
+    },
+    {
+      "id": "D14",
+      "slot": "right-teal:78",
+      "frameColor": "#95fff0",
+      "imageFamily": "neutral",
+      "frameFamily": "cyan",
+      "distance": 0.343
+    },
+    {
+      "id": "D14",
+      "slot": "right-teal:128",
+      "frameColor": "#75cdce",
+      "imageFamily": "neutral",
+      "frameFamily": "cyan",
+      "distance": 0.2987
+    },
+    {
+      "id": "D15",
+      "slot": "right-teal:72",
+      "frameColor": "#365452",
+      "imageFamily": "cyan",
+      "frameFamily": "cyan",
+      "distance": 0.0727
+    },
+    {
+      "id": "D15",
+      "slot": "top-white:42",
+      "frameColor": "#acd1d9",
+      "imageFamily": "cyan",
+      "frameFamily": "cyan",
+      "distance": 0.2232
+    },
+    {
+      "id": "D15",
+      "slot": "right-teal:8",
+      "frameColor": "#88ccd7",
+      "imageFamily": "cyan",
+      "frameFamily": "cyan",
+      "distance": 0.2303
+    },
+    {
+      "id": "D15",
+      "slot": "right-teal:50",
+      "frameColor": "#36676b",
+      "imageFamily": "cyan",
+      "frameFamily": "cyan",
+      "distance": 0.1059
+    },
+    {
+      "id": "D15",
+      "slot": "right-teal:102",
+      "frameColor": "#456c6b",
+      "imageFamily": "cyan",
+      "frameFamily": "cyan",
+      "distance": 0.1083
+    },
+    {
+      "id": "D2",
+      "slot": "top-white:110",
+      "frameColor": "#f3fdfe",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.018
+    },
+    {
+      "id": "D2",
+      "slot": "left-blue:140",
+      "frameColor": "#e7e9ff",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.0534
+    },
+    {
+      "id": "D2",
+      "slot": "top-white:170",
+      "frameColor": "#d4f1ff",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.0619
+    },
+    {
+      "id": "D3",
+      "slot": "top-white:140",
+      "frameColor": "#ebefee",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.0151
+    },
+    {
+      "id": "D3",
+      "slot": "left-blue:128",
+      "frameColor": "#eee2fa",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.0554
+    },
+    {
+      "id": "D3",
+      "slot": "top-white:168",
+      "frameColor": "#d6f1ff",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.0557
+    },
+    {
+      "id": "D4",
+      "slot": "left-blue:134",
+      "frameColor": "#0a019c",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.0207
+    },
+    {
+      "id": "D4",
+      "slot": "left-blue:0",
+      "frameColor": "#0400a1",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.0324
+    },
+    {
+      "id": "D4",
+      "slot": "left-blue:2",
+      "frameColor": "#0400a1",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.0324
+    },
+    {
+      "id": "D4",
+      "slot": "left-blue:20",
+      "frameColor": "#0008c5",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.0919
+    },
+    {
+      "id": "D4",
+      "slot": "left-blue:24",
+      "frameColor": "#05069f",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.0249
+    },
+    {
+      "id": "D4",
+      "slot": "left-blue:52",
+      "frameColor": "#02019b",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.0229
+    },
+    {
+      "id": "D4",
+      "slot": "upper-right-small:36",
+      "frameColor": "#150d7a",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.0618
+    },
+    {
+      "id": "D5",
+      "slot": "lower-right-yellow:130",
+      "frameColor": "#feffff",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.0017
+    },
+    {
+      "id": "D5",
+      "slot": "left-blue:132",
+      "frameColor": "#fee3ff",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.0754
+    },
+    {
+      "id": "D5",
+      "slot": "right-teal:144",
+      "frameColor": "#def3ec",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.0442
+    },
+    {
+      "id": "D6",
+      "slot": "top-white:10",
+      "frameColor": "#d6e0e1",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.0299
+    },
+    {
+      "id": "D6",
+      "slot": "top-white:112",
+      "frameColor": "#daedfc",
+      "imageFamily": "neutral",
+      "frameFamily": "neutral",
+      "distance": 0.0601
+    },
+    {
+      "id": "D7",
+      "slot": "upper-right-small:32",
+      "frameColor": "#798699",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.0487
+    },
+    {
+      "id": "D7",
+      "slot": "bottom-cyan:88",
+      "frameColor": "#50587f",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.0756
+    },
+    {
+      "id": "D7",
+      "slot": "upper-right-small:6",
+      "frameColor": "#a394bf",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.1151
+    },
+    {
+      "id": "D8",
+      "slot": "right-teal:58",
+      "frameColor": "#294641",
+      "imageFamily": "cyan",
+      "frameFamily": "cyan",
+      "distance": 0.0384
+    },
+    {
+      "id": "D8",
+      "slot": "top-white:48",
+      "frameColor": "#145f7c",
+      "imageFamily": "cyan",
+      "frameFamily": "cyan",
+      "distance": 0.1149
+    },
+    {
+      "id": "D8",
+      "slot": "top-white:148",
+      "frameColor": "#1795c8",
+      "imageFamily": "cyan",
+      "frameFamily": "cyan",
+      "distance": 0.2168
+    },
+    {
+      "id": "D8",
+      "slot": "right-teal:26",
+      "frameColor": "#4fa7a9",
+      "imageFamily": "cyan",
+      "frameFamily": "cyan",
+      "distance": 0.1872
+    },
+    {
+      "id": "D8",
+      "slot": "right-teal:68",
+      "frameColor": "#2a5f6d",
+      "imageFamily": "cyan",
+      "frameFamily": "cyan",
+      "distance": 0.085
+    },
+    {
+      "id": "D8",
+      "slot": "lower-right-yellow:148",
+      "frameColor": "#6ffffb",
+      "imageFamily": "cyan",
+      "frameFamily": "cyan",
+      "distance": 0.3144
+    },
+    {
+      "id": "D9",
+      "slot": "bottom-cyan:68",
+      "frameColor": "#121f27",
+      "imageFamily": "blue",
+      "frameFamily": "blue",
+      "distance": 0.0218
+    }
+  ]
+}

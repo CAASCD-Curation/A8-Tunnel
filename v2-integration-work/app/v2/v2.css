@@ -1,0 +1,82 @@
+/* V2 stays scoped to its own route and component. */
+.v2-tunnel-stage {
+  --side-hud-top: clamp(150px, 30vh, 300px);
+  touch-action: none;
+}
+.v2-tunnel-grid {
+  position: absolute;
+  z-index: 0;
+  inset: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) var(--compression-gap, 64px) minmax(0, 1fr);
+  overflow: hidden;
+  background: var(--page-bg);
+}
+.v2-tunnel-viewport {
+  position: relative;
+  z-index: 1;
+  min-width: 0;
+  height: 100%;
+  overflow: visible;
+  pointer-events: none;
+  background: transparent;
+}
+.v2-tunnel-viewport:last-child { grid-column: 3; }
+.v2-tunnel-world {
+  /* R3F sets position: relative inline on its Canvas wrapper. */
+  position: absolute !important;
+  grid-column: 1 / -1;
+  z-index: 0;
+  inset: 0;
+  display: block;
+  width: 100% !important;
+  height: 100% !important;
+}
+.v2-tunnel-app .v2-archive-image-tile {
+  width: 148px;
+  height: 172px;
+}
+.v2-tunnel-app .v2-archive-image-tile .archive-image-number {
+  top: 9px;
+  left: 10px;
+  font-size: 17px;
+}
+.v2-tunnel-app .tunnel-flashlight { z-index: 12; }
+.v2-ring-glow {
+  position: absolute;
+  z-index: 13;
+  top: 0;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 320ms ease;
+}
+.v2-ring-glow-entrance { left: 0; }
+.v2-ring-glow-exit { left: 0; }
+.v2-tunnel-app.lights-off .v2-ring-glow { opacity: 1; }
+.v2-control-stack { z-index: 42; }
+.v2-tunnel-viewport .v2-depth-indicator {
+  z-index: 30;
+  right: clamp(8px, 1vw, 16px);
+  top: var(--side-hud-top);
+  bottom: clamp(86px, 15vh, 160px);
+}
+.v2-tunnel-viewport .v2-entry-total {
+  right: clamp(9px, 1vw, 16px);
+  bottom: max(14px, env(safe-area-inset-bottom));
+}
+@media (max-width: 900px) {
+  .v2-tunnel-app .v2-archive-image-tile {
+    width: 124px;
+    height: 144px;
+  }
+  .v2-tunnel-app .v2-archive-image-tile .archive-image-number {
+    font-size: 14px;
+  }
+  .v2-tunnel-viewport .v2-depth-indicator {
+    padding-left: 9px;
+    width: 44px;
+  }
+}
