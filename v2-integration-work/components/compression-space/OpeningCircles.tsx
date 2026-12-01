@@ -40,7 +40,7 @@ export default function OpeningCircles({ready,onEnter,onComplete}:{ready:boolean
    width=Math.max(1,rect.width);height=Math.max(1,rect.height);
    // Bound the full-screen gradient cost on Retina/4K screens.
    const dpr=Math.min(window.devicePixelRatio||1,1.5,Math.sqrt(2400000/(width*height)));
-   el.width=Math.round(width*dpr);el.height=Math.round(height*dpr);ctx.setTransform(dpr,0,0,dpr,0,0);
+   el.width=Math.max(1,Math.floor(width*dpr));el.height=Math.max(1,Math.floor(height*dpr));ctx.setTransform(dpr,0,0,dpr,0,0);
   };
   resize();const observer=new ResizeObserver(resize);observer.observe(el);
   const draw=(now:number)=>{
