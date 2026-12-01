@@ -24,7 +24,9 @@ export default function OpeningCircles({ready,onEnter,onComplete}:{ready:boolean
  const canvas=useRef<HTMLCanvasElement>(null),surface=useRef<HTMLElement>(null);
  const pointer=useRef({x:.72,y:.52}),scroll=useRef(0),activated=useRef(false);
  const [requested,setRequested]=useState(false);
- const entering=requested&&ready;
+ // Entry is a visitor action, not an asset-loading barrier. A slow image or
+ // shader must never leave an acknowledged click waiting indefinitely.
+ const entering=requested;
  const flight=useRef({active:false,started:0});
  useEffect(()=>{flight.current.active=entering;},[entering]);
  useEffect(()=>{

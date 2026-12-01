@@ -27,8 +27,7 @@ import OpeningCircles from './OpeningCircles';
 import {entranceProgress} from './world-anchors';
 
 export default function TunnelCompressionHome({archive}:{archive:Archive}) {
-  // Prepare the real homepage behind the opening. Reveal only after both the
-  // visitor's click and the scene-ready signal, without the route loader.
+  // Prepare behind the opening, but never block entry on network/GPU readiness.
   const [entered,setEntered]=useState(()=>!!readTunnelReturn());
   const [opening,setOpening]=useState(()=>!entered);
   const [ready,setReady]=useState(false);
@@ -37,10 +36,12 @@ export default function TunnelCompressionHome({archive}:{archive:Archive}) {
   useEffect(()=>{
     const prepared=()=>setReady(true);
     window.addEventListener('tunnel-scene-ready',prepared);
+    // A child effect can publish readiness before this parent subscribes.
+    if(document.documentElement.dataset.tunnelSceneReady==='true')prepared();
     return()=>window.removeEventListener('tunnel-scene-ready',prepared);
   },[]);
   const finishOpening=useCallback(()=>setOpening(false),[]);
-  return <><div ref={stage} className={'tunnel-home-stage'+(entered&&ready?' is-revealed':'')} aria-hidden={opening||undefined}>
+  return <><div ref={stage} className={'tunnel-home-stage'+(entered?' is-revealed':'')} aria-hidden={opening||undefined} aria-busy={!ready}>
     <TunnelScene archive={archive} opening={opening}/></div>
     {opening&&<OpeningCircles ready={ready} onEnter={()=>setEntered(true)} onComplete={finishOpening}/>}</>;
 }
