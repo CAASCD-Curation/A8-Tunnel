@@ -36,12 +36,15 @@ export default function OpeningCircles({ready,onEnter,onComplete}:{ready:boolean
   let width=1,height=1,frame=0,previous=0,phase=0,cx=.72,cy=.52,colour=0,previousTravel=0;
   const trail:{x:number;y:number;time:number}[]=[];
   const resize=()=>{
-   const rect=el.getBoundingClientRect(),dpr=Math.min(window.devicePixelRatio||1,2);
+   const rect=el.getBoundingClientRect();
    width=Math.max(1,rect.width);height=Math.max(1,rect.height);
+   // Bound the full-screen gradient cost on Retina/4K screens.
+   const dpr=Math.min(window.devicePixelRatio||1,1.5,Math.sqrt(2400000/(width*height)));
    el.width=Math.round(width*dpr);el.height=Math.round(height*dpr);ctx.setTransform(dpr,0,0,dpr,0,0);
   };
   resize();const observer=new ResizeObserver(resize);observer.observe(el);
   const draw=(now:number)=>{
+   if(document.hidden||(!flight.current.active&&previous&&now-previous<32)){frame=requestAnimationFrame(draw);return;}
    const dt=Math.min(.05,previous?(now-previous)/1000:0);previous=now;
    const flying=flight.current.active;
    if(flying&&!flight.current.started)flight.current.started=now;

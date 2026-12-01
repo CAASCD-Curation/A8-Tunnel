@@ -258,7 +258,7 @@ function TunnelScene({archive,opening}:{archive:Archive;opening:boolean}) {
         }} onPointerLeave={()=>{motion.current.pointerInside=false;motion.current.hoveredId=null;motion.current.hoveredInstanceId=null;}}>
         <Canvas key="compression-world-stencil-enabled" className="compression-space-world" camera={views.left} events={events}
           frameloop={tunnelCovered?'never':'always'}
-          dpr={[1,2]} gl={{antialias:true,stencil:true,powerPreference:'high-performance'}}>
+          dpr={[1,1.5]} gl={{antialias:true,stencil:true,powerPreference:'high-performance'}}>
           <World archive={archive} motion={motion} pane={pane} views={views} tunnelMode={tunnelMode}
             tuning={tuning} dotTuning={dotTuning} singleTuning={singleTuning} onOpen={open} onIndex={enterIndex} onAnomaly={enterFifth}/>
         </Canvas>
