@@ -26,9 +26,9 @@ import './tuning.css';
 import OpeningCircles from './OpeningCircles';
 import {entranceProgress} from './world-anchors';
 
-export default function TunnelCompressionHome({archive}:{archive:Archive}) {
+export default function TunnelCompressionHome({archive,skipOpening=false}:{archive:Archive;skipOpening?:boolean}) {
   // Prepare behind the opening, but never block entry on network/GPU readiness.
-  const [entered,setEntered]=useState(()=>!!readTunnelReturn());
+  const [entered,setEntered]=useState(()=>skipOpening||!!readTunnelReturn());
   const [opening,setOpening]=useState(()=>!entered);
   const [ready,setReady]=useState(false);
   const stage=useRef<HTMLDivElement>(null);

@@ -24,6 +24,7 @@ export default function OpeningCircles({ready,onEnter,onComplete}:{ready:boolean
  const canvas=useRef<HTMLCanvasElement>(null),surface=useRef<HTMLElement>(null);
  const pointer=useRef({x:.72,y:.52}),scroll=useRef(0),activated=useRef(false);
  const [requested,setRequested]=useState(false);
+ const enter=()=>{if(activated.current)return;activated.current=true;setRequested(true);onEnter();};
  // Entry is a visitor action, not an asset-loading barrier. A slow image or
  // shader must never leave an acknowledged click waiting indefinitely.
  const entering=requested;
@@ -113,10 +114,10 @@ export default function OpeningCircles({ready,onEnter,onComplete}:{ready:boolean
  return <section ref={surface} className={'tunnel-opening'+(entering?' is-entering':'')}
   aria-label="隧道.zip 展览开屏" data-state={entering?'entering':requested?'preparing':'intro'} data-home-ready={ready}
   style={{'--opening-x':'72%','--opening-y':'52%'} as CSSProperties}
+  onPointerDown={event=>{if(event.pointerType==='mouse'&&event.button===0){event.stopPropagation();enter();}}}
   onPointerMove={event=>{const rect=event.currentTarget.getBoundingClientRect();
    pointer.current={x:rect.width<700?.5:Math.max(.53,Math.min(.94,(event.clientX-rect.left)/rect.width)),y:Math.max(.14,Math.min(.86,(event.clientY-rect.top)/rect.height))};}}
-  onClick={event=>{event.stopPropagation();if(activated.current)return;activated.current=true;
-   setRequested(true);onEnter();}}>
+  onClick={event=>{event.stopPropagation();enter();}}>
   <canvas ref={canvas} aria-hidden="true"/>
   <div className="tunnel-opening-veil" aria-hidden="true"/>
   <div className="tunnel-opening-copy">
@@ -129,5 +130,6 @@ export default function OpeningCircles({ready,onEnter,onComplete}:{ready:boolean
    <span className="tunnel-opening-hint">点击屏幕任意处进入<MousePointer2 aria-hidden="true"/></span>
   </div>
   <button type="button" className="tunnel-opening-enter" aria-label="点击任意位置进入隧道"/>
+  {requested&&<p className="tunnel-entry-feedback" role="status">正在进入隧道…</p>}
  </section>;
 }

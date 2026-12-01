@@ -44,8 +44,13 @@ function whiteFrame(image:HTMLImageElement){
 export function pictures(entry: Case, _horizontal=false,anisotropy=1,natural=false): Promise<Pictures> {
   const key=entry.id+':'+entry.image+(natural?':natural':':square'); const found=cache.get(key); if(found) return found;
   const pending=new Promise<Pictures>(resolve=>enqueue(()=>{
-    const image=new Image();
+    const image=new Image();image.decoding='async';
+    const original=entry.image;
+    const preview=original?.includes('/images/catalogue/')?original.replace('/images/catalogue/','/images/tunnel-preview/').replace(/\.[^/.]+$/,'.webp'):original;
+    let completed=false;
+    const timeout=setTimeout(()=>finish(false),20000);
     const finish=(loaded:boolean)=>{
+      if(completed)return;completed=true;clearTimeout(timeout);
       // A square cover crop for wall panels; compressed strips still use the ENTIRE source.
       const crop=loaded?whiteFrame(image):{x:0,y:0,width:1,height:1};
       const sourceAspect=loaded?crop.width/crop.height:1;
@@ -77,8 +82,10 @@ export function pictures(entry: Case, _horizontal=false,anisotropy=1,natural=fal
       resolve({color:tile(false),stripColor:tile(true),label:canvasTexture(label,anisotropy),labelFraction:natural?.08:40/(256*aspect),aspect:sourceAspect});
       active--;drain();
     };
-    image.onload=()=>finish(image.naturalWidth>0); image.onerror=()=>finish(false);
-    if(entry.image) image.src=entry.image; else finish(false);
+    // Yield between image decodes/texture allocations so input and paint can run.
+    image.onload=()=>setTimeout(()=>finish(image.naturalWidth>0),0);
+    image.onerror=()=>{if(!completed&&image.getAttribute('src')!==original&&original)image.src=original;else finish(false);};
+    if(preview)image.src=preview;else finish(false);
   }));
   cache.set(key,pending); return pending;
 }

@@ -7,7 +7,7 @@ import '../app/tunnel-loader-frames.css';
 import './preview-loading.css';
 
 // A failing homepage module must not prevent the search route from loading.
-const Home = lazy(() => import('../components/compression-space/TunnelCompressionHomeTuned'));
+const Home = lazy(() => import('./OpeningHome'));
 const OriginalHome = lazy(() => import('../components/TunnelExplorer'));
 const Search = lazy(() => import('../components/ArchiveSearch'));
 const pathname = window.location.pathname.replace(/\/+$/, '') || '/A8-Tunnel/';

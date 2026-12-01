@@ -2455,6 +2455,9 @@ html body *{font-family:Arial,'Source Han Sans Regular','Microsoft YaHei',sans-s
 .tunnel-opening.is-entering .tunnel-opening-copy,.tunnel-opening.is-entering .tunnel-opening-veil,.tunnel-opening.is-entering .tunnel-opening-instructions{opacity:0}
 .tunnel-opening.is-entering *{pointer-events:none}
 .tunnel-opening.is-entering .tunnel-opening-enter{outline:0}
+.tunnel-entry-feedback{position:absolute;z-index:4;left:0;right:0;bottom:36px;text-align:center;color:#fff200;font-size:14px;pointer-events:none}
+.tunnel-entry-loading{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#191919;color:#fff;z-index:20000}
+.tunnel-entry-loading p{font-size:18px;margin:0 0 12px}.tunnel-entry-loading span{font-size:13px;color:#aaa}
 @media(min-width:700px) and (max-width:1100px){.tunnel-opening-copy{width:min(400px,42vw)}.tunnel-opening-veil{background:linear-gradient(90deg,#000000f7 0%,#000000ed 36%,#00000070 51%,transparent 72%)}}
 @media(max-height:720px) and (min-width:700px){.tunnel-opening-copy{top:50%;max-height:calc(100dvh - 150px)}.tunnel-opening-copy .tunnel-opening-slogan{margin-bottom:20px}.tunnel-opening-foreword{font-size:14px;line-height:1.7}.tunnel-opening-foreword p{margin-bottom:12px}}
 @media(max-width:699px){.tunnel-opening-copy{left:26px;right:26px;top:48%;width:auto;max-height:calc(100dvh - 180px);padding-right:8px}.tunnel-opening-copy .tunnel-opening-slogan{margin-bottom:22px}.tunnel-opening-foreword{font-size:14px;line-height:1.8}.tunnel-opening-veil{background:linear-gradient(90deg,#000000f5,#000000b8 76%,#00000040)}}
